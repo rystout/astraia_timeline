@@ -328,6 +328,7 @@ footer { border-top:1px solid var(--line); padding:22px 0 54px; color:var(--fain
     <button class="tab" role="tab" data-tab="eras" aria-selected="false">Eras &amp; spans</button>
     <button class="tab" role="tab" data-tab="converter" aria-selected="false">Converter</button>
     <button class="tab" role="tab" data-tab="questions" aria-selected="false">Questions</button>
+    <button class="tab" role="tab" data-tab="names" aria-selected="false">Naming key</button>
   </div>
 </nav>
 
@@ -434,6 +435,13 @@ footer { border-top:1px solid var(--line); padding:22px 0 54px; color:var(--fain
       <p class="viewlede">Undated items, unresolved spans and assumptions still standing between the
         sources — from the workbook's “Open Questions” tab.</p>
       <div class="panel" id="qList"></div>
+    </section>
+
+    <section class="view" id="view-names" role="tabpanel" hidden>
+      <h2 class="viewtitle">Naming key</h2>
+      <p class="viewlede">Terms that are easy to confuse — which period or people each name means, and
+        what it is not — from the workbook's “Naming Key” tab.</p>
+      <div class="panel" id="nList"></div>
     </section>
 
   </div>
@@ -983,6 +991,22 @@ footer { border-top:1px solid var(--line); padding:22px 0 54px; color:var(--fain
     });
   }
 
+  function renderNames() {
+    var box = document.getElementById("nList");
+    box.innerHTML = "";
+    (DATA.names || []).forEach(function (k, i) {
+      var row = el("div", "q");
+      row.appendChild(el("div", "n", String(i + 1)));
+      var main = el("div");
+      main.appendChild(el("h3", null, k.term));
+      if (k.means) main.appendChild(el("p", null, k.means));
+      if (k.not && k.not !== "-") main.appendChild(el("div", "where", "Not to be confused with: " + k.not));
+      if (k.source) main.appendChild(el("div", "where", "Source: " + k.source));
+      row.appendChild(main);
+      box.appendChild(row);
+    });
+  }
+
   /* ---------------- export ---------------- */
 
   var eraOrder = Array.from(eraMeta.keys()).sort(function (a, b) {
@@ -1131,7 +1155,7 @@ footer { border-top:1px solid var(--line); padding:22px 0 54px; color:var(--fain
   function showView(name) {
     if (!document.getElementById("view-" + name)) name = "timeline";
     openExportMenu(false);
-    ["timeline", "eras", "converter", "questions"].forEach(function (v) {
+    ["timeline", "eras", "converter", "questions", "names"].forEach(function (v) {
       document.getElementById("view-" + v).hidden = v !== name;
       var tab = document.querySelector('.tab[data-tab="' + v + '"]');
       tab.setAttribute("aria-selected", String(v === name));
@@ -1227,6 +1251,7 @@ footer { border-top:1px solid var(--line); padding:22px 0 54px; color:var(--fain
   buildChips();
   buildCert();
   renderQuestions();
+  renderNames();
   renderCalibration();
   updateChrome();
   renderGantt();
@@ -1302,6 +1327,13 @@ def load(path):
             continue
         questions.append({"id": r[0], "item": s(r[1]), "why": s(r[2]), "where": s(r[3])})
 
+    names = []
+    if "Naming Key" in wb.sheetnames:
+        for r in list(wb["Naming Key"].iter_rows(values_only=True))[1:]:
+            if not r[0]:
+                continue
+            names.append({"term": s(r[0]), "means": s(r[1]), "not": s(r[2]), "source": s(r[3])})
+
     st = wb["Settings"]
     settings = {
         "presentAK": int(st["B2"].value),
@@ -1316,6 +1348,7 @@ def load(path):
         "events": events,
         "eras": eras,
         "questions": questions,
+        "names": names,
     }
 
 

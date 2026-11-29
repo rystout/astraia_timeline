@@ -8,7 +8,7 @@ font download or network access is involved.
 
 ## What's on the page
 
-- **Timeline** — all 42 dated events, grouped under their era, with year range,
+- **Timeline** — all 61 dated events, grouped under their era, with year range,
   duration, thread, certainty, peoples/places, notes and source. Search covers
   events, notes and sources; filters cover threads and certainty.
 - **One switch for the reckoning** — every date can be read as A.S. (negative
@@ -19,7 +19,8 @@ font download or network access is involved.
   and the eras at that date out. The calibration panel (present year, A.S. of
   1 A.K., lifespan) recalculates those figures everywhere and is remembered in
   `localStorage`.
-- **Open questions** — the nine unresolved items with why each matters.
+- **Open questions** — the 20 unresolved items with why each matters.
+- **Naming key** — terms that are easy to confuse (for example the Tempest Dominion versus the Tyranny of Azharek), from the workbook's “Naming Key” tab.
 - **Export** — the currently filtered events as CSV (spreadsheet-ready, UTF-8)
   or JSON (all fields plus the active filters and calibration).
 
@@ -67,4 +68,4 @@ npx playwright screenshot --browser=chromium --viewport-size="390,844" \
   --full-page --wait-for-timeout=800 "file://$PWD/index.html" shot.png
 ```
 
-Append `#eras`, `#converter` or `#questions` to the URL to capture another tab.
+Append `#eras`, `#converter`, `#questions` or `#names` to the URL to capture another tab.
