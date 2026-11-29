@@ -30,7 +30,7 @@ font download or network access is involved.
 | --- | --- |
 | `index.html` | The generated site. This is the only file GitHub Pages needs. |
 | `build.py` | Reads the workbook and writes `index.html`. |
-| `Astraia_Master_Timeline.xlsx` | Source of truth: Timeline, Eras & Spans, Settings, Converter, Open Questions. |
+| `Astraia_Master_Timeline.xlsx` | Source of truth: Timeline, Eras & Spans, Settings, Converter, Open Questions, Naming Key, Change Log. |
 
 ## Editing
 
