@@ -3,12 +3,13 @@
 An interactive, offline-capable browser page for the chronology of the Royal
 Commonwealth of Zeythari, generated from `Astraia_Master_Timeline.xlsx`.
 
-Open `index.html` — that's the whole site. No server, build step, framework,
-font download or network access is involved.
+Open `index.html` — that's the whole site, with the companion calendar
+reference in `calendar.html`. No server, build step, framework, font download or
+network access is involved.
 
 ## What's on the page
 
-- **Timeline** — all 61 dated events, grouped under their era, with year range,
+- **Timeline** — all 66 dated events, grouped under their era, with year range,
   duration, thread, certainty, peoples/places, notes and source. Search covers
   events, notes and sources; filters cover threads and certainty.
 - **One switch for the reckoning** — every date can be read as A.S. (negative
@@ -21,6 +22,11 @@ font download or network access is involved.
   `localStorage`.
 - **Open questions** — the 20 unresolved items with why each matters.
 - **Naming key** — terms that are easy to confuse (for example the Tempest Dominion versus the Tyranny of Azharek), from the workbook's “Naming Key” tab.
+- **Calendar reference** — a separate page (`calendar.html`) holding the full
+  calendar document: the reckonings and their conversion, the named eras, the
+  337-day year, the week, the twelve months, Nyxvigil, the moons, the six
+  resonance seasons, the astronomical foundations, a condensed visual timeline
+  and the key fixed dates table.
 - **Export** — the currently filtered events as CSV (spreadsheet-ready, UTF-8)
   or JSON (all fields plus the active filters and calibration).
 
@@ -28,9 +34,12 @@ font download or network access is involved.
 
 | File | Purpose |
 | --- | --- |
-| `index.html` | The generated site. This is the only file GitHub Pages needs. |
+| `index.html` | The generated timeline. |
+| `calendar.html` | The generated calendar reference. |
 | `build.py` | Reads the workbook and writes `index.html`. |
-| `Astraia_Master_Timeline.xlsx` | Source of truth: Timeline, Eras & Spans, Settings, Converter, Open Questions, Naming Key, Change Log. |
+| `build_calendar.py` | Reads the calendar markdown and writes `calendar.html`. No packages required. |
+| `Astraia_Master_Timeline.xlsx` | Source of truth for `index.html`: Timeline, Eras & Spans, Settings, Converter, Calendar, Open Questions, Naming Key, Change Log. |
+| `The_Astraian_Calendar.md` | Source of truth for `calendar.html`. |
 
 ## Editing
 
@@ -42,10 +51,18 @@ python3 -m venv .venv
 .venv/bin/python build.py
 ```
 
-`build.py` takes optional input/output paths: `python3 build.py book.xlsx site.html`.
+Edit the calendar markdown, then regenerate the reference page:
 
-Do not hand-edit `index.html` — the generator overwrites it. Text, dates, notes
-and spans all come from the workbook; the page's HTML/CSS/JS lives in `build.py`.
+```sh
+python3 build_calendar.py
+```
+
+Both take optional input/output paths: `python3 build.py book.xlsx site.html`
+and `python3 build_calendar.py notes.md reference.html`.
+
+Do not hand-edit `index.html` or `calendar.html` — the generators overwrite them.
+Dated content comes from the workbook and the calendar prose from the markdown;
+the HTML/CSS/JS for both pages lives in `build.py` and `build_calendar.py`.
 
 ## Publishing on GitHub Pages
 
@@ -54,8 +71,9 @@ and spans all come from the workbook; the page's HTML/CSS/JS lives in `build.py`
 3. Source: **Deploy from a branch**; branch **main**, folder **/ (root)**; save.
 4. The page is served at `https://<user>.github.io/<repo>/`.
 
-No Actions workflow is needed: `index.html` is complete and self-contained, and
-Jekyll passes it through untouched.
+No Actions workflow is needed: both pages are complete and self-contained, and
+Jekyll passes them through untouched. Pages does not run the generators, so
+commit the regenerated HTML alongside your source edits.
 
 ## Local screenshots (optional)
 

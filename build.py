@@ -70,6 +70,10 @@ button, input, select { font:inherit; color:inherit; }
   color:#959db1; margin-top:3px; }
 .hero-stats .now { margin-left:auto; text-align:right; font-size:12.5px; color:#a9b2c6; align-self:flex-end; }
 .hero-stats .now b { color:#efe3c6; font-weight:600; }
+.doclink { margin:22px 0 0; font-size:13.5px; }
+.doclink a { color:#e9dcbd; text-decoration:none; padding-bottom:1px;
+  border-bottom:1px solid rgba(233,220,189,.35); }
+.doclink a:hover { color:#fff; border-bottom-color:#fff; }
 
 /* ---------- tabs ---------- */
 .tabbar { position:sticky; top:0; z-index:30; background:rgba(243,239,230,.92);
@@ -319,6 +323,7 @@ footer { border-top:1px solid var(--line); padding:22px 0 54px; color:var(--fain
       <div><div class="v" id="statQuestions">—</div><div class="k">Open questions</div></div>
       <div class="now" id="heroNow"></div>
     </div>
+    <p class="doclink"><a href="calendar.html">The Astraian Calendar — the full reference &rarr;</a></p>
   </div>
 </header>
 
