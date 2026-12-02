@@ -13,7 +13,9 @@ server, build step, framework, font download or network access is involved.
   duration, thread, certainty, peoples/places,   notes and source. Search covers
   events, notes and sources; filters cover threads and certainty. A word in
   quotes is matched whole — `"Kairon"` finds Kairon but not Anno Kaironis,
-  which a bare `Kairon` does — and several terms must all match.
+  which a bare `Kairon` does — and several terms must all match. Any event can
+  be linked directly: `index.html#ev-43` opens the timeline on that event and
+  marks it.
 - **One switch for the reckoning** — every date can be read as A.S. (negative
   years as P.A.), A.K. (negatives as B.K.), years before present, or lifetimes ago.
 - **Eras & spans** — the workbook's spans on a proportional A.S. axis; overlapping
@@ -39,9 +41,10 @@ with their domains, holy symbol, house, office and a short summary of their
 theology, plus a portrait. Search covers names, domains, symbols and summaries;
 the generation chips and the domain list narrow it further, and each entry has
 its own link (`pantheon.html#kairon`). Each entry counts the dated events that
-name its deity and links straight to that whole-word search on the timeline. It is generated from
-`Astraia_Pantheon.md`, which summarizes the codex — the codex itself remains
-the full account.
+name its deity, links to that whole-word search on the timeline, and lists
+those events by year and name, each linking to the event itself
+(`index.html#ev-43`). It is generated from `Astraia_Pantheon.md`, which summarizes
+the codex — the codex itself remains the full account.
 
 ## Files
 
@@ -50,6 +53,7 @@ the full account.
 | `index.html` | The generated timeline. |
 | `calendar.html` | The generated calendar reference. |
 | `pantheon.html` | The generated pantheon index. |
+| `favicon.svg` | The tab icon, shared by all three pages. |
 | `build.py` | Reads the workbook and writes `index.html`. |
 | `build_calendar.py` | Reads the calendar markdown and writes `calendar.html`. No packages required. |
 | `build_pantheon.py` | Reads the pantheon markdown and writes `pantheon.html`. No packages required. |

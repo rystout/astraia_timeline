@@ -161,6 +161,14 @@ mark { background:#f5e2a5; color:inherit; border-radius:2px; padding:0 1px; }
 /* ---------- footer ---------- */
 .events { margin:16px 0 0; font-size:13px; }
 .events.none { color:var(--faint); }
+.evlinks { list-style:none; margin:10px 0 0; padding:0; }
+.evlinks li { display:grid; grid-template-columns:110px 1fr; gap:12px; align-items:baseline;
+  padding:7px 0; border-bottom:1px solid var(--line-soft); font-size:13px; }
+.evlinks li:first-child { border-top:1px solid var(--line-soft); }
+.evlinks .yr { color:var(--faint); font-size:11.5px; letter-spacing:.03em;
+  font-variant-numeric:tabular-nums; }
+.evlinks a { color:#3a352c; text-decoration:none; }
+.evlinks a:hover { color:var(--gold); text-decoration:underline; text-underline-offset:2px; }
 .events a { color:var(--muted); text-decoration:none; padding-bottom:1px;
   border-bottom:1px solid var(--line); }
 .events a:hover { color:var(--ink); border-bottom-color:var(--gold); }
@@ -179,6 +187,7 @@ footer a { color:var(--muted); }
   .entry .portrait { max-width:320px; }
   .fields { grid-template-columns:1fr; gap:2px 0; }
   .fields dt { padding-top:10px; }
+  .evlinks li { grid-template-columns:1fr; gap:2px; }
 }
 @media print {
   .toolbar, .crumb { display:none; }
@@ -198,6 +207,7 @@ SHELL = """<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Astraia — The Pantheon</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <style>__CSS__</style>
 </head>
 <body>
@@ -421,6 +431,18 @@ SHELL = """<!DOCTYPE html>
       link.title = "Search the master timeline for the whole word " + d.name;
       line.appendChild(link);
       right.appendChild(line);
+
+      var list = el("ul", "evlinks");
+      d.eventList.forEach(function (ev) {
+        var item = el("li");
+        item.appendChild(el("span", "yr", ev.y));
+        var a = el("a", null, ev.t);
+        a.href = "index.html#ev-" + ev.id;
+        a.title = "Open this event on the master timeline";
+        item.appendChild(a);
+        list.appendChild(item);
+      });
+      right.appendChild(list);
     } else {
       right.appendChild(el("p", "events none", "Not named in the dating record."));
     }
@@ -635,16 +657,51 @@ def load_events(path):
         data = json.loads(match.group(1).replace("<\\/", "</"))
     except ValueError:
         return []
-    keys = ("event", "peoples", "notes", "source", "era", "thread", "reckoning",
-            "written", "writtenEnd", "certainty")
-    return [" ".join(str(ev.get(key) or "") for key in keys)
-            for ev in data.get("events", [])]
+    return data.get("events", [])
 
 
-def count_events(events, name):
-    """How many dated events name this deity, as the timeline's search would."""
+KEYS = ("event", "peoples", "notes", "source", "era", "thread", "reckoning",
+        "written", "writtenEnd", "certainty")
+
+
+def year_label(ev):
+    """The year as the codex writes it, with negative A.S./A.K. as P.A./B.K."""
+    start, end = ev.get("written"), ev.get("writtenEnd")
+    reckoning = (ev.get("reckoning") or "").strip()
+    if not isinstance(start, (int, float)):
+        return str(start or "").strip()
+
+    def suffix():
+        if start < 0:
+            return {"A.S.": "P.A.", "A.K.": "B.K."}.get(reckoning, reckoning)
+        return reckoning
+
+    if isinstance(end, (int, float)) and end != start:
+        two = "{:,}\u2013{:,} {}".format(int(abs(start)), int(abs(end)), suffix())
+        return two.strip()
+    number = "{:,}".format(int(abs(start)))
+    return (number + " " + suffix()).strip()
+
+
+def named_events(events, name):
+    """The dated events that name this deity, as the timeline's search finds
+    them, in date order: what an entry lists under its count."""
     pattern = re.compile(r"\b%s\b" % re.escape(name), re.I)
-    return sum(1 for text in events if pattern.search(text))
+    found = []
+    for ev in events:
+        hay = " ".join(str(ev.get(key) or "") for key in KEYS)
+        if not pattern.search(hay):
+            continue
+        found.append({
+            "id": ev.get("id"),
+            "t": ev.get("event") or "",
+            "y": year_label(ev),
+            "when": ev.get("startAS") if isinstance(ev.get("startAS"), (int, float)) else 0,
+        })
+    found.sort(key=lambda e: (e["when"], e["id"] or 0))
+    for ev in found:
+        del ev["when"]
+    return found
 
 
 def build(source, out_path):
@@ -666,6 +723,7 @@ def build(source, out_path):
                 break
         if img:
             portraits += 1
+        named = named_events(events, rec["name"])
         deities.append({
             "name": rec["name"],
             "slug": slug,
@@ -676,7 +734,8 @@ def build(source, out_path):
             "fields": [[LABELS.get(k, k[:1].upper() + k[1:]), v]
                        for k, v in fields.items() if k not in HIDDEN and v],
             "summary": rec["summary"],
-            "events": count_events(events, rec["name"]),
+            "events": len(named),
+            "eventList": named,
             "img": img,
         })
 

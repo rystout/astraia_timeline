@@ -138,6 +138,7 @@ SHELL = """<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Astraia — The Calendar</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <style>__CSS__</style>
 </head>
 <body>
