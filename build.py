@@ -173,10 +173,6 @@ select.mode { padding:9px 11px; border:1px solid #d4cbb9; border-radius:9px; bac
 .ev-src { margin:6px 0 0; font-size:11.5px; color:#9a917f; }
 .ev.is-now { background:linear-gradient(90deg,rgba(201,164,74,.14),transparent 62%);
   border-bottom-color:#e3d3a5; }
-.ev { scroll-margin-top:calc(var(--chrome, 0px) + 18px); }
-.ev.is-target { background:linear-gradient(90deg,rgba(201,164,74,.24),
-    rgba(201,164,74,.06) 62%,transparent); box-shadow:inset 3px 0 0 var(--gold); }
-.ev.is-target .ev-text { color:#4a3a12; }
 .ev.is-now .ev-text { color:#5c4510; }
 mark { background:#f5e2a5; color:inherit; border-radius:2px; padding:0 1px; }
 .empty { text-align:center; color:var(--muted); padding:52px 20px; font-size:14.5px; }
@@ -646,7 +642,6 @@ footer { border-top:1px solid var(--line); padding:22px 0 54px; color:var(--fain
 
   function eventCard(ev) {
     var art = el("article", "ev cert-" + String(ev.certainty || "").toLowerCase());
-    art.id = "ev-" + ev.id;
     if (/^PRESENT DAY/.test(ev.event)) art.classList.add("is-now");
 
     var when = el("div", "ev-when");
@@ -1218,42 +1213,6 @@ footer { border-top:1px solid var(--line); padding:22px 0 54px; color:var(--fain
     window.scrollTo({ top: 0, behavior: "auto" });
   }
 
-  // a pantheon entry links straight to one dated event: #ev-43
-  var TARGET_EVENT = /^ev-(\d+)$/;
-
-  // the tab bar and toolbar are sticky, so a jump to an event has to clear
-  // them; the CSS scroll-margin reads this measurement
-  function measureChrome() {
-    // stacked heights, not the current bottoms: at the top of the page these
-    // bars sit below the hero and their bottom is meaningless
-    var total = 0, view = document.querySelector(".view:not([hidden])");
-    var bars = document.querySelectorAll(".tabbar, .toolbar");
-    for (var i = 0; i < bars.length; i++) {
-      var bar = bars[i];
-      if (getComputedStyle(bar).position !== "sticky") continue;
-      if (view && bar.closest(".view") && !view.contains(bar)) continue;
-      total += bar.getBoundingClientRect().height;
-    }
-    document.documentElement.style.setProperty("--chrome", Math.round(total) + "px");
-  }
-  window.addEventListener("resize", measureChrome);
-
-  function focusEvent(id) {
-    var node = document.getElementById("ev-" + id);
-    if (!node) {
-      resetFilters();
-      node = document.getElementById("ev-" + id);
-    }
-    if (!node) return false;
-    showView("timeline");
-    var marked = document.querySelectorAll(".ev.is-target");
-    for (var i = 0; i < marked.length; i++) marked[i].classList.remove("is-target");
-    node.classList.add("is-target");
-    measureChrome();
-    node.scrollIntoView({ block: "start" });
-    try { history.replaceState(null, "", "#ev-" + id); } catch (e) {}
-    return true;
-  }
 
   /* ---------------- wiring ---------------- */
 
@@ -1332,14 +1291,20 @@ footer { border-top:1px solid var(--line); padding:22px 0 54px; color:var(--fain
 
   window.addEventListener("hashchange", function () {
     var h = location.hash.slice(1);
-    var target = TARGET_EVENT.exec(h);
-    if (target) { focusEvent(target[1]); return; }
     if (h) showView(h);
   });
 
   /* ---------------- init ---------------- */
 
   buildChips();
+  // a pantheon entry links to a thread: ?thread=Divine
+  try {
+    var linkedThread = new URLSearchParams(location.search).get("thread");
+    if (linkedThread && threads.some(function (t) { return t.name === linkedThread; })) {
+      state.threads.add(linkedThread);
+      syncChips();
+    }
+  } catch (e) {}
   buildCert();
   renderQuestions();
   renderNames();
@@ -1356,9 +1321,7 @@ footer { border-top:1px solid var(--line); padding:22px 0 54px; color:var(--fain
     DATA.questions.length + " open questions.";
 
   var startHash = location.hash.slice(1);
-  var startTarget = TARGET_EVENT.exec(startHash);
-  if (startTarget) focusEvent(startTarget[1]);
-  else if (startHash) showView(startHash);
+  if (startHash) showView(startHash);
 })();
 </script>
 </body>

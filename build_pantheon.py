@@ -167,6 +167,8 @@ mark { background:#f5e2a5; color:inherit; border-radius:2px; padding:0 1px; }
 .evlinks li:first-child { border-top:1px solid var(--line-soft); }
 .evlinks .yr { color:var(--faint); font-size:11.5px; letter-spacing:.03em;
   font-variant-numeric:tabular-nums; }
+.evlinks .yr em { display:block; font-style:normal; margin-top:2px;
+  font-size:10.5px; letter-spacing:.06em; color:#9a8f7a; }
 .evlinks a { color:#3a352c; text-decoration:none; }
 .evlinks a:hover { color:var(--gold); text-decoration:underline; text-underline-offset:2px; }
 .events a { color:var(--muted); text-decoration:none; padding-bottom:1px;
@@ -421,8 +423,8 @@ SHELL = """<!DOCTYPE html>
     }
     right.appendChild(summary);
 
-    // the quotes make the timeline match the whole word, so the count here is
-    // exactly what the entry's link lands on
+    // the quotes make the timeline match the whole word, and every event has a
+    // thread, so each list item filters the timeline to that thread
     if (d.events) {
       var line = el("p", "events");
       var link = el("a", null, d.events + (d.events === 1
@@ -435,10 +437,17 @@ SHELL = """<!DOCTYPE html>
       var list = el("ul", "evlinks");
       d.eventList.forEach(function (ev) {
         var item = el("li");
-        item.appendChild(el("span", "yr", ev.y));
+        var year = el("span", "yr", ev.y);
+        if (ev.th) year.appendChild(el("em", null, ev.th));
+        item.appendChild(year);
         var a = el("a", null, ev.t);
-        a.href = "index.html#ev-" + ev.id;
-        a.title = "Open this event on the master timeline";
+        if (ev.th) {
+          a.href = "index.html?thread=" + encodeURIComponent(ev.th) + "#timeline";
+          a.title = "Filter the master timeline to the " + ev.th + " thread";
+        } else {
+          a.href = "index.html#timeline";
+          a.title = "Open the master timeline";
+        }
         item.appendChild(a);
         list.appendChild(item);
       });
@@ -695,6 +704,7 @@ def named_events(events, name):
         found.append({
             "id": ev.get("id"),
             "t": ev.get("event") or "",
+            "th": ev.get("thread") or "",
             "y": year_label(ev),
             "when": ev.get("startAS") if isinstance(ev.get("startAS"), (int, float)) else 0,
         })

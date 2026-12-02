@@ -13,9 +13,9 @@ server, build step, framework, font download or network access is involved.
   duration, thread, certainty, peoples/places,   notes and source. Search covers
   events, notes and sources; filters cover threads and certainty. A word in
   quotes is matched whole — `"Kairon"` finds Kairon but not Anno Kaironis,
-  which a bare `Kairon` does — and several terms must all match. Any event can
-  be linked directly: `index.html#ev-43` opens the timeline on that event and
-  marks it.
+  which a bare `Kairon` does — and several terms must all match. A link can
+  also narrow to one thread: `index.html?thread=Divine#timeline` shows only the
+  Divine events.
 - **One switch for the reckoning** — every date can be read as A.S. (negative
   years as P.A.), A.K. (negatives as B.K.), years before present, or lifetimes ago.
 - **Eras & spans** — the workbook's spans on a proportional A.S. axis; overlapping
@@ -42,8 +42,8 @@ theology, plus a portrait. Search covers names, domains, symbols and summaries;
 the generation chips and the domain list narrow it further, and each entry has
 its own link (`pantheon.html#kairon`). Each entry counts the dated events that
 name its deity, links to that whole-word search on the timeline, and lists
-those events by year and name, each linking to the event itself
-(`index.html#ev-43`). It is generated from `Astraia_Pantheon.md`, which summarizes
+those events by year, thread and name, each filtering the timeline to that
+event's thread (`index.html?thread=Divine#timeline`). It is generated from `Astraia_Pantheon.md`, which summarizes
 the codex — the codex itself remains the full account.
 
 ## Files
