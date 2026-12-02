@@ -703,7 +703,7 @@ def build(source, out_path):
     unpainted = [d["slug"] for d in deities if not d["img"]]
     print("%s -> %s: %d bytes, %d deities (%s), %d domains, %d portraits, "
           "%d summaries, %d linked to the timeline"
-          % (source, out_path, len(page), len(deities),
+          % (source, out_path, len(page.encode("utf-8")), len(deities),
              ", ".join("%s %d" % (t, sum(1 for d in deities if d["tier"] == t))
                        for t in tiers) or "no generations",
              len(domains), portraits, written, linked))
