@@ -323,7 +323,8 @@ footer { border-top:1px solid var(--line); padding:22px 0 54px; color:var(--fain
       <div><div class="v" id="statQuestions">—</div><div class="k">Open questions</div></div>
       <div class="now" id="heroNow"></div>
     </div>
-    <p class="doclink"><a href="calendar.html">The Astraian Calendar — the full reference &rarr;</a></p>
+    <p class="doclink"><a href="pantheon.html">The Pantheon — every god, their domains and symbols &rarr;</a>
+      &nbsp;&middot;&nbsp; <a href="calendar.html">The Astraian Calendar — the full reference &rarr;</a></p>
   </div>
 </header>
 
@@ -489,6 +490,11 @@ footer { border-top:1px solid var(--line); padding:22px 0 54px; color:var(--fain
   try {
     var saved = JSON.parse(localStorage.getItem(LSKEY) || "null");
     if (saved && typeof saved === "object") Object.assign(state.settings, saved);
+  } catch (e) {}
+  // a link from the pantheon page carries a deity name to search for
+  try {
+    var linked = new URLSearchParams(location.search).get("q");
+    if (linked) state.q = linked;
   } catch (e) {}
 
   var THREAD_COLORS = {
@@ -1262,6 +1268,7 @@ footer { border-top:1px solid var(--line); padding:22px 0 54px; color:var(--fain
   renderGantt();
   renderSpans();
   renderConverter();
+  document.getElementById("q").value = state.q;
   renderTimeline();
   document.getElementById("genLine").textContent =
     "Generated from " + DATA.source + " · no external scripts, fonts or network calls · " +

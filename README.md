@@ -4,8 +4,8 @@ An interactive, offline-capable browser page for the chronology of the Royal
 Commonwealth of Zeythari, generated from `Astraia_Master_Timeline.xlsx`.
 
 Open `index.html` — that's the whole site, with the companion calendar
-reference in `calendar.html`. No server, build step, framework, font download or
-network access is involved.
+reference in `calendar.html` and the pantheon index in `pantheon.html`. No
+server, build step, framework, font download or network access is involved.
 
 ## What's on the page
 
@@ -30,16 +30,32 @@ network access is involved.
 - **Export** — the currently filtered events as CSV (spreadsheet-ready, UTF-8)
   or JSON (all fields plus the active filters and calibration).
 
+## The pantheon page
+
+`pantheon.html` is a searchable index of the world's gods: one entry per deity
+with their domains, holy symbol, house, office and a short summary of their
+theology, plus a portrait. Search covers names, domains, symbols and summaries;
+the generation chips and the domain list narrow it further, and each entry has
+its own link (`pantheon.html#kairon`). It is generated from
+`Astraia_Pantheon.md`, which summarizes the codex — the codex itself remains
+the full account.
+
 ## Files
 
 | File | Purpose |
 | --- | --- |
 | `index.html` | The generated timeline. |
 | `calendar.html` | The generated calendar reference. |
+| `pantheon.html` | The generated pantheon index. |
 | `build.py` | Reads the workbook and writes `index.html`. |
 | `build_calendar.py` | Reads the calendar markdown and writes `calendar.html`. No packages required. |
+| `build_pantheon.py` | Reads the pantheon markdown and writes `pantheon.html`. No packages required. |
 | `Astraia_Master_Timeline.xlsx` | Source of truth for `index.html`: Timeline, Eras & Spans, Settings, Converter, Calendar, Open Questions, Naming Key, Change Log. |
 | `The_Astraian_Calendar.md` | Source of truth for `calendar.html`. |
+| `Astraia_Pantheon.md` | Source of truth for `pantheon.html`: one section per deity. |
+| `pantheon_roster.csv` | The codex's roster tables flattened to one row per deity — the base `Astraia_Pantheon.md` was seeded from. |
+| `portraits/` | Deity portraits used by `pantheon.html`, one file per deity slug. |
+| `work/` | One-off tooling, not needed to build the pages: `roster.py` (codex → roster CSV and markdown skeleton), `thumbnails.py` (full-size portraits → the stubs in `portraits/`) and the .docx diff scripts. |
 
 ## Editing
 
@@ -57,10 +73,34 @@ Edit the calendar markdown, then regenerate the reference page:
 python3 build_calendar.py
 ```
 
-Both take optional input/output paths: `python3 build.py book.xlsx site.html`
-and `python3 build_calendar.py notes.md reference.html`.
+Edit the pantheon markdown, then regenerate the index page:
 
-Do not hand-edit `index.html` or `calendar.html` — the generators overwrite them.
+```sh
+python3 build_pantheon.py
+```
+
+All three take optional input/output paths: `python3 build.py book.xlsx site.html`,
+`python3 build_calendar.py notes.md reference.html` and
+`python3 build_pantheon.py Astraia_Pantheon.md pantheon.html`.
+
+The pantheon skeleton is rebuilt from the codex's roster tables, which needs no
+packages either. Summaries written in `Astraia_Pantheon.md` are kept, so a roster
+change can be pulled in without losing prose:
+
+```sh
+python3 work/roster.py "../Pantheon of the Loom (19thEd).docx" \
+  pantheon_roster.csv --md Astraia_Pantheon.md
+```
+
+New or replaced portraits are downscaled into `portraits/` the same way (this
+one needs Pillow, and only has to be run when the art changes):
+
+```sh
+python3 work/thumbnails.py "../Pantheon Portraits" portraits
+```
+
+Do not hand-edit `index.html`, `calendar.html` or `pantheon.html` — the
+generators overwrite them.
 Dated content comes from the workbook and the calendar prose from the markdown;
 the HTML/CSS/JS for both pages lives in `build.py` and `build_calendar.py`.
 
@@ -71,8 +111,8 @@ the HTML/CSS/JS for both pages lives in `build.py` and `build_calendar.py`.
 3. Source: **Deploy from a branch**; branch **main**, folder **/ (root)**; save.
 4. The page is served at `https://<user>.github.io/<repo>/`.
 
-No Actions workflow is needed: both pages are complete and self-contained, and
-Jekyll passes them through untouched. Pages does not run the generators, so
+No Actions workflow is needed: all three pages are complete and self-contained,
+and Jekyll passes them through untouched. Pages does not run the generators, so
 commit the regenerated HTML alongside your source edits.
 
 ## Local screenshots (optional)

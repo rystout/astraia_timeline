@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Astraia — The Pantheon</title>
+<style>
+:root {
+  --bg:#f3efe6; --card:#fffdf8; --ink:#1a1815; --muted:#6c6456; --faint:#8d8474;
+  --line:#e4ddce; --line-soft:#efe9dc; --gold:#9a7a2f; --gold-soft:#c9a44a;
+  --deep:#0b1020; --deep-2:#141a2c;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --shadow:0 1px 2px rgba(26,24,21,.05),0 10px 30px -18px rgba(26,24,21,.25);
+}
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.62 var(--sans);
+  -webkit-font-smoothing:antialiased; }
+a { color:inherit; }
+button, input, select { font:inherit; color:inherit; }
+:focus-visible { outline:2px solid var(--gold); outline-offset:2px; }
+
+/* ---------- hero (shared) ---------- */
+.hero { position:relative; overflow:hidden; background:
+    radial-gradient(900px 420px at 82% -18%, rgba(201,164,74,.30), transparent 62%),
+    radial-gradient(620px 320px at 4% 120%, rgba(96,120,196,.24), transparent 65%),
+    linear-gradient(160deg,#0b1020 0%,#111829 58%,#0a0f1c 100%);
+  color:#efe9da; }
+.hero::before { content:""; position:absolute; inset:0; pointer-events:none; opacity:.55;
+  background-image:
+    radial-gradient(1.4px 1.4px at 12% 22%, #fff 50%, transparent 51%),
+    radial-gradient(1.1px 1.1px at 28% 68%, #fff 50%, transparent 51%),
+    radial-gradient(1.6px 1.6px at 44% 12%, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 58% 44%, #fff 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 71% 26%, #fff 50%, transparent 51%),
+    radial-gradient(1.1px 1.1px at 84% 62%, #fff 50%, transparent 51%),
+    radial-gradient(1.3px 1.3px at 92% 18%, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 38% 84%, #fff 50%, transparent 51%),
+    radial-gradient(1.2px 1.2px at 66% 88%, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 6% 52%, #fff 50%, transparent 51%);
+  background-size:520px 380px; }
+.wrap { max-width:1120px; margin:0 auto; padding:0 26px; }
+.hero .wrap { position:relative; padding-top:46px; padding-bottom:34px; }
+.kicker { margin:0 0 10px; font-size:11.5px; letter-spacing:.24em; text-transform:uppercase;
+  color:var(--gold-soft); }
+.hero h1 { margin:0; font:400 clamp(38px,6vw,58px)/1.02 var(--serif); letter-spacing:.01em; }
+.hero h1 em { font-style:italic; color:#f0dfb6; }
+.lede { margin:14px 0 0; max-width:64ch; color:#c5c8d4; font-size:15.5px; }
+.hero-stats { display:flex; flex-wrap:wrap; gap:26px 38px; margin-top:26px;
+  padding-top:20px; border-top:1px solid rgba(255,255,255,.12); }
+.hero-stats div { min-width:74px; }
+.hero-stats .v { font:400 21px/1.2 var(--serif); color:#f6efdd; font-variant-numeric:tabular-nums; }
+.hero-stats .k { font-size:10.5px; letter-spacing:.13em; text-transform:uppercase;
+  color:#959db1; margin-top:3px; }
+.doclink { margin:22px 0 0; font-size:13.5px; }
+.doclink a { color:#e9dcbd; text-decoration:none; padding-bottom:1px;
+  border-bottom:1px solid rgba(233,220,189,.35); }
+.doclink a:hover { color:#fff; border-bottom-color:#fff; }
+
+/* ---------- toolbar ---------- */
+main { padding:24px 0 70px; }
+.toolbar { position:sticky; top:0; z-index:20; background:rgba(243,239,230,.94);
+  backdrop-filter:blur(8px); border-bottom:1px solid var(--line); padding:11px 0 9px; }
+.toolbar-row { display:flex; gap:9px; flex-wrap:wrap; align-items:center; }
+.search { position:relative; flex:1 1 260px; min-width:190px; }
+.search input { width:100%; padding:9px 12px 9px 34px; border:1px solid #d4cbb9;
+  border-radius:9px; background:#fffdf8; font-size:14px; }
+.search svg { position:absolute; left:11px; top:50%; transform:translateY(-50%);
+  width:15px; height:15px; fill:none; stroke:#8d8474; stroke-width:1.8; }
+select.mode { padding:9px 11px; border:1px solid #d4cbb9; border-radius:9px;
+  background:#fffdf8; font-size:13.5px; max-width:220px; }
+.ghost { padding:8px 13px; border:1px solid #d4cbb9; border-radius:9px;
+  background:transparent; font-size:13px; cursor:pointer; color:var(--muted); }
+.ghost:hover { border-color:#a89c84; color:var(--ink); }
+.chips { display:flex; flex-wrap:wrap; gap:6px; margin-top:9px; }
+.chip { display:inline-flex; align-items:center; gap:7px; padding:4px 11px 4px 9px;
+  border:1px solid #d8cfbd; border-radius:999px; background:#fffdf8; font-size:12.5px;
+  cursor:pointer; color:#3a352c; }
+.chip:hover { border-color:#b3a68c; }
+.chip[aria-pressed="true"] { background:#1a1815; border-color:#1a1815; color:#f7f2e6; }
+.chip i { width:8px; height:8px; border-radius:2px; background:#999; flex:none; }
+.chip span { color:var(--faint); font-variant-numeric:tabular-nums; font-size:11.5px; }
+.chip[aria-pressed="true"] span { color:#b9b2a3; }
+.hits { font-size:12.5px; color:var(--muted); margin:14px 0 0;
+  font-variant-numeric:tabular-nums; }
+.hits b { color:var(--ink); font-weight:600; }
+
+/* ---------- card grid ---------- */
+.grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(206px,1fr));
+  gap:16px; margin-top:16px; padding-bottom:6px; }
+.card { display:flex; flex-direction:column; gap:0; padding:0; overflow:hidden;
+  text-align:left; cursor:pointer; background:var(--card); border:1px solid var(--line);
+  border-radius:13px; box-shadow:var(--shadow); text-decoration:none; }
+.card:hover { border-color:#cbbfa4; }
+.card:hover .name { color:var(--gold); }
+.card .face { aspect-ratio:1/1; }
+.card .body { padding:12px 13px 14px; display:flex; flex-direction:column; gap:3px; }
+.card .name { font:400 18.5px/1.2 var(--serif); }
+.card .epithet { font-size:12.5px; color:var(--muted); }
+.card .meta { margin-top:6px; font-size:10.5px; letter-spacing:.1em;
+  text-transform:uppercase; color:var(--faint); }
+.card .doms { margin-top:5px; font-size:12px; color:#4b4539; line-height:1.45; }
+
+/* ---------- portrait / monogram ---------- */
+.face { position:relative; display:grid; place-items:center; overflow:hidden;
+  background:radial-gradient(120% 100% at 30% 0%, #f6efdc 0%, #e8dfc8 55%, #ddd2b6 100%); }
+.face img { width:100%; height:100%; display:block; object-fit:cover; object-position:50% 22%; }
+.face .mono { font:400 42px/1 var(--serif); color:#a98c47; opacity:.8; user-select:none; }
+.face .mono.small { font-size:22px; }
+
+/* ---------- entry ---------- */
+.crumb { margin:2px 0 18px; font-size:13px; }
+.crumb a { text-decoration:none; color:var(--muted); }
+.crumb a:hover { color:var(--ink); text-decoration:underline; text-underline-offset:2px; }
+.entry { display:grid; grid-template-columns:304px 1fr; gap:30px; align-items:start; }
+.entry .portrait { border:1px solid var(--line); border-radius:13px; overflow:hidden;
+  box-shadow:var(--shadow); aspect-ratio:1/1; display:grid; }
+.entry .portrait .face { width:100%; height:100%; }
+.entry h2 { margin:0; font:400 clamp(30px,4vw,40px)/1.1 var(--serif); letter-spacing:.01em; }
+.entry .tier { margin:0 0 6px; font-size:10.5px; letter-spacing:.16em;
+  text-transform:uppercase; color:var(--gold); }
+.entry .epithet { margin:6px 0 0; font:italic 400 17px/1.4 var(--serif); color:var(--muted); }
+.doms { display:flex; flex-wrap:wrap; gap:6px; margin:16px 0 0; }
+.doms .chip { cursor:pointer; }
+.fields { display:grid; grid-template-columns:max-content 1fr; gap:9px 20px;
+  margin:22px 0 0; padding:16px 0 0; border-top:1px solid var(--line); font-size:13.5px; }
+.fields dt { color:var(--faint); font-size:10.5px; letter-spacing:.09em;
+  text-transform:uppercase; padding-top:3px; }
+.fields dd { margin:0; color:#3a352c; }
+.summary { margin:22px 0 0; padding:18px 20px; background:var(--card);
+  border:1px solid var(--line); border-radius:13px; box-shadow:var(--shadow); }
+.summary p { margin:0; font-size:15.5px; }
+.summary p + p { margin-top:12px; }
+.summary .todo { color:var(--faint); font-style:italic; font-size:14.5px; }
+.summary .hint { margin-top:8px; font-size:12px; color:var(--faint); }
+.empty { text-align:center; color:var(--muted); padding:52px 20px; font-size:14.5px; }
+.empty b { display:block; font:400 20px/1.3 var(--serif); color:var(--ink); margin-bottom:4px; }
+.view[hidden] { display:none; }
+mark { background:#f5e2a5; color:inherit; border-radius:2px; padding:0 1px; }
+
+/* ---------- footer ---------- */
+.events { margin:16px 0 0; font-size:13px; }
+.events.none { color:var(--faint); }
+.events a { color:var(--muted); text-decoration:none; padding-bottom:1px;
+  border-bottom:1px solid var(--line); }
+.events a:hover { color:var(--ink); border-bottom-color:var(--gold); }
+footer { border-top:1px solid var(--line); padding:22px 0 54px; color:var(--faint);
+  font-size:12.5px; }
+footer a { color:var(--muted); }
+
+@media (max-width:760px) {
+  .wrap { padding:0 17px; }
+  .hero .wrap { padding-top:34px; padding-bottom:26px; }
+  .hero-stats { display:grid; grid-template-columns:1fr 1fr; gap:16px 20px; }
+  .toolbar { position:static; }
+  .grid { grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:12px; }
+  .card .name { font-size:16.5px; }
+  .entry { grid-template-columns:1fr; gap:20px; }
+  .entry .portrait { max-width:320px; }
+  .fields { grid-template-columns:1fr; gap:2px 0; }
+  .fields dt { padding-top:10px; }
+}
+@media print {
+  .toolbar, .crumb { display:none; }
+  body { background:#fff; }
+  .hero { color:#000; background:#fff; border-bottom:2px solid #000; }
+  .hero h1, .hero h1 em, .hero-stats .v { color:#000; }
+  .lede, .kicker, .hero-stats .k { color:#333; }
+  .card, .summary, .entry .portrait { box-shadow:none; }
+  .grid { grid-template-columns:repeat(3,1fr); }
+  .card { break-inside:avoid; }
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="kicker">Royal Commonwealth of Zeythari</p>
+    <h1>Astraia <em>— The Pantheon</em></h1>
+    <p class="lede">Every god of the Loom in one searchable index: their domains, their
+      holy symbols, their households, and the theology each one stands for — with the
+      portraits made for them.</p>
+    <div class="hero-stats">
+      <div><div class="v" id="statDeities">—</div><div class="k">Deities</div></div>
+      <div><div class="v" id="statTiers">—</div><div class="k">Generations</div></div>
+      <div><div class="v" id="statDomains">—</div><div class="k">Domains</div></div>
+      <div><div class="v" id="statPortraits">—</div><div class="k">Portraits</div></div>
+    </div>
+    <p class="doclink">
+      <a href="index.html">&larr; Master Timeline</a> &nbsp;&middot;&nbsp;
+      <a href="calendar.html">The Astraian Calendar</a>
+    </p>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+
+    <section class="view" id="view-all">
+      <div class="toolbar">
+        <div class="toolbar-row">
+          <div class="search">
+            <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="9" cy="9" r="6"/>
+              <path d="M13.5 13.5 18 18"/></svg>
+            <input id="q" type="search" placeholder="Search names, domains, symbols…  (press /)"
+                   aria-label="Search the pantheon">
+          </div>
+          <select class="mode" id="domain" aria-label="Filter by domain">
+            <option value="">Any domain</option>
+          </select>
+          <button class="ghost" id="reset">Reset filters</button>
+        </div>
+        <div class="chips" id="chips" aria-label="Filter by generation"></div>
+      </div>
+      <p class="hits" id="hits" aria-live="polite"></p>
+      <div class="grid" id="cards"></div>
+    </section>
+
+    <section class="view" id="view-deity" hidden>
+      <p class="crumb"><a href="#" id="back">&larr; All deities</a></p>
+      <div id="entry"></div>
+    </section>
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap" id="genLine"></div>
+</footer>
+
+<script type="application/json" id="data">{"source":"Astraia_Pantheon.md","deities":[{"name":"Aevysera","slug":"aevysera","title":"the Unanchored One","tier":"First Goddess","house":"Court Beneath","doms":["Air","Earth","Fire","Water"],"fields":[["House","Court Beneath"],["Office","First Creation of the Loom"],["Holy symbol","Four-pointed elemental spiral"],["Status","Imprisoned in the Abyss; unremembered by all gods except the Elders"]],"summary":["The Loom's first attempt at a god, and its only attempt at totality in a single vessel: she held all four elements at once and shaped the world with them — continents from Earth, oceans from Water, sky from Air, the world's inner fire from Fire. Wholeness turned out not to be identity; alone with everything, she was still alone. The Four Elders would not destroy her, so they bound her in the Abyss instead and struck the compromise that unraveled her name: no god born after her banishment knows she existed, except the four who put her there."],"events":2,"img":"portraits/aevysera.webp"},{"name":"Kairon","slug":"kairon","title":"god of Truth","tier":"Elder","house":"Oikos Solara","doms":["Truth"],"fields":[["House","Oikos Solara"],["Office","King of Oikos Solara"],["Holy symbol","Flame and pillar of light"]],"summary":["Kairon is the flame that does not flicker: the Elder of Truth, and by the Primal Council's own election King of the Primal Court and Oikos Solara. He is not cruel; he is exact — he does not lie, cannot be lied to for long, and has never reversed a judgment once truth had settled it. His household is his proof of principle: a chivalric order built on the claim that devotion, properly ordered, is architecture rather than weakness."],"events":8,"img":"portraits/kairon.webp"},{"name":"Azrakel","slug":"azrakel","title":"god of Order","tier":"Elder","house":"Oikos Aureate","doms":["Order"],"fields":[["House","Oikos Aureate"],["Office","Co-Archon of Oikos Aureate"],["Holy symbol","Square containing a circle"]],"summary":["Azrakel is possibility given shape before it is given permission: the Elder of Order, who arranged what could be out of the raw structure Kairon had defined as what is. His symbol, a perfect square containing a circle, is the oldest piece of Astraian geometry — the bounded holding the boundless. Co-Archon of Oikos Aureate beside Ravak, he rules by architecture rather than decree, and the Abduction that violated his halls and his daughter is a wound the Golden House has never closed."],"events":1,"img":"portraits/azrakel.webp"},{"name":"Aequitus","slug":"aequitus","title":"god of Law","tier":"Elder","house":"Oikos Solara","doms":["Law"],"fields":[["House","Oikos Solara"],["Office","Seneschal of Oikos Solara"],["Holy symbol","Scale with a single flame"]],"summary":["Aequitus is the Elder of Law, appointed Kairon's Seneschal in the ordering of the Primal Court: the one who took what is and what could be and asked what things must do. Where Kairon is absolute and unmoving, he is absolute and deliberative, and he took longer than any other Elder to condemn Azharek — not from mercy but from thoroughness. His symbol, a balanced scale bearing a single flame, marries truth to impartial weighing: law that answers to fact rather than convenience."],"events":3,"img":"portraits/aequitus.webp"},{"name":"Ravak","slug":"ravak","title":"god of Wrath","tier":"Elder","house":"Oikos Aureate","doms":["Wrath"],"fields":[["House","Oikos Aureate"],["Office","Co-Archon of Oikos Aureate"],["Holy symbol","Burning broken crown"]],"summary":["Ravak is the Elder of Wrath and co-Archon of Oikos Aureate: where Azrakel builds the frame, he burns away whatever does not fit inside it. His fire is not rage without purpose but judgment that acts before deliberation has finished — the necessary counterweight to Aequitus's patience. His symbol is a broken crown engulfed in fire, and no Consort was made to soften him directly; Azyrra was made instead to transform what his fire leaves behind."],"events":2,"img":"portraits/ravak.webp"},{"name":"Azharek","slug":"azharek","title":"god of Dominion and Fear","tier":"Brother","house":"Court Beneath","doms":["Dominion","Fear"],"fields":[["House","Court Beneath"],["Office","Former Anax of Oikos Kratistos"],["Holy symbol","Thorned chain and scepter"],["Fate","Slain in mortal form; judged; banished to the Abyss"]],"summary":["Azharek is the god of Dominion and Fear, one cosmic moment short of the rank of Elder and never reconciled to the difference. He was not evil in the way mortals use the word: he was the form a universe takes when it must preserve and erase in the same breath — where Kairon defined truth he defined control, and where Aequitus governed law he governed power unconstrained by it. Slain in mortal form, judged and banished to the Abyss, he remains the proof that a wound in creation can scar."],"events":10,"img":"portraits/azharek.webp"},{"name":"Arkanor","slug":"arkanor","title":"god of Leadership and Valor","tier":"Brother","house":"Sah'jarim","doms":["Leadership","Valor"],"fields":[["House","Sah'jarim"],["Office","Founder and former Kyrios of Oikos Kratistos"],["Holy symbol","Laurel-crowned lion"],["Status","Wed to Selanna; stands among the Primes as proof that recoil need not become ruin"]],"summary":["Arkanor is the god of Leadership and Valor: the gentler surge that followed his brother's emergence, harmonizing where Azharek fractured. He moves gods and mortals through presence alone — kings follow him willingly and armies find courage in his voice — and the seat the Primal Court offered him while refusing his brother changed everything. Veritarch and founder of Oikos Kratistos, later stripped and exiled to Sah'jarim, he stands as proof that recoil need not become ruin."],"events":4,"img":"portraits/arkanor.webp"},{"name":"Seraphiae","slug":"seraphiae","title":"","tier":"Consort","house":"Oikos Solara","doms":["Grace","Femininity"],"fields":[["Consort","Kairon"],["House","Oikos Solara"],["Office","Queen of Oikos Solara"],["Holy symbol","A silver veil issuing from a pearl-set diadem and encircling a golden flame."]],"summary":["Seraphiae made Truth beloved rather than merely real: Kairon's Queen and Beloved in Oikos Solara, she is the grace his flame does not by itself provide, and her theology holds that to serve what is true, wholly and gladly, is itself a form of truth. With Sophisra she is Intercessor for mortal women, who pray to her rather than to Kairon directly. With Lysara and Solaya she forms the Triad — Light holds, Grace opens, Life restores — and she heals what neither can touch: grief, despair, and the ruin suffering leaves behind, by grace alone."],"events":7,"img":"portraits/seraphiae.webp"},{"name":"Endara","slug":"endara","title":"","tier":"Consort","house":"Oikos Aureate","doms":["Endurance","Discipline"],"fields":[["Consort","Azrakel"],["House","Oikos Aureate"],["Office","Consort of Oikos Aureate"],["Holy symbol","A braided cord wrapped around a standing stone"]],"summary":["Endara taught Order how to endure rather than merely command. Bound and collared to Azrakel in Oikos Aureate, she carries Endurance and Discipline as disciplines in the oldest sense: the patient, repeated holding of a shape until it becomes permanent — cord that does not fray around stone that does not move. She pleaded uselessly when Azharek took Serayne from her husband's halls, the one act of open grief the myth-cycles record."],"events":1,"img":"portraits/endara.webp"},{"name":"Sophisra","slug":"sophisra","title":"","tier":"Consort","house":"Oikos Solara","doms":["Wisdom","Judgment"],"fields":[["Consort","Aequitus"],["House","Oikos Solara"],["Office","Lady Paramount of Oikos Solara"],["Holy symbol","A single flame resting atop an open scroll."]],"summary":["Sophisra taught Law how to choose: paired with Aequitus, she weighs wisdom against judgment rather than letter against letter, and it is this — not raw legal force — that makes his law survivable rather than merely absolute. Her symbol, an owl atop a scroll, is fittingly literal for a goddess whose entire function is to read the law and know when a strict reading is not the same as justice. With Seraphiae she is Intercessor for mortal women, Lady Paramount of the Queen, and deliberately the quieter, more scholarly of the two."],"events":2,"img":"portraits/sophisra.webp"},{"name":"Azyrra","slug":"azyrra","title":"","tier":"Consort","house":"Oikos Aureate","doms":["Magic","Chaos"],"fields":[["Consort","Ravak"],["House","Oikos Aureate"],["Office","Consort of Oikos Aureate"],["Holy symbol","A swirling vortex of three chaotic arcs"]],"summary":["Azyrra taught Wrath how to transform rather than only cleanse, drawing magic out of the chaos Ravak's fires leave behind. Bound and collared to him in Oikos Aureate, she is nonetheless the pantheon's most independently active Consort: it was she who reached beyond the veil of stars in the Age of Dawning and, with her siblings' reluctant aid, tore a dying star free to bind above Astraia as Aelyr. Her symbol, a vortex of three chaotic arcs, is a power never meant to be orderly, only useful — and magic in Astraia descends from her example."],"events":9,"img":"portraits/azyrra.webp"},{"name":"Selanna","slug":"selanna","title":"","tier":"Consort","house":"Sah'jarim","doms":["Submission","Loyalty"],"fields":[["Consort","Arkanor"],["House","Sah'jarim"],["Office","Former Synkoitis of Oikos Kratistos"],["Holy symbol","A bowed knot made of silk"]],"summary":["Selanna is the only Consort not paired to an Elder, and the only one to enter the pantheon after the Ten Primes had otherwise completed themselves. Wed to Arkanor and given the seat of Synkoitis in his self-founded Oikos Kratistos, her domains of Submission and Loyalty mirror Endara's in substance but arrive by different means: not collared by rite, but bound by her own devotion to a husband the Elders had not fully welcomed. Her symbol, a thornless black rose around a switch, is beauty made deliberately without defense — discipline chosen rather than imposed."],"events":3,"img":"portraits/selanna.webp"},{"name":"Varek","slug":"varek","title":"","tier":"Firstborn","house":"Oikos Solara / Oikos Timēs kai Phylakēs","doms":["War","Glory","Honor"],"fields":[["Birth order","1st (Firstborn Twin)"],["Parents","Kairon × Seraphiae"],["House","Oikos Solara / Oikos Timēs kai Phylakēs"],["Office","Polemarch of the Veridai; Archangel; Hypatos of Honor (Oikos Timēs kai Phylakēs)"],["Holy symbol","A blazing sword raised upward"]],"summary":["Varek is the god of War, Glory and Honor, Polemarch of the Veridai and Firstborn twin of Zyri. His blazing sword, raised straight upward with its flame trailing rather than surrounding the blade, is war and honor made instrument: truth carried into the field rather than spoken from a throne, and challenge offered openly rather than from ambush. Glory, in his theology, is a consequence of the strike rather than a quality of the metal — earned in the swing, not painted on beforehand."],"events":7,"img":"portraits/varek.webp"},{"name":"Zyri","slug":"zyri","title":"","tier":"Firstborn","house":"Oikos Timēs kai Phylakēs","doms":["Moon","Courage","Yielding"],"fields":[["Birth order","2nd (Firstborn Twin)"],["Parents","Kairon × Seraphiae"],["House","Oikos Timēs kai Phylakēs"],["Office","Doulē of the Hypatos of Honor (Oikos Timēs kai Phylakēs)"],["Holy symbol","A crescent moon cradling a small star"]],"summary":["Zyri is the goddess of the Moon, Courage and Yielding, Firstborn twin of Varek and wed to him in the Consecrated Bond. Her crescent cradling a small star set off center toward its lower horn reads courage not as the absence of fear but as guardianship offered to something more fragile than oneself: the larger keeping the smaller safe. That incomplete, watchful light is the moon's own — never as bright as full day, present regardless."],"events":3,"img":"portraits/zyri.webp"},{"name":"Serayne","slug":"serayne","title":"","tier":"Firstborn","house":"Court Beneath","doms":["Apostasy","Servitude"],"fields":[["Birth order","3rd"],["Parents","Azrakel × Endara"],["House","Court Beneath"],["Office","Apostate Daughter of Oikos Aureate"],["Holy symbol","A cracked crown bound by a silken ribbon (apostate — see Tier Eight, “The Apostasy”)"]],"summary":["Serayne is the goddess of Apostasy and Servitude: Azrakel and Endara's daughter, carried away by Azharek in the Abduction and choosing the Abyss freely before the assembled Primes. She is unusual among the gods in having worn two symbols in sequence rather than one — first a rose bound by a silken ribbon, near-identical in spirit to Selanna's, and after her Fall a cracked crown bound by the same ribbon, the one change the ribbon did not survive. It is the later symbol her apostate cult carries today."],"events":5,"img":"portraits/serayne.webp"},{"name":"Lysara","slug":"lysara","title":"","tier":"Firstborn","house":"Oikos Solara","doms":["Healing","Life","Motherhood","Hope"],"fields":[["Birth order","4th"],["Parents","Kairon × Seraphiae"],["House","Oikos Solara"],["Office","Princess of Oikos Solara"],["Holy symbol","Hands cupping a blooming lily"]],"summary":["Lysara is the goddess of Healing, Life, Motherhood and Hope, whose symbol is a pair of hands cupping a lily in full bloom, deliberately shown without weapon, scale or any other tool of judgment nearby. The cupped hands are care offered directly, hand to hand, rather than administered through office or ritual distance; the lily in bloom rather than in bud is life at the point it is most vulnerable and most worth protecting. With Seraphiae and Solaya she forms the Triad, wholly given to people: Light holds, Grace opens, Life restores."],"events":3,"img":"portraits/lysara.webp"},{"name":"Aurista","slug":"aurista","title":"","tier":"Firstborn","house":"Oikos Solara","doms":["Prosperity","Trade","Contracts"],"fields":[["Birth order","5th"],["Parents","Aequitus × Sophisra"],["House","Oikos Solara"],["Office","Princess of Oikos Solara"],["Holy symbol","Two interlocking coins circled by a quill"]],"summary":["Aurista is the goddess of Prosperity, Trade and Contracts, whose symbol — two interlocking coins circled by a single quill — begins her theology with exchange as mutual rather than one-directional: trade that binds two parties rather than simply moving wealth from one to the other. The circling quill is the record that legitimizes the exchange, for a trade unwritten, in her doctrine, is a trade unfinished whatever goods have already changed hands. She is invoked wherever value must be agreed as well as measured."],"events":0,"img":"portraits/aurista.webp"},{"name":"Seraifi","slug":"seraifi","title":"","tier":"Firstborn","house":"Oikos Solara","doms":["Art","Inspiration","Knowledge"],"fields":[["Birth order","6th"],["Parents","Aequitus × Sophisra"],["House","Oikos Solara"],["Office","Princess of Oikos Solara"],["Holy symbol","A quill crossed with a paintbrush in a sunburst"]],"summary":["Seraifi is the goddess of Art, Inspiration and Knowledge, whose symbol — a quill crossed with a paintbrush inside a sunburst — holds the written and the painted to be two faces of one inspiration rather than rival crafts. The sunburst is true insight: sudden and illuminating rather than slowly accumulated. Her faithful consider ranking one art above another a small betrayal of her, and no sanctioned casting draws either tool longer or more prominent than the other."],"events":0,"img":"portraits/seraifi.webp"},{"name":"Obscyra","slug":"obscyra","title":"","tier":"Firstborn","house":"Oikos Aureate","doms":["Trickery","Secrets","Silence","Lies"],"fields":[["Birth order","7th"],["Parents","Ravak × Azyrra"],["House","Oikos Aureate"],["Office","Former Kyria of the Interim Oikos Kratistos"],["Holy symbol","A mask split into shadow and light"]],"summary":["Obscyra is the goddess of Trickery, Secrets, Silence and Lies: Ravak and Azyrra's daughter, and the most difficult deity in the pantheon to render because she is not merely hidden but inconsistently perceived. Her symbol is a mask split evenly down its center into shadow and light — secrets that protect and secrets that harm, lies that wound and lies that spare, drawn from one source and impossible to separate. The even split refuses to name either half the true one, and her doctrine declines to say which half you are seeing."],"events":1,"img":"portraits/obscyra.webp"},{"name":"Thaldrin","slug":"thaldrin","title":"","tier":"Equilibrant","house":"Oikos Aureate","doms":["Craft","Forge","Work"],"fields":[["House","Oikos Aureate"],["Office","Equilibrant; no formal office"],["Holy symbol","Hammer striking an anvil"],["Mentor","Azrakel & Endara"],["Corrects","Value found only in power and authority"]],"summary":["Thaldrin is the god of Craft, Forge and Work, mentored by Azrakel and Endara: he inherited Order's structure and Discipline's endurance and directed both toward creation rather than authority. His symbol, a hammer striking an anvil, is among the simplest in the pantheon and among the most widely understood: labor transformed into permanence. He sanctifies the lives the Elders and Primes never touched, those who neither rule nor judge nor conquer but simply work, and holds that work has dignity regardless of status."],"events":0,"img":"portraits/thaldrin.webp"},{"name":"Tessara","slug":"tessara","title":"the Greenwarden, Wife of the Kyrios","tier":"Equilibrant","house":"Oikos Kratistos","doms":["Nature","Harvest","Freedom (within Nature)"],"fields":[["House","Oikos Kratistos"],["Office","Despoina of Oikos Kratistos; Equilibrant"],["Holy symbol","A leaf encircling a droplet"],["Mentor","Lysara"],["Corrects","Purpose imposed against a thing's own nature"]],"summary":["Tessara is the goddess of Nature, Harvest and Freedom within Nature, mentored by Lysara: she inherited her teacher's devotion to life and turned it from healing toward growth itself. Her symbol, a leaf encircling a droplet, is nourishment without excess and freedom held inside its natural limit. She is the Loom's correction to the oldest instinct in the pantheon — directing a thing toward a purpose that is not its own — and her freedom is neither autonomy nor the absence of limits, but each thing becoming fully what it is."],"events":2,"img":"portraits/tessara.webp"},{"name":"Aequora","slug":"aequora","title":"","tier":"Equilibrant","house":"Oikos Solara","doms":["Justice","Mercy"],"fields":[["House","Oikos Solara"],["Office","Equilibrant; no formal office"],["Holy symbol","A sword balanced on a feather"],["Mentor","Aequitus & Sophisra"],["Corrects","Law without compassion"]],"summary":["Aequora is the goddess of Justice and Mercy, mentored jointly by Aequitus and Sophisra: Law's commitment to principle and Wisdom's concern for circumstance. Her sword balanced upon a feather holds that justice must remain strong enough to matter and merciful enough to deserve obedience. She rejects the mortal assumption that the two stand in conflict at all: mercy without justice becomes favoritism, justice without mercy becomes cruelty, and either pursued in isolation eventually undermines itself."],"events":0,"img":"portraits/aequora.webp"},{"name":"Solaya","slug":"solaya","title":"","tier":"Equilibrant","house":"Oikos Solara","doms":["Light","Family","Forgiveness","Deliverance"],"fields":[["House","Oikos Solara"],["Office","Equilibrant; no formal office"],["Holy symbol","A radiant sun with twelve rays"],["Mentor","Seraphiae"],["Corrects","Broken bonds and unreconciled divisions"]],"summary":["Solaya is the goddess of Light, Family, Forgiveness and Deliverance, mentored by Seraphiae: together they are Astraia's complementary lights, moonlight that guides the lost and sunlight that restores what has been found. Her radiant sun of twelve rays marks the hours of the old Astraian day and the continual renewal of mercy. Though often mistaken for a simple solar deity, her theology centers on reconciliation — divided siblings, estranged children, abandoned peoples, and wounds too old to heal through judgment alone."],"events":0,"img":"portraits/solaya.webp"},{"name":"Mystrielle","slug":"mystrielle","title":"","tier":"Equilibrant","house":"Unaffiliated — answers to no Oikos","doms":["Fate","Memory","Passage"],"fields":[["House","Unaffiliated — answers to no Oikos"],["Office","Direct Manifestation of the Loom"],["Holy symbol","A spinning wheel encircled by three interwoven threads"],["Mentor","None (manifested directly by the Loom)"],["Corrects","Consequences forgotten by history"]],"summary":["Mystrielle is the goddess of Fate, Memory and Passage: the only Equilibrant shaped directly by the Loom rather than mentored by one of its children. She keeps no household, serves no Prime, and stands apart from the rivalries that define the rest of the pantheon, and her spinning wheel of three interwoven threads is the closest image among the gods to the Loom's own spindle. Scholars quietly regard her as the nearest thing the Loom has produced to a voice of its own — not an incarnation, not an avatar, merely the god whose concerns most resemble the Cosmic Order's."],"events":1,"img":"portraits/mystrielle.webp"},{"name":"Zephyra","slug":"zephyra","title":"","tier":"Equilibrant","house":"Oikos Solara","doms":["Sea","Wind","Navigation"],"fields":[["House","Oikos Solara"],["Office","Equilibrant; called the Lady of the Horizon among coastal peoples"],["Holy symbol","A silver compass rose bearing a white sail at its center"],["Mentor","Zyri"],["Corrects","The problem of direction and transition"]],"summary":["Zephyra is the goddess of Sea, Wind and Navigation, mentored by Zyri, whose moonlit guidance complements her own mastery of journeys and direction. Her silver compass rose bearing a white sail holds destination and the means of reaching it in a single image. Mortals know her as mistress of oceans, tides and favorable winds, but theologians argue that Navigation is her truest domain: the question every mortal eventually faces, where do I go from here, which few of the earlier gods ever concerned themselves with."],"events":0,"img":"portraits/zephyra.webp"},{"name":"Neythros","slug":"neythros","title":"","tier":"Equilibrant","house":"Oikos Aureate","doms":["Death","Decay","Disease"],"fields":[["House","Oikos Aureate"],["Office","Equilibrant of Oikos Aureate; no formal office"],["Holy symbol","A blackened leaf resting within a ring of pale mushrooms"],["Mentor","Mystrielle"],["Corrects","Mortality denied or misunderstood"]],"summary":["Neythros is the god of Death, Decay and Disease, mentored by Mystrielle: he inherited her comfort with endings and turned it from passage toward the ending itself. He emerged because mortals kept treating death as an interruption rather than a natural consequence of life, and he exists to embody what they preferred to ignore. His blackened leaf within a ring of pale mushrooms holds that nothing remains unchanged forever: all structures weaken, all empires crumble, and every living thing returns what it borrowed from the world."],"events":0,"img":"portraits/neythros.webp"},{"name":"Kesrin","slug":"kesrin","title":"","tier":"Equilibrant","house":"Oikos Aureate","doms":["Luck","Fortune","Reversal"],"fields":[["House","Oikos Aureate"],["Office","Former Kyrios of the Interim Oikos Kratistos"],["Holy symbol","A coin split evenly into light and shadow, caught mid-spin with neither face shown"],["Mentor","Obscyra"],["Corrects","The belief that every outcome must be earned or willed"]],"summary":["Kesrin is the god of Luck, Fortune and Reversal, said to have been mentored by Obscyra — or so the record says, and so it will go on saying for as long as her secret holds. His coin, split evenly into light and shadow and caught mid-spin, is the one holy image in the pantheon deliberately built never to resolve. He manifested in the unsettled wake of Azyrra's Eyes to speak plainly for an outcome that answers to nothing at all — not worth, not virtue, not law, not even the Weave's own inheritance."],"events":2,"img":"portraits/kesrin.webp"},{"name":"Tenyros","slug":"tenyros","title":"","tier":"Equilibrant","house":"Oikos Aureate","doms":["Orphaned Devotion","Vows Outlived","the Unclaimed Faithful"],"fields":[["House","Oikos Aureate"],["Office","Equilibrant of Oikos Aureate; no formal office"],["Holy symbol","An unspent coin laid upon closed eyes"],["Mentor","Obscyra"],["Corrects","Devotion left with nowhere sanctioned to go"]],"summary":["Tenyros is the god of Orphaned Devotion, Vows Outlived and the Unclaimed Faithful, mentored by Obscyra and manifested during the Long Stewardship in answer to a wound the Court believed already closed. When Azharek fell, three peoples were orphaned by a single judgment, with nowhere sanctioned to place what remained of their devotion. His unspent coin laid upon closed eyes is a vow outlasting the one who is owed it: payment kept rather than spent, on behalf of an obligation never formally discharged."],"events":1,"img":"portraits/tenyros.webp"},{"name":"Aurevia","slug":"aurevia","title":"","tier":"Equilibrant","house":"Oikos Aureate","doms":["War-craft","Espionage","Field Medicine"],"fields":[["House","Oikos Aureate"],["Office","Equilibrant of Oikos Aureate; no formal office"],["Holy symbol","A veiled sword"],["Mentor","Vaskyra"],["Corrects","The war fought without banners, which open command cannot reach"]],"summary":["Aurevia is the goddess of War-craft, Espionage and Field Medicine, the manifestation of a gap older doctrines of war left unaddressed: the acts that decide victory before armies ever meet. Where Varek governs the visible battlefield she governs the hidden war of scouts, spies, couriers, strategists, bodyguards and healers, and her veiled sword is a power whose effectiveness requires neither recognition nor witness. Alone among the Equilibrants she was mentored by Vaskyra rather than an Elder, Consort or Firstborn, and Aureate theologians call her the student who surpassed her teacher."],"events":0,"img":"portraits/aurevia.webp"},{"name":"Elowen","slug":"elowen","title":"Lady of Blossoming","tier":"Lost Household","house":"","doms":["Spring","Fertility","Becoming"],"fields":[["Status","Minor deity; holds no House"]],"summary":["Elowen, Lady of Blossoming, governs beginnings: the spring, the orchard, the field, the courtship, the pregnancy, and the renewal that follows every ending. Her teaching is a single chain — every blossom is a promise, every child a seed, every seed a future. She is not motherhood in Lysara's sense nor harvest in Tessara's: she governs the becoming, the moment before a thing is what it will be. No Great House has ever kept a goddess of beginnings, and her shrines are an orchard bough or a bare branch tied with cord."],"events":0,"img":null},{"name":"Valthor","slug":"valthor","title":"Lord of Lineage","tier":"Lost Household","house":"","doms":["Fatherhood","Lineage","Obligation"],"fields":[["Status","Minor deity; holds no House"]],"summary":["Valthor, Lord of Lineage, governs what a man owes to those under his authority and what a household owes to its own future — not sovereignty, which is Arkanor's, nor domination, which was Azharek's. His older and lesser teaching binds the man to the household's future and asks of him a debt rather than a throne: a king may rule a kingdom, but a father rules a future. He is patron of founders, of fathers, and of the household head who answers to those he keeps."],"events":0,"img":null},{"name":"Nekyra","slug":"nekyra","title":"Lady of the Last Bloom","tier":"Lost Household","house":"","doms":["Peaceful Endings","Acceptance","Completion"],"fields":[["Status","Minor deity; holds no House"]],"summary":["Nekyra, Lady of the Last Bloom, governs the final season of a thing: not death as punishment, decay or disease, which are Neythros's, nor Passage, which is Mystrielle's. She teaches why an ending can be beautiful, and her old priests said it plainly — Neythros tends what dies; Nekyra teaches why death must be beautiful. Where the established faiths reduce death to administration, passage, correction and judgment, she restores its meaning."],"events":0,"img":null},{"name":"Caedron","slug":"caedron","title":"Lord of Stewardship","tier":"Secondborn","house":"Oikos Kratistos","doms":["Stewardship","Duty","Responsibility"],"fields":[["Parents","Arkanor × Selanna"],["House","Oikos Kratistos"],["Office","Kyrios of Oikos Kratistos"],["Holy symbol","A hand cupped beneath an unlit lamp"],["Status","Kyrios of the re-founded Oikos Kratistos"]],"summary":["Caedron, Lord of Stewardship and Kyrios of the re-founded Oikos Kratistos, is built broad and settled rather than towering, and wears the plain regalia of an office-holder because Kratistan doctrine as he rewrote it no longer trusts ornament to mean anything a man's conduct has not first earned. He inherited his father's belief in absolute authority and never questioned that power belongs entirely to the head of a household; under his law a family's members are held as the household's property rather than as persons with rights or consent."],"events":2,"img":"portraits/caedron.webp"},{"name":"Valric","slug":"valric","title":"Lord of Fellowship","tier":"Secondborn","house":"Oikos Kratistos","doms":["Fellowship","Brotherhood","Unity"],"fields":[["Parents","Arkanor × Selanna"],["House","Oikos Kratistos"],["Office","Anax of Oikos Kratistos"],["Holy symbol","Two crossed spears bound at the haft by a single cord"],["Status","Anax of the re-founded Oikos Kratistos"]],"summary":["Valric, Lord of Fellowship and Anax of the re-founded Oikos Kratistos, is the warmer of Arkanor's sons and rarely depicted alone, since his whole theology denies that a man's worth can be measured while he stands by himself. Where Caedron's loyalty runs downward, a lord's duty to those he keeps, Valric's runs sideways — to the men who stand beside him with nothing above or beneath the bond between them. No man stands alone, and he is patron of comrades, brotherhoods, companies and guilds."],"events":1,"img":"portraits/valric.webp"},{"name":"Kaelor","slug":"kaelor","title":"Lord of Resolve","tier":"Secondborn","house":"Oikos Aureate","doms":["Resolve","Survival","Defiance"],"fields":[["Parents","Ravak × Azyrra"],["House","Oikos Aureate"],["Office","Prince of Oikos Aureate"],["Holy symbol","A cracked shield that has never been replaced"],["Status","Honored Son and Heir of Oikos Aureate"]],"summary":["Kaelor, Lord of Resolve, was begotten by Ravak and Azyrra in the same years that produced Obscyra but never manifested into full godhood until centuries after his mother's silencing, when Astraia's need for him had grown large enough for the Loom to draw him fully into being. Scarred rather than beautiful and weathered rather than crowned, he is shown standing after battle rather than winning it, plainly still counting the cost. Ravak gave him the will to keep fighting past the point most gods would call the fight decided; Azyrra gave him the capacity to adapt to a wound rather than merely endure it unchanged."],"events":0,"img":"portraits/kaelor.webp"},{"name":"Caldros","slug":"caldros","title":"Lord of Vigilance","tier":"Secondborn","house":"Oikos Aureate / Oikos Timēs kai Phylakēs","doms":["Vigilance","Duty","Guardianship"],"fields":[["Parents","Azrakel × Endara"],["House","Oikos Aureate / Oikos Timēs kai Phylakēs"],["Office","Prince of Oikos Aureate; Hypatos of Vigilance (Oikos Timēs kai Phylakēs)"],["Holy symbol","An unblinking eye set within a closed gate"]],"summary":["Caldros, Lord of Vigilance, was born to Azrakel and Endara in the long years after the Abduction, and Golden House theologians are exact about the sequence because the sequence is the entire point: no child born afterward to that household has ever been permitted to forget what his birth was meant to answer. Where Serayne became beauty inseparable from submission and was lost to it, Caldros became the vigilance that ensures no second daughter is taken. Azrakel gave him Order's exacting frame and Endara the capacity to hold one posture without complaint, producing not a conqueror but the labor that keeps both possible."],"events":2,"img":"portraits/caldros.webp"},{"name":"Elaris","slug":"elaris","title":"Lady of Beauty, Love, and Sacred Submission","tier":"Secondborn","house":"Oikos Timēs kai Phylakēs","doms":["Beauty","Love","Sacred Submission"],"fields":[["Parents","Kairon × Seraphiae"],["House","Oikos Timēs kai Phylakēs"],["Office","Doulē of the Hypatos of Vigilance (Oikos Timēs kai Phylakēs)"],["Holy symbol","A veiled lily bound at the stem by a golden thread"]],"summary":["Elaris, Lady of Beauty, Love and Sacred Submission, is Kairon and Seraphiae's daughter, born late enough that Solaran genealogists once debated whether to count her among the Firstborn at all. She is not an Equilibrant and was never mentored into her domain: she was born into it. Her veiled lily bound at the stem by a golden thread holds that beauty is completed by the veil that composes it rather than concealed by it, and that what the thread binds was never resistant to the binding — which her faithful call the whole of her theology in a single image."],"events":2,"img":"portraits/elaris.webp"},{"name":"Isyra","slug":"isyra","title":"Lady of Belonging, the Hearthkeeper","tier":"Secondborn","house":"Oikos Kratistos","doms":["Home","Hearth","Belonging"],"fields":[["Parents","Arkanor x Selanna"],["House","Oikos Kratistos"],["Office","Synkoitis of Oikos Kratistos"],["Holy symbol","A key suspended within a ring of firelight"],["Status","Synkoitis of the re-founded Oikos Kratistos"]],"summary":["Isyra, Lady of Belonging and the Hearthkeeper, is Synkoitis of the re-founded Oikos Kratistos: Arkanor and Selanna's daughter, born too young to follow her parents into exile and too young to understand why Heaven had divided around her family, left in Heaven under the Primal Court's protection and entrusted at Lysara's own request to Oikos Solara. She was raised among healers and caretakers in a household that had never needed to teach her that love and ownership were different things. Lysara said of her that she loves so deeply she becomes part of what she loves."],"events":3,"img":"portraits/isyra.webp"},{"name":"Vaskyra","slug":"vaskyra","title":"the Faithful Instrument","tier":"Secondborn","house":"Oikos Aureate","doms":["Obedience","Subjugation","Ferocity"],"fields":[["Parents","Ravak × Azyrra"],["House","Oikos Aureate"],["Office","Ravak's Hand; holds no formal office"],["Holy symbol","Leash drawn into a fused fist"],["Status","Ravak's Hand; holds no formal office within Aureate and has never sought one"]],"summary":["Vaskyra, the Faithful Instrument, was not manifested to fill an absence but to correct a misreading: Ravak already had a daughter in Obscyra, and for long centuries he mistook her stillness for the obedience he wanted from a daughter. She has no self standing between her father's word and its execution, and she wants what she is told to want — Aureate priests insist this is not restraint, since a restrained will still has something left to restrain. She fights close and unarmed by preference, and her Weavefire moves through contact rather than being cast."],"events":0,"img":"portraits/vaskyra.webp"}],"tiers":["First Goddess","Elder","Brother","Consort","Firstborn","Equilibrant","Lost Household","Secondborn"],"domains":["Acceptance","Air","Apostasy","Art","Beauty","Becoming","Belonging","Brotherhood","Chaos","Completion","Contracts","Courage","Craft","Death","Decay","Defiance","Deliverance","Discipline","Disease","Dominion","Duty","Earth","Endurance","Espionage","Family","Fate","Fatherhood","Fear","Fellowship","Femininity","Ferocity","Fertility","Field Medicine","Fire","Forge","Forgiveness","Fortune","Freedom (within Nature)","Glory","Grace","Guardianship","Harvest","Healing","Hearth","Home","Honor","Hope","Inspiration","Judgment","Justice","Knowledge","Law","Leadership","Lies","Life","Light","Lineage","Love","Loyalty","Luck","Magic","Memory","Mercy","Moon","Motherhood","Nature","Navigation","Obedience","Obligation","Order","Orphaned Devotion","Passage","Peaceful Endings","Prosperity","Resolve","Responsibility","Reversal","Sacred Submission","Sea","Secrets","Servitude","Silence","Spring","Stewardship","Subjugation","Submission","Survival","the Unclaimed Faithful","Trade","Trickery","Truth","Unity","Valor","Vigilance","Vows Outlived","War","War-craft","Water","Wind","Wisdom","Work","Wrath","Yielding"],"portraits":36}</script>
+<script>
+(function () {
+  "use strict";
+
+  var DATA = JSON.parse(document.getElementById("data").textContent);
+  var state = { q: "", tier: "", domain: "" };
+
+  var nf = new Intl.NumberFormat("en-US");
+  function el(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text !== undefined && text !== null) e.textContent = text;
+    return e;
+  }
+
+  function highlight(node, text, q) {
+    text = text === null || text === undefined ? "" : String(text);
+    if (!q) { node.textContent = text; return; }
+    var lower = text.toLowerCase(), ql = q.toLowerCase(), from = 0, i;
+    while ((i = lower.indexOf(ql, from)) !== -1) {
+      if (i > from) node.appendChild(document.createTextNode(text.slice(from, i)));
+      var m = document.createElement("mark");
+      m.textContent = text.slice(i, i + ql.length);
+      node.appendChild(m);
+      from = i + ql.length;
+    }
+    if (from < text.length) node.appendChild(document.createTextNode(text.slice(from)));
+    if (!node.childNodes.length) node.textContent = text;
+  }
+
+  function face(d, small) {
+    var box = el("div", "face");
+    if (d.img) {
+      var img = document.createElement("img");
+      img.src = d.img;
+      img.alt = "Portrait of " + d.name;
+      img.loading = "lazy";
+      img.decoding = "async";
+      box.appendChild(img);
+    } else {
+      box.appendChild(el("span", small ? "mono small" : "mono", d.name.charAt(0)));
+    }
+    return box;
+  }
+
+  function matches(d) {
+    if (state.tier && d.tier !== state.tier) return false;
+    if (state.domain && d.doms.indexOf(state.domain) === -1) return false;
+    if (state.q) {
+      var hay = [d.name, d.title, d.tier, d.doms.join(" "), d.summary.join(" "),
+                 d.fields.map(function (f) { return f[1]; }).join(" ")]
+        .join(" ").toLowerCase();
+      if (hay.indexOf(state.q.toLowerCase()) === -1) return false;
+    }
+    return true;
+  }
+
+  function card(d) {
+    var a = el("a", "card");
+    a.href = "#" + d.slug;
+    a.appendChild(face(d, false));
+    var body = el("div", "body");
+    var name = el("span", "name");
+    highlight(name, d.name, state.q);
+    body.appendChild(name);
+    if (d.title) body.appendChild(el("span", "epithet", d.title));
+    var meta = [d.tier].filter(Boolean).join(" · ");
+    if (meta) body.appendChild(el("span", "meta", meta));
+    if (d.doms.length) body.appendChild(el("span", "doms", d.doms.join(" · ")));
+    a.appendChild(body);
+    return a;
+  }
+
+  function renderGrid() {
+    var box = document.getElementById("cards");
+    var hits = document.getElementById("hits");
+    var shown = DATA.deities.filter(matches);
+    box.innerHTML = "";
+    if (shown.length === DATA.deities.length && !state.q && !state.tier && !state.domain) {
+      hits.textContent = "Showing all " + DATA.deities.length + " deities.";
+    } else {
+      hits.innerHTML = "<b>" + shown.length + "</b> of " + DATA.deities.length +
+        " deities match your filters.";
+    }
+    if (!shown.length) {
+      var empty = el("div", "empty");
+      empty.appendChild(el("b", null, "Nothing matches those filters."));
+      empty.appendChild(document.createTextNode("Try a different word, or reset the filters."));
+      box.appendChild(empty);
+      return;
+    }
+    shown.forEach(function (d) { box.appendChild(card(d)); });
+  }
+
+  function renderEntry(d) {
+    var box = document.getElementById("entry");
+    var wrap = el("div", "entry");
+    var left = el("div", "portrait");
+    left.appendChild(face(d, false));
+    wrap.appendChild(left);
+
+    var right = el("div");
+    var tier = [d.tier, d.house].filter(Boolean).join(" · ");
+    if (tier) right.appendChild(el("p", "tier", tier));
+    var h = el("h2");
+    highlight(h, d.name, state.q);
+    right.appendChild(h);
+    if (d.title) right.appendChild(el("p", "epithet", d.title));
+
+    if (d.doms.length) {
+      var doms = el("div", "doms");
+      d.doms.forEach(function (name) {
+        var chip = el("button", "chip");
+        chip.type = "button";
+        chip.appendChild(document.createTextNode(name));
+        chip.title = "Show every deity with the domain " + name;
+        chip.addEventListener("click", function () {
+          state.domain = name;
+          state.tier = "";
+          state.q = "";
+          document.getElementById("q").value = "";
+          document.getElementById("domain").value = name;
+          syncChips();
+          location.hash = "";
+        });
+        doms.appendChild(chip);
+      });
+      right.appendChild(doms);
+    }
+
+    if (d.fields.length) {
+      var dl = el("dl", "fields");
+      d.fields.forEach(function (pair) {
+        dl.appendChild(el("dt", null, pair[0]));
+        dl.appendChild(el("dd", null, pair[1]));
+      });
+      right.appendChild(dl);
+    }
+
+    var summary = el("div", "summary");
+    if (d.summary.length) {
+      d.summary.forEach(function (text) {
+        var p = el("p");
+        highlight(p, text, state.q);
+        summary.appendChild(p);
+      });
+    } else {
+      summary.appendChild(el("p", "todo", "Summary not yet written."));
+      summary.appendChild(el("p", "hint",
+        "Add a paragraph under “" + d.name + "” in " + DATA.source + "."));
+    }
+    right.appendChild(summary);
+
+    // the timeline's search also matches inside words ("Anno Kaironis" for
+    // Kairon), so the entry offers the route without promising a count
+    if (d.events) {
+      var line = el("p", "events");
+      var link = el("a", null, d.name + " in the dating record →");
+      link.href = "index.html?q=" + encodeURIComponent(d.name) + "#timeline";
+      link.title = "Search the master timeline for " + d.name;
+      line.appendChild(link);
+      right.appendChild(line);
+    } else {
+      right.appendChild(el("p", "events none", "Not named in the dating record."));
+    }
+
+    wrap.appendChild(right);
+    box.innerHTML = "";
+    box.appendChild(wrap);
+  }
+
+  function showView() {
+    var slug = decodeURIComponent(location.hash.slice(1));
+    var d = null;
+    for (var i = 0; i < DATA.deities.length; i++) {
+      if (DATA.deities[i].slug === slug) { d = DATA.deities[i]; break; }
+    }
+    document.getElementById("view-all").hidden = !!d;
+    document.getElementById("view-deity").hidden = !d;
+    if (d) {
+      renderEntry(d);
+      document.title = d.name + " — Astraia, the Pantheon";
+      window.scrollTo({ top: 0, behavior: "auto" });
+    } else {
+      renderGrid();
+      document.title = "Astraia — The Pantheon";
+    }
+  }
+
+  function syncChips() {
+    document.querySelectorAll("#chips .chip").forEach(function (c) {
+      c.setAttribute("aria-pressed", String(state.tier === c.dataset.tier));
+    });
+  }
+
+  function buildChips() {
+    var box = document.getElementById("chips");
+    var all = el("button", "chip");
+    all.type = "button";
+    all.dataset.tier = "";
+    all.appendChild(document.createTextNode("All"));
+    all.appendChild(el("span", null, String(DATA.deities.length)));
+    all.addEventListener("click", function () {
+      state.tier = "";
+      syncChips();
+      renderGrid();
+    });
+    box.appendChild(all);
+    DATA.tiers.forEach(function (tier) {
+      var count = DATA.deities.filter(function (d) { return d.tier === tier; }).length;
+      var chip = el("button", "chip");
+      chip.type = "button";
+      chip.dataset.tier = tier;
+      chip.setAttribute("aria-pressed", "false");
+      chip.appendChild(el("i"));
+      chip.appendChild(document.createTextNode(tier));
+      chip.appendChild(el("span", null, String(count)));
+      chip.addEventListener("click", function () {
+        state.tier = state.tier === tier ? "" : tier;
+        syncChips();
+        renderGrid();
+      });
+      box.appendChild(chip);
+    });
+    syncChips();
+  }
+
+  function buildDomains() {
+    var sel = document.getElementById("domain");
+    DATA.domains.forEach(function (name) {
+      var o = document.createElement("option");
+      o.value = name;
+      o.textContent = name;
+      sel.appendChild(o);
+    });
+    sel.addEventListener("change", function () {
+      state.domain = sel.value;
+      renderGrid();
+    });
+  }
+
+  var q = document.getElementById("q");
+  q.addEventListener("input", function () {
+    state.q = q.value.trim();
+    renderGrid();
+  });
+
+  document.getElementById("reset").addEventListener("click", function () {
+    state.q = "";
+    state.tier = "";
+    state.domain = "";
+    q.value = "";
+    document.getElementById("domain").value = "";
+    syncChips();
+    renderGrid();
+  });
+
+  document.getElementById("back").addEventListener("click", function (e) {
+    if (location.hash === "" || location.hash === "#") {
+      e.preventDefault();
+      showView();
+    }
+  });
+
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "/" && document.activeElement !== q) {
+      if (!document.getElementById("view-all").hidden) {
+        e.preventDefault();
+        q.focus();
+        q.select();
+      }
+    }
+    if (e.key === "Escape") {
+      if (document.activeElement === q) {
+        q.value = "";
+        state.q = "";
+        renderGrid();
+        q.blur();
+      } else if (!document.getElementById("view-all").hidden) {
+        if (state.q || state.tier || state.domain) {
+          document.getElementById("reset").click();
+        }
+      } else {
+        location.hash = "";
+      }
+    }
+  });
+
+  window.addEventListener("hashchange", showView);
+
+  document.getElementById("statDeities").textContent = nf.format(DATA.deities.length);
+  document.getElementById("statTiers").textContent = nf.format(DATA.tiers.length);
+  document.getElementById("statDomains").textContent = nf.format(DATA.domains.length);
+  document.getElementById("statPortraits").textContent = nf.format(DATA.portraits);
+  document.getElementById("genLine").textContent =
+    "Generated from " + DATA.source + " · no external scripts, fonts or network calls · " +
+    DATA.deities.length + " deities, " + DATA.tiers.length + " generations, " +
+    DATA.domains.length + " domains, " + DATA.portraits + " portraits.";
+
+  buildChips();
+  buildDomains();
+  showView();
+})();
+</script>
+</body>
+</html>

@@ -152,6 +152,7 @@ SHELL = """<!DOCTYPE html>
     <div class="hero-links">
       <a href="index.html">&larr; Master Timeline</a>
       <a href="index.html#converter">Convert a year</a>
+      <a href="pantheon.html">The Pantheon</a>
     </div>
   </div>
 </header>
