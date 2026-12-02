@@ -333,7 +333,8 @@ footer { border-top:1px solid var(--line); padding:22px 0 54px; color:var(--fain
             <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="9" cy="9" r="6"/>
               <path d="M13.5 13.5 18 18"/></svg>
             <input id="q" type="search" placeholder="Search events, peoples, notes…  (press /)"
-                   aria-label="Search the timeline">
+                   aria-label="Search the timeline"
+                   title='Wrap a word in quotes to match it whole: "Kairon" finds Kairon but not Kaironis; an unquoted word also matches the middle of one.'>
           </div>
           <label class="field" style="gap:0">
             <select class="mode" id="mode" aria-label="Show years as">
@@ -532,16 +533,47 @@ footer { border-top:1px solid var(--line); padding:22px 0 54px; color:var(--fain
     return e;
   }
 
-  function highlight(node, text, q) {
+  function escapeRe(text) {
+    return String(text).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  }
+
+  // A quoted term matches a whole word and a bare one matches anywhere, so
+  // "Kairon" finds Kairon but not Anno Kaironis, while Kair finds both.
+  // Terms are combined with AND; an unclosed quote stays a partial match.
+  function terms() {
+    var out = [], re = /"([^"]*)"|([^\s]+)/g, m;
+    while ((m = re.exec(state.q || ""))) {
+      if (m[1] !== undefined) {
+        if (m[1].trim()) out.push({ text: m[1].trim(), exact: true });
+      } else if (m[2]) {
+        var bare = m[2].replace(/^"+|"+$/g, "");
+        if (bare) out.push({ text: bare, exact: false });
+      }
+    }
+    return out;
+  }
+
+  function termHits(hay, term) {
+    var needle = term.text.toLowerCase();
+    if (!term.exact) return hay.indexOf(needle) !== -1;
+    return new RegExp("\\b" + escapeRe(needle) + "\\b").test(hay);
+  }
+
+  function highlight(node, text) {
     text = text === null || text === undefined ? "" : String(text);
-    if (!q) { node.textContent = text; return; }
-    var lower = text.toLowerCase(), ql = q.toLowerCase(), from = 0, i;
-    while ((i = lower.indexOf(ql, from)) !== -1) {
-      if (i > from) node.appendChild(document.createTextNode(text.slice(from, i)));
-      var m = document.createElement("mark");
-      m.textContent = text.slice(i, i + ql.length);
-      node.appendChild(m);
-      from = i + ql.length;
+    var list = terms();
+    if (!list.length) { node.textContent = text; return; }
+    var pattern = list.map(function (term) {
+      return term.exact ? "\\b" + escapeRe(term.text) + "\\b" : escapeRe(term.text);
+    }).join("|");
+    var re = new RegExp(pattern, "gi"), from = 0, m;
+    while ((m = re.exec(text))) {
+      if (m.index > from) node.appendChild(document.createTextNode(text.slice(from, m.index)));
+      var mark = document.createElement("mark");
+      mark.textContent = m[0];
+      node.appendChild(mark);
+      from = m.index + m[0].length;
+      if (!m[0].length) re.lastIndex++;
     }
     if (from < text.length) node.appendChild(document.createTextNode(text.slice(from)));
     if (!node.childNodes.length) node.textContent = text;
@@ -580,11 +612,14 @@ footer { border-top:1px solid var(--line); padding:22px 0 54px; color:var(--fain
     if (state.threads.size && !state.threads.has(ev.thread || "Unassigned")) return false;
     if (state.cert && ev.certainty !== state.cert) return false;
     if (state.span && !(ev.startAS >= state.span.start && ev.startAS <= state.span.end)) return false;
-    if (state.q) {
+    var wanted = terms();
+    if (wanted.length) {
       var hay = [ev.event, ev.peoples, ev.notes, ev.source, ev.era, ev.thread,
                  ev.reckoning, ev.written, ev.writtenEnd, ev.certainty, "#" + ev.id]
         .filter(function (x) { return x !== null && x !== undefined; }).join(" ").toLowerCase();
-      if (hay.indexOf(state.q.toLowerCase()) === -1) return false;
+      for (var ti = 0; ti < wanted.length; ti++) {
+        if (!termHits(hay, wanted[ti])) return false;
+      }
     }
     return true;
   }

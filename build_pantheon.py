@@ -411,13 +411,14 @@ SHELL = """<!DOCTYPE html>
     }
     right.appendChild(summary);
 
-    // the timeline's search also matches inside words ("Anno Kaironis" for
-    // Kairon), so the entry offers the route without promising a count
+    // the quotes make the timeline match the whole word, so the count here is
+    // exactly what the entry's link lands on
     if (d.events) {
       var line = el("p", "events");
-      var link = el("a", null, d.name + " in the dating record \u2192");
-      link.href = "index.html?q=" + encodeURIComponent(d.name) + "#timeline";
-      link.title = "Search the master timeline for " + d.name;
+      var link = el("a", null, d.events + (d.events === 1
+        ? " dated event names " : " dated events name ") + d.name + " \u2192");
+      link.href = "index.html?q=" + encodeURIComponent('"' + d.name + '"') + "#timeline";
+      link.title = "Search the master timeline for the whole word " + d.name;
       line.appendChild(link);
       right.appendChild(line);
     } else {

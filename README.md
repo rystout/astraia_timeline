@@ -10,8 +10,10 @@ server, build step, framework, font download or network access is involved.
 ## What's on the page
 
 - **Timeline** — all 66 dated events, grouped under their era, with year range,
-  duration, thread, certainty, peoples/places, notes and source. Search covers
-  events, notes and sources; filters cover threads and certainty.
+  duration, thread, certainty, peoples/places,   notes and source. Search covers
+  events, notes and sources; filters cover threads and certainty. A word in
+  quotes is matched whole — `"Kairon"` finds Kairon but not Anno Kaironis,
+  which a bare `Kairon` does — and several terms must all match.
 - **One switch for the reckoning** — every date can be read as A.S. (negative
   years as P.A.), A.K. (negatives as B.K.), years before present, or lifetimes ago.
 - **Eras & spans** — the workbook's spans on a proportional A.S. axis; overlapping
@@ -36,7 +38,8 @@ server, build step, framework, font download or network access is involved.
 with their domains, holy symbol, house, office and a short summary of their
 theology, plus a portrait. Search covers names, domains, symbols and summaries;
 the generation chips and the domain list narrow it further, and each entry has
-its own link (`pantheon.html#kairon`). It is generated from
+its own link (`pantheon.html#kairon`). Each entry counts the dated events that
+name its deity and links straight to that whole-word search on the timeline. It is generated from
 `Astraia_Pantheon.md`, which summarizes the codex — the codex itself remains
 the full account.
 
