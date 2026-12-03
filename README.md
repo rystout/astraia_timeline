@@ -37,14 +37,20 @@ server, build step, framework, font download or network access is involved.
 ## The pantheon page
 
 `pantheon.html` is a searchable index of the world's gods: one entry per deity
-with their domains, holy symbol, house, office and a short summary of their
-theology, plus a portrait. Search covers names, domains, symbols and summaries;
-the generation chips and the domain list narrow it further, and each entry has
-its own link (`pantheon.html#kairon`). Each entry counts the dated events that
-name its deity, links to that whole-word search on the timeline, and lists
-those events by year, thread and name, each filtering the timeline to that
-event's thread (`index.html?thread=Divine#timeline`). It is generated from `Astraia_Pantheon.md`, which summarizes
-the codex — the codex itself remains the full account.
+with their domains, holy symbol, house and office, a portrait, a short summary
+in brief, and then the full account — their theology, how to read their holy
+symbol, and how they are worshiped. Search covers names, domains, symbols,
+summaries and the full accounts; the generation chips and the domain list
+narrow it further, and each entry has its own link
+(`pantheon.html#kairon`). Names inside an entry's parents, consort and mentor
+fields are links, and the relations the record writes only once — children,
+siblings, those a deity mentors — are listed for both sides, so every god's
+kin are reachable from their own entry. Each entry counts the dated events
+that name its deity, links to that whole-word search on the timeline, and
+lists those events by year, thread and name, each filtering the timeline to
+that event's thread (`index.html?thread=Divine#timeline`). It is generated
+from `Astraia_Pantheon.md`, which condenses the codex — the codex itself
+remains the primary account.
 
 ## Files
 
@@ -59,7 +65,7 @@ the codex — the codex itself remains the full account.
 | `build_pantheon.py` | Reads the pantheon markdown and writes `pantheon.html`. No packages required. |
 | `Astraia_Master_Timeline.xlsx` | Source of truth for `index.html`: Timeline, Eras & Spans, Settings, Converter, Calendar, Open Questions, Naming Key, Change Log. |
 | `The_Astraian_Calendar.md` | Source of truth for `calendar.html`. |
-| `Astraia_Pantheon.md` | Source of truth for `pantheon.html`: one section per deity. |
+| `Astraia_Pantheon.md` | Source of truth for `pantheon.html`: one section per deity — its fields, its summary, and a `### Heading` account for its theology, symbol and worship. |
 | `pantheon_roster.csv` | The codex's roster tables flattened to one row per deity — the base `Astraia_Pantheon.md` was seeded from. |
 | `portraits/` | Deity portraits used by `pantheon.html`, one file per deity slug. |
 | `work/` | One-off tooling, not needed to build the pages: `roster.py` (codex → roster CSV and markdown skeleton), `thumbnails.py` (full-size portraits → the stubs in `portraits/`) and the .docx diff scripts. |

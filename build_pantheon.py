@@ -6,11 +6,16 @@
 The page is self-contained and shares the visual language of index.html and
 calendar.html: no external scripts, fonts or network calls. Each `## Name`
 section of the markdown is one deity whose `key: value` lines are its fields and
-whose paragraphs are the summary shown on the entry. Portraits are read from
-portraits/<slug>.webp beside the output; a deity without one gets a monogram, so
-the page builds before the portraits exist. If index.html sits beside the output,
-each entry also counts the dated events that name its deity, so the entry can
-point at its own history on the timeline. No packages are required.
+whose paragraphs are the summary shown on the entry. `### Heading` lines inside
+a section open the fuller account that follows it, and each heading's
+paragraphs are shown beneath it. Each entry also links to its kin: names inside
+the parents, consort and mentor fields link to those entries, and the reverse
+edges the record only implies — children, siblings, students — are listed
+beside them. Portraits are read from portraits/<slug>.webp beside the output; a
+deity without one gets a monogram, so the page builds before the portraits
+exist. If index.html sits beside the output, each entry also counts the dated
+events that name its deity, so the entry can point at its own history on the
+timeline. No packages are required.
 
 Rebuild the markdown skeleton from the codex when its roster changes:
 
@@ -153,6 +158,16 @@ select.mode { padding:9px 11px; border:1px solid #d4cbb9; border-radius:9px;
 .summary p + p { margin-top:12px; }
 .summary .todo { color:var(--faint); font-style:italic; font-size:14.5px; }
 .summary .hint { margin-top:8px; font-size:12px; color:var(--faint); }
+.summary .eyebrow { margin:0 0 9px; font-size:10.5px; letter-spacing:.16em;
+  text-transform:uppercase; color:var(--gold); }
+.account { max-width:72ch; }
+.account h3 { margin:32px 0 0; font-size:10.5px; letter-spacing:.16em;
+  text-transform:uppercase; color:var(--gold); }
+.account p { margin:9px 0 0; font-size:15.5px; }
+.related { margin:26px 0 0; padding-top:16px; border-top:1px solid var(--line); }
+.related .fields { margin:0; padding-top:0; border-top:0; }
+.fields a { color:#3a352c; text-decoration:none; border-bottom:1px solid var(--line); }
+.fields a:hover { color:var(--gold); border-bottom-color:var(--gold); }
 .empty { text-align:center; color:var(--muted); padding:52px 20px; font-size:14.5px; }
 .empty b { display:block; font:400 20px/1.3 var(--serif); color:var(--ink); margin-bottom:4px; }
 .view[hidden] { display:none; }
@@ -219,8 +234,8 @@ SHELL = """<!DOCTYPE html>
     <p class="kicker">Royal Commonwealth of Zeythari</p>
     <h1>Astraia <em>— The Pantheon</em></h1>
     <p class="lede">Every god of the Loom in one searchable index: their domains, their
-      holy symbols, their households, and the theology each one stands for — with the
-      portraits made for them.</p>
+      holy symbols, their households, and a full account of each one's theology,
+      iconography and worship — with the portraits made for them.</p>
     <div class="hero-stats">
       <div><div class="v" id="statDeities">—</div><div class="k">Deities</div></div>
       <div><div class="v" id="statTiers">—</div><div class="k">Generations</div></div>
@@ -300,6 +315,40 @@ SHELL = """<!DOCTYPE html>
     if (!node.childNodes.length) node.textContent = text;
   }
 
+  // Deity names inside the parents, consort and mentor fields become links to
+  // those entries. Matching whole words rather than substrings keeps a shorter
+  // name from winning inside a longer one ("Zyri" inside "Zyrion") and leaves
+  // the "×" and "&" the fields use untouched.
+  var LINKED = { Parents: 1, Consort: 1, Mentor: 1 };
+  var BY_NAME = null;
+  function nameIndex() {
+    if (BY_NAME) return BY_NAME;
+    BY_NAME = {};
+    DATA.names.forEach(function (pair) { BY_NAME[pair[0].toLowerCase()] = pair[1]; });
+    return BY_NAME;
+  }
+
+  function linkNames(node, text) {
+    var index = nameIndex();
+    var start = 0, i = 0, letter = /[A-Za-z]/;
+    text = String(text === null || text === undefined ? "" : text);
+    while (i < text.length) {
+      if (!letter.test(text.charAt(i))) { i += 1; continue; }
+      var begin = i;
+      while (i < text.length && letter.test(text.charAt(i))) i += 1;
+      var slug = index[text.slice(begin, i).toLowerCase()];
+      if (!slug) continue;
+      if (begin > start) node.appendChild(document.createTextNode(text.slice(start, begin)));
+      var a = el("a", null, text.slice(begin, i));
+      a.href = "#" + slug;
+      a.title = "Open the entry for " + text.slice(begin, i);
+      node.appendChild(a);
+      start = i;
+    }
+    if (start < text.length) node.appendChild(document.createTextNode(text.slice(start)));
+    if (!node.childNodes.length) node.textContent = text;
+  }
+
   function face(d, small) {
     var box = el("div", "face");
     if (d.img) {
@@ -320,6 +369,8 @@ SHELL = """<!DOCTYPE html>
     if (state.domain && d.doms.indexOf(state.domain) === -1) return false;
     if (state.q) {
       var hay = [d.name, d.title, d.tier, d.doms.join(" "), d.summary.join(" "),
+                 d.sections.map(function (s) { return s.h + " " + s.paras.join(" "); })
+                   .join(" "),
                  d.fields.map(function (f) { return f[1]; }).join(" ")]
         .join(" ").toLowerCase();
       if (hay.indexOf(state.q.toLowerCase()) === -1) return false;
@@ -404,12 +455,16 @@ SHELL = """<!DOCTYPE html>
       var dl = el("dl", "fields");
       d.fields.forEach(function (pair) {
         dl.appendChild(el("dt", null, pair[0]));
-        dl.appendChild(el("dd", null, pair[1]));
+        var dd = el("dd");
+        if (LINKED[pair[0]]) linkNames(dd, pair[1]);
+        else dd.textContent = pair[1];
+        dl.appendChild(dd);
       });
       right.appendChild(dl);
     }
 
     var summary = el("div", "summary");
+    summary.appendChild(el("p", "eyebrow", "In brief"));
     if (d.summary.length) {
       d.summary.forEach(function (text) {
         var p = el("p");
@@ -422,6 +477,39 @@ SHELL = """<!DOCTYPE html>
         "Add a paragraph under “" + d.name + "” in " + DATA.source + "."));
     }
     right.appendChild(summary);
+
+    if (d.sections.length) {
+      var account = el("div", "account");
+      d.sections.forEach(function (part) {
+        account.appendChild(el("h3", null, part.h));
+        part.paras.forEach(function (text) {
+          var para = el("p");
+          highlight(para, text, state.q);
+          account.appendChild(para);
+        });
+      });
+      right.appendChild(account);
+    }
+
+    // the reverse edges: what the other entries' fields say about this one
+    if (d.related.length) {
+      var related = el("div", "related");
+      var rel = el("dl", "fields");
+      d.related.forEach(function (group) {
+        rel.appendChild(el("dt", null, group[0]));
+        var dd = el("dd");
+        group[1].forEach(function (pair, i) {
+          if (i) dd.appendChild(document.createTextNode(", "));
+          var a = el("a", null, pair[0]);
+          a.href = "#" + pair[1];
+          a.title = "Open the entry for " + pair[0];
+          dd.appendChild(a);
+        });
+        rel.appendChild(dd);
+      });
+      related.appendChild(rel);
+      right.appendChild(related);
+    }
 
     // the quotes make the timeline match the whole word, and every event has a
     // thread, so each list item filters the timeline to that thread
@@ -621,34 +709,99 @@ def split_domains(text):
 
 
 def parse(md):
-    """One record per `## Name` section: leading `key: value` lines then prose,
-    where a blank line starts a new paragraph and wrapped lines belong together."""
-    deities, cur, buf = [], None, []
+    """One record per `## Name` section: leading `key: value` lines, then the
+    summary paragraphs, then any `### Heading` accounts, where a blank line
+    starts a new paragraph and wrapped lines belong together."""
+    deities, cur, buf, part = [], None, [], None
 
     def flush():
-        if cur is not None and buf:
-            cur["summary"].append(" ".join(buf))
-            buf.clear()
+        if cur is None or not buf:
+            return
+        text = " ".join(buf)
+        if part is None:
+            cur["summary"].append(text)
+        else:
+            part["paras"].append(text)
+        buf.clear()
 
     for raw in md.split("\n"):
         line = raw.strip()
         if line.startswith("## "):
             flush()
-            cur = {"name": line[3:].strip(), "fields": {}, "summary": []}
+            cur = {"name": line[3:].strip(), "fields": {}, "summary": [],
+                   "sections": []}
             deities.append(cur)
+            part = None
             continue
         if cur is None or line.startswith("<!--"):
+            continue
+        if line.startswith("### "):
+            flush()
+            part = {"h": line[4:].strip(), "paras": []}
+            cur["sections"].append(part)
             continue
         if not line:
             flush()
             continue
         match = FIELD_RE.match(line)
-        if match and not cur["summary"] and not buf:
+        if match and not cur["summary"] and not cur["sections"] and not buf:
             cur["fields"][match.group(1).strip()] = match.group(2).strip()
             continue
         buf.append(line)
     flush()
     return deities
+
+
+def spelled(pattern, text):
+    """The deities a field names, in the order it names them."""
+    found = []
+    for match in pattern.finditer(text or ""):
+        if match.group(1) not in found:
+            found.append(match.group(1))
+    return found
+
+
+def relations(records, slugs):
+    """The kinship the record only half writes. Azrakel's section names no
+    children, but Endara's names both parents, so the edges are also read
+    backwards: children, siblings and students are what the *other* entries'
+    fields say. Names a deity's own fields already carry are left out, so
+    nothing is listed twice on the page."""
+    names = [rec["name"] for rec in records]
+    ordered = sorted(names, key=len, reverse=True)
+    pattern = re.compile(r"\b(%s)\b" % "|".join(re.escape(n) for n in ordered))
+
+    parents, consorts, mentors = {}, {}, {}
+    for rec in records:
+        fields = rec["fields"]
+        parents[rec["name"]] = spelled(pattern, fields.get("parents", ""))
+        consorts[rec["name"]] = spelled(pattern, fields.get("consort", ""))
+        mentors[rec["name"]] = spelled(pattern, fields.get("mentor", ""))
+
+    related = {}
+    for rec in records:
+        name = rec["name"]
+        own = set(parents[name]) | set(consorts[name]) | set(mentors[name])
+        groups = []
+
+        def add(label, people):
+            pairs, seen = [], set()
+            for other in people:
+                if other == name or other in own or other in seen or other not in slugs:
+                    continue
+                seen.add(other)
+                pairs.append([other, slugs[other]])
+            if pairs:
+                groups.append([label, pairs])
+
+        add("Consort", [r["name"] for r in records if name in consorts[r["name"]]])
+        add("Children", [r["name"] for r in records if name in parents[r["name"]]])
+        add("Siblings", [r["name"] for r in records
+                         if r["name"] != name
+                         and set(parents[r["name"]]) & set(parents[name])])
+        add("Mentored", [r["name"] for r in records if name in mentors[r["name"]]])
+        related[name] = groups
+    return related
 
 
 def load_events(path):
@@ -720,23 +873,27 @@ def build(source, out_path):
 
     base = os.path.dirname(os.path.abspath(out_path))
     events = load_events(os.path.join(base, "index.html"))
-    deities, portraits = [], 0
-    for rec in parse(markdown):
+    records = parse(markdown)
+    slugs, images = {}, {}
+    for rec in records:
         fields = rec["fields"]
-        slug = fields.get("portrait", "").strip() or slugify(rec["name"])
-        slug = slugify(slug)
-        img = None
+        slug = slugify(fields.get("portrait", "").strip() or slugify(rec["name"]))
+        slugs[rec["name"]] = slug
+        images[rec["name"]] = None
         for ext in ("webp", "jpg", "png"):
             rel = "portraits/%s.%s" % (slug, ext)
             if os.path.exists(os.path.join(base, rel)):
-                img = rel
+                images[rec["name"]] = rel
                 break
-        if img:
-            portraits += 1
+    related = relations(records, slugs)
+
+    deities = []
+    for rec in records:
+        fields = rec["fields"]
         named = named_events(events, rec["name"])
         deities.append({
             "name": rec["name"],
-            "slug": slug,
+            "slug": slugs[rec["name"]],
             "title": fields.get("title", ""),
             "tier": fields.get("tier", ""),
             "house": fields.get("house", ""),
@@ -744,10 +901,13 @@ def build(source, out_path):
             "fields": [[LABELS.get(k, k[:1].upper() + k[1:]), v]
                        for k, v in fields.items() if k not in HIDDEN and v],
             "summary": rec["summary"],
+            "sections": rec["sections"],
+            "related": related[rec["name"]],
             "events": len(named),
             "eventList": named,
-            "img": img,
+            "img": images[rec["name"]],
         })
+    portraits = sum(1 for d in deities if d["img"])
 
     tiers = []
     for d in deities:
@@ -758,6 +918,7 @@ def build(source, out_path):
     data = {
         "source": os.path.basename(source),
         "deities": deities,
+        "names": [[d["name"], d["slug"]] for d in deities],
         "tiers": tiers,
         "domains": domains,
         "portraits": portraits,
@@ -768,14 +929,15 @@ def build(source, out_path):
         fh.write(page)
 
     written = sum(1 for d in deities if d["summary"])
+    accounts = sum(1 for d in deities if d["sections"])
     linked = sum(1 for d in deities if d["events"])
     unpainted = [d["slug"] for d in deities if not d["img"]]
     print("%s -> %s: %d bytes, %d deities (%s), %d domains, %d portraits, "
-          "%d summaries, %d linked to the timeline"
+          "%d summaries, %d full accounts, %d linked to the timeline"
           % (source, out_path, len(page.encode("utf-8")), len(deities),
              ", ".join("%s %d" % (t, sum(1 for d in deities if d["tier"] == t))
                        for t in tiers) or "no generations",
-             len(domains), portraits, written, linked))
+             len(domains), portraits, written, accounts, linked))
     if unpainted:
         print("  no portrait yet: %s (a monogram is shown)" % ", ".join(unpainted))
 
