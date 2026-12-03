@@ -65,7 +65,7 @@ remains the primary account.
 | `build_pantheon.py` | Reads the pantheon markdown and writes `pantheon.html`. No packages required. |
 | `Astraia_Master_Timeline.xlsx` | Source of truth for `index.html`: Timeline, Eras & Spans, Settings, Converter, Calendar, Open Questions, Naming Key, Change Log. |
 | `The_Astraian_Calendar.md` | Source of truth for `calendar.html`. |
-| `Astraia_Pantheon.md` | Source of truth for `pantheon.html`: one section per deity — its fields, its summary, and a `### Heading` account for its theology, symbol and worship. |
+| `Astraia_Pantheon.md` | Source of truth for `pantheon.html`: one section per deity — its fields, its summary, and a `### Heading` account for its theology, description, symbol and worship. |
 | `pantheon_roster.csv` | The codex's roster tables flattened to one row per deity — the base `Astraia_Pantheon.md` was seeded from. |
 | `portraits/` | Deity portraits used by `pantheon.html`, one file per deity slug. |
 | `work/` | One-off tooling, not needed to build the pages: `roster.py` (codex → roster CSV and markdown skeleton), `thumbnails.py` (full-size portraits → the stubs in `portraits/`) and the .docx diff scripts. |

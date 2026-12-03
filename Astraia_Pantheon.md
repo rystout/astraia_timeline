@@ -10,7 +10,7 @@ the Loom* (19th ed.); this file condenses them into what the page shows.
      portraits/. The paragraphs under the fields are the summary shown on the
      page: a blank line starts a new paragraph, and wrapped lines belong
      together. A `### Heading` line opens an account under the summary —
-     theology, the reading of the holy symbol, worship — and its paragraphs
+     theology, description, the reading of the holy symbol, worship — and its
      are shown beneath that heading. Fields the skeleton leaves out are simply
      not shown. -->
 
@@ -42,7 +42,21 @@ Aevysera was the Loom's first attempt at a god, and its only attempt at totality
 
 The holy symbol of Aevysera — forbidden now, reproduced only in scholarly reconstruction — is a four-pointed elemental spiral, each of its four arms curling inward toward a shared, empty center.
 
+The four arms represent Air, Earth, Fire, and Water, the domains she held at once and alone. The empty center, rather than a unifying point, represents the identity she never found within her own totality — a spiral with everything at its edges and nothing at its heart.
+
 No priesthood crafts this symbol today; its reconstruction exists only in a handful of pre-Banishment ruins and in the private notebooks of theologians willing to risk the discomfort of remembering her.
+
+Among the few scholars who study it, the symbol carries several meanings:
+
+The Four Arms represent the elements she held without division.
+
+The Empty Center represents the selfhood totality could not provide her.
+
+The Inward Curl represents a power that, lacking anything to define itself against, consumed itself instead of the world.
+
+No saying survives her worship, because her worship was unmade along with her name.
+
+Relic — The Unmade Shard: A fragment of stone predating the Elders' own ordering of the world, exhibiting no consistent element — sometimes cold as void, sometimes warm as flame. No priesthood claims it, because no priesthood is permitted to remember why it matters.
 
 ### Worship
 
@@ -72,11 +86,37 @@ Kairon is the flame that does not flicker: the Elder of Truth, and by the Primal
 
 Kairon was elected and installed as the first King, with his Beloved, Seraphiae, serving as Queen. His first act was the creation of the heavenly host: the seraphim and cherubim, collectively known as the Veridai, who formed the armies of heaven.
 
+### Description
+
+Kairon stands taller than any mortal king by more than a head, built with the unhurried, load-bearing solidity of a man who has never needed to raise his voice to be obeyed. His hair and beard are the white-gold of a flame's hottest point, worn long and unbound in defiance of any court's fashion, falling past his shoulders in a way that would read as unkempt on anyone with less authority and reads, on him, as simply not caring what anyone thinks of the choice. His eyes are a pale, near-colorless gold, and do not blink at length; mortals who have met his gaze describe the sensation less as being looked at than being read line by line. His hands are large, scarred faintly along the knuckles from an age before he stopped needing to fight his own battles, and he holds them still and open at his sides rather than clasped — a King with nothing to hide in his grip. He dresses simply for a ruler of his rank: a long robe the color of banked coals, unadorned but for the crown-sword-flame sigil worked small over the heart, and he walks with a slow, even gait that never quickens regardless of the news brought to him. His voice is low, resonant, and carries without effort to the back of any hall; he speaks rarely and briefly, and those who serve him learn quickly that a short sentence from Kairon carries the same weight as a long argument from anyone else. His demeanor is patient in the way a held flame is patient — utterly still until the moment it is not, and then absolute.
+
+Physicality: Kairon's frame is built for permanence rather than motion — a chest and shoulders like the foundation stones of a temple, deep-set beneath skin that carries a faint, banked warmth to the touch even in cold rooms, as though the flame of his symbol burns somewhere beneath it rather than merely above it. He does not sweat, tire, or flush, and priests who have attended him at length report that the air within a few feet of him runs perceptibly warmer, a heat that never rises to discomfort because Kairon has never once needed it to.
+
+Attire: His coal-dark robe is cut in a single unbroken line from throat to floor, seamed rather than layered, so that nothing about his dress suggests a costume assembled in pieces — Truth, Solara doctrine holds, does not dress itself in parts. The small crown-sword-flame sigil worked over his heart is the only ornament the robe permits, stitched in the same gold-over-iron the Unbent Blade's hilt is bound in, so that priest and pilgrim alike recognize the same plain honesty running through cloth, sigil, and relic together.
+
+Adornments: Kairon wears no crown, ring, or chain of office; the Unbent Blade itself, when it is drawn at all, is carried bare across two open palms rather than sheathed at his hip, because a King who must be armed to be believed has already lost the argument he is trying to win. What ornament he permits is worked instead into the architecture around him — his throne inlaid with the same vertical flame and beam of light as his holy symbol — so that the halls he sits in are adorned in his place.
+
+Posture: He sits and stands with his weight settled evenly, hands open at his sides or resting flat and visible upon whatever surface is nearest, never steepled, never hidden in a sleeve. When judgment must be witnessed rather than spoken, he rises without hurry, and the Unbent Blade is set point-down before him rather than raised — a King who lets the sword's own stillness make the argument that his voice, by then, no longer needs to.
+
 ### The symbol
 
 The holy symbol of Kairon is a vertical flame crowned by a beam of light rising straight upward from its tip.
 
+The flame represents Truth in its rawest form — heat and illumination that cannot be argued with, only endured or embraced. The beam of light above it represents Truth carried outward into judgment: not merely burning, but casting light far enough to be seen by those who did not ask to see it.
+
 Priests forge the symbol from gold laid directly over untreated iron, the plainness of the base metal left visible beneath the gold rather than fully concealed — Solara doctrine holds that an honest symbol should not hide the material it is built from any more than Kairon hides the judgments he renders. Court seals of the Radiant House stamp a smaller, unadorned version in plain iron alone, reserved for verdicts rather than ceremony.
+
+Among the faithful, the symbol carries several meanings:
+
+The Flame represents Truth itself, unwavering and unbending.
+
+The Beam of Light represents judgment carried outward to those who must live by it.
+
+The Iron Beneath the Gold represents the plainness underlying every true verdict, however grand its presentation.
+
+A common saying among devotees: "The flame does not ask to be liked. It only refuses to go out."
+
+Relic — The Unbent Blade: A sword that has never been sharpened and has never needed to be, said to cut every lie brought before it clean in half on contact and dull against nothing else. Housed in the high sanctum of Oikos Solara, drawn only when a King's judgment must be witnessed rather than simply spoken.
 
 ### Worship
 
@@ -103,11 +143,37 @@ Azrakel is possibility given shape before it is given permission — the Elder o
 
 Azrakel agreed with the sentence, but did not join in passing it; he stood beside the outcome without putting a hand to the act itself. Kairon and Aequitus objected, and did not soften the objection afterward — not because Azyrra’s thousand years of tyranny were without answer, but because Wrath silencing a Consort by unilateral decree was, to them, its own kind of wound in the Weave, one no less real for being lawful. Ravak’s sentence stood regardless. Wrath was not a domain Kairon could contest directly, and the Court had no mechanism for a challenge to a judgment lawfully passed, however it was reached.
 
+### Description
+
+Azrakel is broader and more angular than Kairon, built less like a king than like architecture given a face — shoulders set perfectly square, spine held plumb even seated, every line of him suggesting a structure meant to bear load rather than a body meant to move quickly. His skin carries the faint, cool sheen of polished stone, and his eyes are a flat, unreflective grey that gives back no more light than a closed door. His hair is dark and cropped close to the skull, cut with a precision that looks less like grooming than like drafting. He wears fitted plates of dark gold armor even at rest, each seam aligned to a symmetry so exact that Aureate smiths use his own portraits as a training reference, and he keeps one gloved hand resting habitually against whatever solid surface is nearest him — a wall, a throne's arm, Endara's shoulder — as though confirming, by touch, that the structure beneath him is holding. He moves in straight lines and right angles wherever the room allows it, and speaks in complete, unhurried sentences even in open anger; no reliable account exists of Azrakel raising his voice, only of it growing colder. His demeanor is calm, deliberate, and faintly remote — respected more readily than loved, which Aureate doctrine holds to be entirely correct and by design.
+
+Physicality: His body reads less as flesh than as load-bearing structure translated into flesh — every joint sits precisely where an architect would place it, every proportion resolves to a whole number Aureate masons have measured and re-measured without ever finding a discrepancy. He does not slouch, fidget, or shift his weight unevenly; even asleep, by the rare accounts that exist, he lies as squared to the room as he stands in it.
+
+Attire: His dark gold plate is worked in interlocking square panels, each one containing a smaller circular boss at its center — the square-and-circle of his own holy symbol repeated in miniature down every seam of his armor, so that Azrakel is, quite literally, built from his own doctrine plate by plate. He wears it whole and fastened even at rest, since Aureate teaching holds that Order removed for comfort is Order already compromised.
+
+Adornments: He wears a single heavy signet at his right hand, cut with the perfect square-and-circle in unpolished iron rather than gold — deliberately duller than the plate around it, so that the one piece of jewelry he permits himself draws the eye by contrast rather than by shine. The Frame Unbroken stands in the Golden House's inner court rather than on his person, and Azrakel is known to rest his gloved hand against its salvaged iron precisely as he rests it against any other solid surface, testing it the same unthinking way he tests a wall.
+
+Posture: He holds his spine plumb whether standing, seated, or kneeling to examine a foundation stone, and his gloved hand finds a fixed point of contact within moments of entering any new room — throne-arm, doorframe, another god's shoulder — a habit his own faithful read as devotion to Order made physical rather than mere restlessness. He never leans; leaning, in Aureate teaching, concedes ground to gravity that a properly built structure should never need to concede.
+
 ### The symbol
 
 The holy symbol of Azrakel is a perfect square containing a circle, drawn so precisely that the circle touches all four sides at once.
 
 The square represents the bounded frame of Order — the limits within which existence is made stable. The circle represents everything given shape by that frame, touching every wall of its container without ever exceeding it. Together they render Azrakel's core doctrine in a single image: the bounded holding the boundless, not by force but by exact fit.
+
+Aureate architects reproduce the symbol at every scale, from a signet ring to a cathedral floor, and treat any deviation from its exact proportions as a small heresy against Order itself. Golden House masons are trained for years before they are permitted to carve it unsupervised.
+
+Among the faithful, the symbol carries several meanings:
+
+The Square represents the frame within which existence is made stable.
+
+The Circle represents everything given proper shape inside that frame.
+
+The Exact Fit between them represents Azrakel's doctrine that hierarchy, correctly built, contains without constraining.
+
+A common saying among devotees: "Nothing is bound by the square that does not already belong inside it."
+
+Relic — The Frame Unbroken: An iron lattice, roughly the size of a door, salvaged from the ruin of Azrakel's own halls after the Abduction. No smith has determined what it once framed. It stands in the Golden House's inner court as a reminder that even Order's own house was breached once, and only once.
 
 ### Worship
 
@@ -134,11 +200,37 @@ Aequitus is the Elder of Law, appointed Kairon's Seneschal in the ordering of th
 
 Aequitus objected with all the force Law could muster, yet once Wrath’s judgment was passed, he could not overturn it — for Law cannot unmake what has been lawfully done.
 
+### Description
+
+Aequitus is leaner than his brother Elders, built like a man who has spent centuries standing in judgment rather than fighting in the field — a scholar's frame wearing a magistrate's dark, unadorned robes rather than court finery. His hair is dark, cropped close, threaded through with strands the exact bronze of his symbol's scale, and his face carries the kind of stillness that comes from decades of not letting an expression answer a question before the facts have. He carries, always, a small unlit flame cupped in one palm — said to be his holy symbol's flame given physical form — and consults it before any verdict of consequence, turning it slightly and watching how it leans as though reading a compass no one else can see. His eyes are a dark, patient brown, slow to widen and slower still to narrow. He moves without hurry, seats himself fully before speaking, and has never once been recorded interrupting or being interrupted; witnesses describe long silences from him as a kind of speech in their own right. His demeanor is unfailingly measured — maddening to more impatient gods, and, by his own account, incapable of a decision made twice as fast as it should have been made once.
+
+Physicality: Where Kairon and Azrakel are built to be looked at, Aequitus is built to be listened to — narrow through the shoulder, unhurried in every muscle, his frame carrying none of the martial bulk of his brothers because Law, in his own telling, has never once needed to win a fight to be obeyed. His hands are long-fingered and precise, steadier than any mortal surgeon's, shaped by centuries of holding still objects — scales, scrolls, the small cupped flame — without ever once letting them tremble under weight.
+
+Attire: His robe is dark bronze rather than black, dyed to the exact dull shade of his holy symbol's metal rather than any brighter court color, cut plainly enough that a petitioner cannot read rank into its tailoring the way they might a Solara courtier's. A single balanced scale is worked in low relief at the collar, its pans always shown level, since Aequitus refuses to wear even an ornament that might be mistaken for a verdict already reached.
+
+Adornments: He wears no ring, chain, or crown, and the Uncounted Scale never leaves the Radiant House's high sanctum to be carried on his person — the only ornament he permits himself is the small unlit flame cupped perpetually in one palm, which priests count as more relic than jewelry, since it is consulted rather than displayed. When it does catch light before a verdict, it is the single brightest thing about him, and deliberately so.
+
+Posture: He seats himself fully before he will speak a single word of judgment, back straight, both feet flat, the cupped flame held level in his lap or upraised palm rather than gestured with — a stillness so complete that Radiant House scribes have learned to mark the exact moment his flame tilts as the true beginning of any verdict, well before his mouth confirms it.
+
 ### The symbol
 
 The holy symbol of Aequitus is a balanced scale bearing a single flame at its fulcrum, the two pans hanging in perfect equilibrium beneath it.
 
 The scale represents Law's obligation to weigh rather than declare. The flame at the fulcrum represents the fact that never goes out while the weighing continues — Aequitus does not judge in darkness, and the flame is never permitted to gutter until a verdict is reached. The perfect balance of the pans, maintained even when empty, represents impartiality that exists prior to any case being placed upon it.
+
+The symbol is cast in dark bronze rather than gold, deliberately duller than Aureate's brighter metalwork, so that the flame remains the only source of brightness the symbol offers. Court reliefs depict the scale slightly tilted only in scenes illustrating an active, unresolved case — a resting scale is always shown level.
+
+Among the faithful, the symbol carries several meanings:
+
+The Scale represents Law's duty to weigh before it declares.
+
+The Flame represents the fact illuminating every judgment, which must never be allowed to go dark.
+
+The Balance represents impartiality held even in the absence of a case to judge.
+
+A common saying among devotees: "The scale that tips before the weight is placed was never a scale at all."
+
+Relic — The Uncounted Scale: A set of physical scales that registers no measurable weight when a falsehood is placed upon either pan — it simply refuses to move, however long the weight is left there. Historically used to seat trials no mortal court could resolve; retired after several petitioners starved to death waiting for a verdict it would not give.
 
 ### Worship
 
@@ -169,11 +261,37 @@ Ravak is the Elder of Wrath, co-Archon of Oikos Aureate, and the purifying half 
 
 Ravak, her husband and the God of Wrath, understood the danger immediately. He forbade her from intervening further. The Council's decision had been made. The matter was closed. Azyrra rejected both judgments. Unable to overturn the Council's ruling, she chose instead to circumvent it. Against the expressed will of her peers. Against the command of her husband. Against the authority of the Court itself. The Goddess of Magic descended to Astraia. She came as Empress.
 
+### Description
+
+Ravak is the largest of the Elders by a clear margin, built for the kind of violence that ends arguments rather than starts them — heavy through the shoulders and chest, his forearms thick with the corded muscle of someone who has personally swung the weapon his authority requires. He is scarred in places gods do not typically bother to scar, old marks left deliberately unhealed across his jaw and knuckles, because Ravak considers a smoothed-over wound a kind of lie about what it cost to win. His hair is black shot through with streaks of cinder-orange, as though perpetually catching light from a fire only he can see, and his eyes hold a low ember glow that visibly brightens when his temper does, giving anyone in the room fair warning before his voice does. He wears cracked, half-melted gold plate like a soldier's working kit rather than a throne-holder's regalia, and moves fast for his size — a sudden, closing stride rather than a stalk, the gap between his stillness and his motion almost nonexistent. His voice is a low growl at rest and a genuine roar in anger, with very little register in between. His demeanor runs hot and immediate: quick to judgment, quicker to act on it, and entirely uninterested in softening the transition between the two.
+
+Physicality: His bulk carries actual heat rather than merely suggesting it — those who have stood close enough report a dry, forge-adjacent warmth radiating from his skin that intensifies with his temper, so that a room can be read for Ravak's mood before he has said a single word in it. Every old scar sits slightly raised rather than flush, a deliberate refusal, Aureate doctrine holds, to let time file down what strength originally cost.
+
+Attire: His half-melted gold plate is cracked along the same jagged lines his holy symbol's broken crown is drawn with, and no two pieces of it are ever recast to match — smiths under his patronage are instructed to leave the damage as they find it, since armor mended too smooth would contradict the very doctrine of the crown he burns for a living. He wears it as a soldier wears working kit, buckled for use rather than displayed for ceremony, even when he is not expected to fight.
+
+Adornments: He wears no crown of his own — the closest thing to one in his presence is the Cinder Crown itself, the blackened relic he keeps near him at court rather than upon his own brow, a standing reminder that authority he has not personally tested is authority he refuses to hold. What jewelry Aureate doctrine allows him is minimal and functional: a single cracked-gold band at one wrist, more manacle in shape than bracelet, said to be all that remains of the first crown he ever burned with his bare hand.
+
+Posture: He stands with weight forward and loose, coiled rather than relaxed, closing the gap between stillness and motion faster than any other Elder — a stance that reads, even at rest, as an argument not yet finished. When the Cinder Crown is brought before a claimant to a throne, Ravak does not sit to watch the test; he stands directly over it, arms crossed, close enough that the first wisp of smoke from an unworthy hand reaches him before it reaches anyone else in the hall. The Two Brothers
+
 ### The symbol
 
 The holy symbol of Ravak is a jagged, broken crown engulfed in fire, its shape rendered deliberately asymmetrical in every depiction.
 
 The broken crown represents authority that has failed to hold — every claim to rule that could not survive contact with true strength. The fire consuming it represents Wrath's function: not the crown's destruction for its own sake, but the clearing away of whatever proved too weak to remain standing. Aureate doctrine insists the asymmetry is correct, since wrath answers to no template and no artisan should ever render it the same way twice.
+
+Temple smiths deliberately introduce small, individual flaws into each casting — a crack here, an extra jagged point there — so that no two symbols of Ravak in existence are identical.
+
+Among the faithful, the symbol carries several meanings:
+
+The Broken Crown represents authority that failed the test of strength.
+
+The Fire represents Wrath as the force that clears away what could not endure.
+
+The Asymmetry represents the refusal of judgment to be predicted or templated in advance.
+
+A common saying among devotees: "A crown that cannot burn was never worth wearing."
+
+Relic — The Cinder Crown: The blackened remnant of an actual crown, said to have belonged to the first mortal king who tried to rule in defiance of the Golden House. It cannot be lifted by anyone who has not, in Ravak's judgment, earned the right to rule; those who try regardless report only that it burns.
 
 ### Worship
 
@@ -205,11 +323,37 @@ Azharek was not evil in the way mortals use the word. He was the form taken by a
 
 Azharek, even in the fragmentary descriptions that survive his erasure from most polite worship, is remembered as beautiful in the specific way that makes mortals distrust beauty on sight — symmetrical past the point of comfort, dark-haired, pale-eyed, his features composed with a stillness that reads as serenity right up until it doesn't. He was tall, though not so tall as Kairon, and moved with a deliberate, unhurried grace clearly designed to be watched rather than simply to carry him from one place to another. He dressed, at the height of the Tyranny, in fabrics too fine for the violence he was capable of — dark, richly worked cloth, heavy gold at the throat and wrists, a spiked scepter never far from his hand even in private company. His voice is described, without exception, as
 
+### Description
+
+Azharek, even in the fragmentary descriptions that survive his erasure from most polite worship, is remembered as beautiful in the specific way that makes mortals distrust beauty on sight — symmetrical past the point of comfort, dark-haired, pale-eyed, his features composed with a stillness that reads as serenity right up until it doesn't. He was tall, though not so tall as Kairon, and moved with a deliberate, unhurried grace clearly designed to be watched rather than simply to carry him from one place to another. He dressed, at the height of the Tyranny, in fabrics too fine for the violence he was capable of — dark, richly worked cloth, heavy gold at the throat and wrists, a spiked scepter never far from his hand even in private company. His voice is described, without exception, as pleasant — warm, unhurried, the kind of voice that made his commands sound almost like suggestions until the moment obedience proved not to be optional after all. His demeanor was magnetic before it was cruel, and cruel long before his victims understood that the two had never actually been separate. He is not depicted in modern temple art at all; where his image survives, it survives in Zheradim household shrines and academic reconstructions, always faintly damaged, as if even parchment resents preserving him clearly.
+
+Physicality: His symmetry was reportedly exact enough to unsettle rather than reassure — features balanced so precisely down a central line that mortals who met him described the unease of looking at a face that seemed drafted rather than born, an echo, however faint, of his brother Azrakel's own architectural exactness turned toward charm instead of structure. He did not scar; whatever violence he inflicted, none of it ever returned to mark him in kind.
+
+Attire: He dressed in dark, richly worked cloth cut for stillness rather than combat — fabrics chosen to make plain that he had never once needed to move quickly to win. Heavy gold sat at his throat and wrists in bands too fine for a soldier and too plain for a crown, an ambiguity his court read, correctly, as the point: a ruler who dressed as though the question of his authority had already been settled before anyone in the room arrived.
+
+Adornments: The spiked scepter — the same weapon whose broken half survives today as the Broken Scepter, sealed beneath Oikos Solara — was never sheathed, holstered, or set aside, even in private company, its thorned chain counterpart worn looped rather than drawn wherever he held court. He wore no crown; Azharek's doctrine, such as it survives in shattered Zheradim shrines, held that dominion openly claimed had no need of a symbol to confirm it was already his.
+
+Posture: He moved and stood with a grace built to be watched, weight settled forward, chin faintly lowered in a way witnesses mistook for humility until they understood it as patience instead — the stillness of something that has already decided how the room will end and sees no reason to hurry the room toward it.
+
 ### The symbol
 
 The holy symbol of Azharek — carved now almost exclusively in secret, in ruin, or in the private shrines of unrepentant Zheradim — is a spiked scepter crossed with a thorned chain.
 
 The scepter represents dominion claimed rather than granted; its spikes make plain that Azharek's authority was never meant to be comfortable to hold or comfortable to kneel beneath. The thorned chain crossing it represents the bond he placed upon everything he ruled — a bond that wounds whoever tries to escape it and whoever holds it just the same.
+
+No official priesthood crafts this symbol; it survives mainly in Zheradim household shrines, worked crudely in iron rather than fine metal, and in academic reconstructions kept, pointedly, at a physical distance from any consecrated ground.
+
+Among those who still keep it, the symbol carries several meanings:
+
+The Scepter represents dominion seized rather than conferred.
+
+The Thorned Chain represents a bond that wounds ruler and ruled alike.
+
+The Crossing of the two represents the inseparability, in Azharek's theology, of power from cruelty.
+
+No sanctioned saying survives him. The Zheradim who still whisper his name keep their own, and do not share them.
+
+Relic — The Broken Scepter: The remaining half of the weapon he carried at his death, the other half lost with his body into the Abyss. Its metal has never tarnished. The Primal Court debated destroying it and chose instead to seal it beneath Oikos Solara, on the reasoning that a relic which cannot be unmade is safer watched than hidden.
 
 ### Worship
 
@@ -242,11 +386,37 @@ Arkanor and Selanna descended into Sah'jarim and settled among peoples who had a
 
 Arkanor and Selanna were not the only ones cast down into Sah'jarim. The fifty thousand soldiers of the five broken Legions — the Obscurari, once Kairon's own Veridai remade in secret by the sovereign they had followed — went down into the same diminished flesh and settled the same ground, some at Arkanor's own summons and some for lack of anywhere else in Astraia to go. The Severance closed over them there, distinct from the sentence of mortality itself: a cutting-off from covenant with Heaven, so that whatever prayer they still had cause to raise no longer reached anyone above it. What Arkanor's engineering had built into their flesh went down with them unaltered. The Loom's judgment on it, if any came, would wait two thousand years.
 
+### Description
+
+Arkanor, since the Betrayal of the Veritarch, is no longer rendered in any Heavenly temple art at all — what follows is drawn instead from Sah'jarim's own court records, which describe a god changed by ten thousand years of certainty followed by a single unanswerable defeat. He still shares his brother's dark hair and pale eyes worn warmer, the same raw material shaped toward charisma instead of dread, but Sah'jarim's artists render him older than Heaven ever did — not aged exactly, since he does not age the way his mortal subjects do, but weathered, the easy warmth of his old bearing now sitting alongside something harder underneath it. He is built like a soldier who has also, somehow, always been the best-dressed man in the room: broad through the shoulders, golden-skinned, carrying himself with an ease that no longer quite manages to hide what it costs him to maintain it. His smile still comes quickly and still looks entirely genuine even to those who know better than to trust it, though Sah'jarim's own priests are the first to note it reaches his eyes less often than the old Heavenly portraits claimed it always had. He is dressed now as Pharaoh rather than as Court favorite, a lion's-mane cloak still thrown back rather than clasped, but heavier, more ceremonial, more deliberately built to be believed by mortals who have never once seen the Primal Court and never will. His demeanor remains commanding without visible effort — that much the exile did not touch — but it is now a command exercised over a much smaller world, and everyone in Sah'jarim, Arkanor included, knows exactly how much smaller.
+
+Physicality: He carries the same soldier's functional bulk he always has, forearms scarred lightly from real campaigns rather than ceremonial ones, but for the first time in his existence those scars can now deepen, and a handful, taken in Sah'jarim's own border wars, plainly have — a mortality Heaven never gave him the chance to test, and one Sah'jarim's court chroniclers record with a kind of reverence Heaven's own priests never once needed to extend him.
+
+Attire: His lion's-mane cloak, still echoing the crowned lion's head of his holy symbol, is heavier now and more overtly royal than the loosened, thrown-back version Heaven remembered — cut for a Pharaoh's court rather than a Prime's, gold and warm brown worked through with Zyssyn and Zheradim patterning his old Heavenly wardrobe never once included, a sovereignty now built from the ground he actually rules rather than borrowed from a House that no longer answers to him.
+
+Adornments: The circlet he wears in Sah'jarim is his own reforging, not the Herald's Laurel — the true relic never left Heaven, and remains within the reconstituted Oikos Kratistos, kept now by his own sons Caedron and Valric as custodians rather than worn by either as a crown. Sah'jarim's theologians insist Arkanor's own circlet grows no leaves and needs none, since the loyalty it marks is no longer measured by a Heavenly relic's count but by how many of his mortal subjects still call him sovereign after everything Heaven took from him.
+
+Posture: He still stands and moves with an ease that fills space rather than commanding it outright, the old habitual clasp of a hand or forearm undiminished when he speaks to someone directly — but Sah'jarim's court notes a stillness in him now that Heaven's portraits never once recorded, the settled weight of a god who has learned, for the first time, what it costs to hold a throne without the Primal Court's authority standing behind it. The Consorts
+
 ### The symbol
 
 The holy symbol of Arkanor is a lion's head crowned with a laurel, worked in warm gold rather than Aureate's colder metals.
 
 The lion's head represents leadership that commands by presence rather than decree — strength recognized on sight, requiring no further proof. The laurel represents valor rewarded rather than assumed; Kratistan doctrine holds that the crown is earned in the field before it is ever worn in court.
+
+Kratistos favors the appearance of vitality over the appearance of permanence, and the symbol is rendered slightly differently in every generation of temple art, aging in style the way a living dynasty ages rather than remaining frozen the way Aureate's geometry does.
+
+Among the faithful, the symbol carries several meanings:
+
+The Lion's Head represents authority recognized by presence rather than proclaimed by office.
+
+The Laurel represents valor proven before it is crowned.
+
+The Warmth of the Gold represents Kratistos's preference for vitality over the appearance of permanence.
+
+A common saying among devotees: "The laurel does not sit still on an unproven brow."
+
+Relic — The Herald's Laurel: A wreath that does not wilt, said to have been placed on Arkanor's brow by the Primal Council itself at his seating among the Primes. Kings of Kratistan lineage are crowned beneath a reproduction of it; the true laurel never leaves Oikos Kratistos, and is said to grow one new leaf for every mortal ruler who dies still faithful to him.
 
 ### Worship
 
@@ -277,11 +447,63 @@ Seraphiae made Truth beloved rather than merely real. As Kairon's Queen and Belo
 
 Seraphiae, Sophisra, Endara, and Azyrra retain their seats, their precedence, and their standing voice of Counsel and Plea — but do not cast an independent vote. The Council's clerks are exact that this is a formalization rather than a demotion: no Consort's vote has ever been recorded against her own Elder's in the Court's full history, and the ruling simply states in law what practice had already shown to be true for every House except, as it turned out, the one that no longer had an Elder left standing to pair a vote against.
 
+### Description
+
+Seraphiae is golden-haired and softly built, seated more often than standing in her formal depictions, her hands folded together in her lap and her eyes lowered or gently closed rather than meeting a viewer directly. A sheer, gold-edged veil falls from a small jeweled circlet over her hair and drapes the length of her body nearly to the floor, patterned throughout with small embroidered roses worked in the same rose-gold thread as her gown beneath it. The gown itself covers her fully from throat to wrist in soft, structured fabric trimmed in gold filigree, a wide gold choker at her neck and matching cuffs at both wrists, every visible inch of her composed rather than displayed. She moves slowly and with evident deliberation, as if every gesture has been considered for its grace before it is made, and her expression rests in a serene, faintly downcast stillness even in conversation. Her demeanor is warm rather than cold, but it is a warmth held at a careful, queenly distance — comforting to approach, difficult to truly know, and entirely, visibly at peace with both.
+
+Physicality: She is softly rounded rather than sculpted, built along lines Solara doctrine reads as maternal rather than martial — unhurried in every gesture, unmarked by scar or blemish, skin carrying a faint warmth beneath its paleness that priestesses liken to a flame banked rather than extinguished, the same tempering her holy symbol depicts in cloth over fire.
+
+Attire: Her gown covers her fully to throat and wrist in soft, structured fabric, rose-gold thread worked through it in the same small embroidered roses that pattern the veil above — the two garments reading, together, as a single composed surface rather than separate layers, precisely as her symbol's veil is drawn as one continuous covering over an unextinguished flame. The gold filigree trim never runs so heavy as to weigh the fabric down, since Radiant House doctrine holds that Grace, properly dressed, should never look burdened by its own presentation.
+
+Adornments: A wide, unjeweled gold choker sits at her throat, matched by plain cuffs at both wrists — ornament restrained rather than absent, marking her as Kairon's Queen without ever competing with him for brightness. The Unburned Veil itself is kept folded in the Radiant House's sanctum rather than worn; the veil she appears in publicly is a sanctioned likeness of it, and priestesses study the true relic's folds separately, as scripture rather than costume.
+
+Posture: She is seated more often than standing in every formal rendering, hands folded together in her lap, eyes lowered or gently closed — a stillness Solara doctrine reads not as passivity but as Grace holding itself in reserve, precisely the way her symbol's flame is shown burning beneath cloth rather than out in the open air.
+
+### Description — the Bride’s Aspect
+
+Physicality: The same warm ivory skin, but the luminescence here is directional — in the Bride's Aspect her Radiance moves toward Kairon rather than radiating outward, the same light at a different focal length.
+
+Attire: A fitted bodice of white silk and rose-gold thread, close and precise — clothing that expects proximity rather than audience, made for presence rather than ceremony. A skirt that falls to mid-thigh and flows lightly, unencumbered below — she was a Seraphim commander. The Bride's Aspect does not forget this. She can move in it. She would, if movement were required. Her midriff bare, traced with the rose-tattoos that mark her body as within a covenant of love — placed with care, not branded, not imposed, worn with the ease of things that are simply true about the person who carries them. A lighter veil, attached behind the ears: not concealment but indication. She is not hidden from Kairon in this form. The veil marks that she has not offered this unobstructed nearness to the world at large. Knee-high boots of pale leather with rose-gold trim. Grounded. Practical. She stands in them with the weight distributed evenly — the posture of someone who has already decided she is in the one place where kneeling is not the form that devotion currently requires.
+
+Adornments: Her hair is loose, unbound, unhidden — beauty not restrained because restraint here is unnecessary. She is in the presence of the only authority before which she requires nothing to prove and nothing to maintain. Her eyes in this form carry the quality of recognition rather than orientation: the look of a being who has seen this person in full and continues to find what she sees worth seeing. Her aura warm and particular — in the Bride's Aspect her warmth has a direction, moving toward what is beside her rather than filling the room. The room feels it too, but that is a secondary effect. He is the primary one.
+
+Posture: She stands. Beside him rather than before him — not behind him in the sense of diminishment, but behind him in the spatial grammar of two people who know each other well enough to have a natural formation. When she speaks, she moves to his side. When she advises, closer. Her gaze is forward and level. He has never asked her to lower it. She has never lowered it. She is relaxed in a way she is not in the liturgical form — not because the devotion is less present, but because the devotion in this form does not require a posture to carry it.
+
 ### The symbol
 
 The holy symbol of Seraphiae is a silver veil issuing from a pearl-set diadem and encircling a golden flame, worked in white gauze over gold thread so that the flame appears to burn through the cloth without consuming it.
 
 The pearl-set diadem represents Heavenly Queenship, not as dominion or authority, but as belovedness elevated to divine dignity. It is the sign of Seraphiae's place beside Kairon in Oikos Solara and of the honor bestowed upon Grace by Truth itself. Where Kairon's crown proclaims sovereignty, Seraphiae's diadem proclaims devotion, dignity, and the sacred esteem in which she is held by both Heaven and the faithful.
+
+The veil represents Grace composed rather than displayed. Solaran theologians teach that grace does not conceal truth but renders it approachable; as a veil softens light without extinguishing it, so Seraphiae makes the Flame of Heaven beloved rather than merely feared. For this reason the veil is often regarded as the chief emblem of her office as Intercessor, standing between mortal frailty and divine perfection without diminishing either.
+
+The flame represents the eternal Truth of Heaven, the same Truth embodied by Kairon and upheld throughout Creation. That it burns within the veil without consuming it is taken as evidence of Grace's perfection, for only true grace can endure proximity to absolute truth without being diminished by it.
+
+Together, the diadem, veil, and flame are understood as the fullest expression of sacred femininity. The Queen embodies those virtues by which truth is received willingly rather than reluctantly: dignity without pride, beauty without vanity, tenderness without weakness, fidelity without servility, and devotion without compromise. In Solaran teaching, Seraphiae demonstrates that to love what is true wholly and gladly is itself a form of truth.
+
+Radiant House doctrine teaches that the three elements cannot properly be separated. The diadem without the veil becomes mere rank. The veil without the flame becomes mere sentiment. The flame without the veil becomes judgment without consolation. Together they form the complete image of Seraphiae's office: Grace embodied, Femininity exalted, and Truth made welcoming to mortal hearts.
+
+The symbol is embroidered rather than cast wherever possible, since the Radiant House regards thread-work as a more fitting medium for Seraphiae's image than struck metal. Needlework, weaving, and embroidery are considered devotional acts in themselves, reflecting the patience, care, beauty, and quiet strength associated with the Queen's domain.
+
+Among the faithful, the symbol carries several meanings:
+
+The Diadem represents feminine dignity raised to heavenly honor.
+
+The Veil represents Grace composed rather than displayed.
+
+The Flame represents divine Truth worthy not merely of obedience, but of love.
+
+The Unconsumed Cloth represents the teaching that true grace endures the full light of truth without being destroyed by it.
+
+The Whole Symbol represents sacred femininity in harmony with Truth.
+
+A common saying among devotees: What burns unveiled only consumes. What burns behind the veil, purifies.
+
+Another popular maxim, frequently inscribed beneath domestic shrines, reads: The King teaches us what is true; the Queen teaches us to love it.
+
+Relic — The Unburned Veil: An actual veil, traditionally kept folded rather than displayed, said to have covered Seraphiae's face during the Schism-era councils she attended without speaking a word. Chroniclers record that every council at which she was present ended in reconciliation, giving rise to the belief that her mere presence carried greater persuasive force than any argument.
+
+Priestesses of the Radiant House study its folds as a form of scripture, teaching that Grace is most powerful when it need not announce itself. Among the faithful, the relic is revered as the supreme symbol of feminine dignity: modest without timidity, gentle without weakness, and steadfast enough to stand beside the Flame of Heaven without fear.
 
 ### Worship
 
@@ -308,11 +530,37 @@ Endara taught Order how to endure rather than merely command. Bound to Azrakel i
 
 Endara, Servant of Azrakel, is pale-haired and long-limbed, her posture composed even in the deeply submissive positions Aureate ritual most often depicts her in — kneeling at Azrakel's side, one hand braced lightly against his armored leg, a fine gold chain looping from her wrist to his gauntlet as a visible, unbroken line between them. A sheer veil falls back from a simple headpiece over her hair, and a plain, unjeweled gold collar sits at her throat — the oldest and least ornamented of any Consort's, a deliberate mark of seniority within Aureate's hierarchy of bondage: the first collar earns the right to the least decoration, not the most. Her garment is cropped short at the waist and the shoulder, baring her midriff and arms almost entirely, gold cuffs at both wrists matching the
 
+### Description
+
+Endara, Servant of Azrakel, is pale-haired and long-limbed, her posture composed even in the deeply submissive positions Aureate ritual most often depicts her in — kneeling at Azrakel's side, one hand braced lightly against his armored leg, a fine gold chain looping from her wrist to his gauntlet as a visible, unbroken line between them. A sheer veil falls back from a simple headpiece over her hair, and a plain, unjeweled gold collar sits at her throat — the oldest and least ornamented of any Consort's, a deliberate mark of seniority within Aureate's hierarchy of bondage: the first collar earns the right to the least decoration, not the most. Her garment is cropped short at the waist and the shoulder, baring her midriff and arms almost entirely, gold cuffs at both wrists matching the collar's plainness rather than competing with it. Her eyes are lowered rather than meeting the viewer's, not from timidity but from a stillness so complete it reads, on close study, as its own form of composure rather than submission of the ordinary kind. Her demeanor is unshakeable calm, but it is not the calm of someone who has stopped feeling the weight — it is the calm of a stone that has simply decided the river may run over it for as long as the river needs to run. She is not aligned with Azrakel the way a subject is aligned with a sovereign; she is aligned with him the way a riverbed is aligned with the water that carved it — worn, marked, permanently shaped by the current, and still exactly where it has always been. She has been described by mortal witnesses as the stillest thing in a room full of gods. Within Aureate this is called devotion. What it costs her to hold that stillness is not a question her own doctrine permits anyone to ask aloud.
+
+Physicality: She is long-limbed and pale beyond even Aureate's usual coloring, a stillness bred into her frame rather than performed for the occasion — no tremor, no fidget, no shift of weight that any recorded account has ever caught her in, a physical composure Aureate doctrine reads as endurance made visible in flesh the same way her holy symbol renders it in stone and cord.
+
+Attire: Gossamer silk, pale silver, so fine it is almost translucent — barely covering her form. A wrapped breast-band and a low-slung skirt split to the hip on both sides, leaving her shoulders, back, midriff, and legs fully exposed. The fabric is luxurious — the finest silk, adorned with golden thread embroidery depicting scepters and suns — because Azrakel has made her beautiful in her condition, and the beauty is part of the condition. What is covered and what is revealed is his choice, not hers. The placement of fabric is a declaration of ownership expressed through selective display.
+
+Adornments: Her golden restraints are elevated bondage — not iron, not punitive, but refined into something that reads as ornament until examined closely. A wide band of radiant gold at her throat, engraved with her title: She Who Is Obedient. Delicate but unbreakable golden cuffs at her wrists, connected by a single fine chain of light. A golden ankle chain: long enough to kneel gracefully, short enough to prevent running. A translucent silver veil that can be lifted only by Azrakel's hand, obscuring her face from mortal overwhelm — or from mortal witness to whatever her expression holds. Her hair is pale moonlight-silver, long and straight, worn in whatever position it has settled. Her eyes are silver: flat, cool, giving nothing back. They do not warm when someone is suffering before her. They do not change when prayers reach her. She hears them. She grants endurance. The process is entirely without feeling, without judgment, without interest in the one enduring. She is not unkind. Unkindness requires preference. She is indifferent, which is more absolute. Her aura is not warmth or comfort — it is continuation: the cold, functional sensation that the current unbearable thing will not kill you, that you will persist through it, that persistence is what she offers and all she offers.The Endurance Stone she is said to carry on Aureate's great pilgrimage routes is never depicted in her formal portraits, since doctrine holds that a burden shown resting is no burden at all.
+
+Posture: She kneels at Azrakel's side in nearly every formal rendering, one hand braced lightly against his armored leg, eyes lowered, a stillness so complete it reads on close study as composure rather than submission of the ordinary kind — the same unmoving patience her holy symbol assigns to the stone at the cord's center, indifferent to how long it must be borne, and entirely unbothered by being watched bearing it.
+
 ### The symbol
 
 The holy symbol of Endara is a braided cord wrapped around a standing stone.
 
 The stone represents the burden that does not move — fixed, unchanging, indifferent to how long it must be borne. The cord wrapped around it represents endurance itself: not strength that lifts the stone away, but discipline that wraps around it and holds regardless. The braid rather than a single strand marks endurance as something woven from repetition, not a single act of will.
+
+Every rendering shows visible wear worked into the cord — frayed fiber, small breaks rebound — while the stone beneath it remains pristine in every depiction, a deliberate contrast Aureate artisans are instructed never to soften.
+
+Among the faithful, the symbol carries several meanings:
+
+The Stone represents the burden, unmoving and indifferent.
+
+The Cord represents endurance, worn but unbroken by the weight it bears.
+
+The Wear on the Cord represents duty as a thing proven through repetition rather than declared once.
+
+A common saying among devotees: "The stone does not thank the cord. The cord holds anyway."
+
+Relic — The Endurance Stone: A single grey stone, unremarkable to look at, carried by hand across every major Aureate pilgrimage route for longer than any single record confirms. It is never carried by wagon or beast; doctrine holds that a stone meant to teach endurance forfeits its meaning the moment it is spared the walking.
 
 ### Worship
 
@@ -340,11 +588,37 @@ Sophisra taught Law how to choose. Paired with Aequitus, she balances wisdom aga
 
 Sophisra is depicted with long, waving hair somewhere between silver and lavender, deep blue eyes, and a bearing more overtly regal than scholarly despite her domain. She wears a fitted, high-necked gown in deep celestial blue, cut in a halter that bares her shoulders while the rest of her is threaded through with fine silver embroidery like a map of stars laid over the fabric. She is often shown holding a golden lyre rather than the scroll of her symbol — Solara doctrine holds that Wisdom, properly kept, is meant to be sung as often as it is read, and that Sophisra's counsel travels through hymn and court song as readily as through her written judgments. Her demeanor is watchful and faintly amused, the expression of someone who has heard every excuse a mortal or god could offer and finds
 
+### Description
+
+Sophisra is depicted with long, waving hair somewhere between silver and lavender, deep blue eyes, and a bearing more overtly regal than scholarly despite her domain. She wears a fitted, high-necked gown in deep celestial blue, cut in a halter that bares her shoulders while the rest of her is threaded through with fine silver embroidery like a map of stars laid over the fabric. She is often shown holding a golden lyre rather than the scroll of her symbol — Solara doctrine holds that Wisdom, properly kept, is meant to be sung as often as it is read, and that Sophisra's counsel travels through hymn and court song as readily as through her written judgments. Her demeanor is watchful and faintly amused, the expression of someone who has heard every excuse a mortal or god could offer and finds most of them, gently, unconvincing — though she will let the music finish before she says so.
+
+Physicality: She holds herself taller and more upright than her domain's quiet scholarship might suggest, a bearing borrowed as much from Aequitus's own magistrate's stillness as from any owl's watchfulness, her long silver-lavender hair left loose rather than bound because Sophisra has never found a plait that improved on what falls naturally.
+
+Attire: Her celestial-blue gown bares the shoulders in a halter cut, the rest of it threaded through with fine silver embroidery worked to resemble a map of stars — a deliberate echo of her holy symbol's own low, steady flame, illumination that clarifies rather than blazes, laid over fabric instead of parchment. The high neckline behind the bared shoulders keeps the gown regal rather than merely revealing, in keeping with a bearing Solara doctrine calls "counsel dressed as court, not as cloister."
+
+Adornments: She is shown holding a scroll her symbol depicts — the Unfinished Scroll, which rewrites its final lines according to whatever Aequitus currently weighs, is kept beside the Uncounted Scale in the Radiant House's sanctum. She wears no crown, only a simple circlet of unworked silver, since regality in her theology is a bearing rather than a decoration.
+
+Posture: She sits or stands, watchful and faintly amused, letting a conversation run its full length before she will comment — a patience Solara doctrine reads as the same discipline that keeps the Unfinished Scroll's final lines from being read before their moment has actually arrived.
+
 ### The symbol
 
 The holy symbol of Sophisra is an owl perched atop an open scroll, its breast lit from beneath by a single low flame that never scorches the parchment it rests upon.
 
 The owl represents Judgment that sees clearly in conditions where others cannot. The open scroll beneath it represents Wisdom recorded rather than merely held in memory — knowledge Sophisra intends to be read, not simply possessed. The small flame between them represents the illumination judgment requires, kept low and steady rather than blazing, since Sophisra's counsel is deliberate rather than sudden.
+
+Temple copies are illuminated by hand, and no two scrolls in the symbol are ever inscribed with the same false text — scribes are instructed to write something plausible and specific rather than leave the parchment blank, so that the symbol always suggests a real judgment mid-record rather than an empty page waiting for one.
+
+Among the faithful, the symbol carries several meanings:
+
+The Owl represents Judgment that sees what others miss.
+
+The Scroll represents Wisdom set down to be shared, not hoarded.
+
+The Low Flame represents deliberation held steady rather than allowed to flare.
+
+A common saying among devotees: "An owl who will not read the scroll beneath her is no wiser than the dark she sees through."
+
+Relic — The Unfinished Scroll: A parchment never read to its end by anyone who claims to have tried, its final lines said to rewrite themselves according to whichever judgment Aequitus is currently weighing. Kept beside the Uncounted Scale, the two relics are consulted together in any trial the Radiant House considers unprecedented.
 
 ### Worship
 
@@ -372,11 +646,39 @@ Azyrra taught Wrath how to transform rather than only cleanse, drawing magic fro
 
 Azyrra did not seek to prove that all mortals deserved power. She sought to prove that the Primal Council had been wrong to diminish the importance of Magic. Mortals were the medium through which that argument was made. For a thousand years she cultivated dependency while calling it empowerment. She revealed no method of awakening Embercores. She established no schools of magical instruction. She recorded no systematic understanding of the processes she controlled. She created no institutions capable of surviving without her guidance. The knowledge remained with Azyrra because the purpose of the Dominion was never to make mortals independent of her. Every avenue of magical authority terminated at the same source. Azyrra.
 
+### Description
+
+Azyrra, Servant of Ravak, is Endara's opposite in nearly every visual particular — her hair a wild, storm-whipped mass of deep violet, lifting and coiling as though caught in a wind no one else in the room can feel, and her eyes a bright, glowing white-blue that seems lit from within rather than reflecting any outside source. A jagged dark crown sits low across her brow, and living current visibly threads across her bare skin and through the chains at her wrists and ankles — less a restraint than a circuit, lightning running the length of the bond as if the chain itself were part of the storm rather than a check upon it. Her garments are dark, tattered, and scant — a cropped wrap and a ragged, layered skirt that look shredded by weather rather than cut by any tailor — and she stands barefoot, always, even amid open lightning. Ravak's intent in chaining and displaying her is humiliation, plain and unambiguous — a demonstration that even Chaos can be leashed and shown at court like any other conquered thing. His sentence after the Sundering went further than the chain ever did: he forbade her, absolutely, to speak, to teach, or to intervene — a silence enforced rather than chosen, the one part of her nature Wrath actually found a way to reach. Azyrra's answer is not composure, and it is not repentance. It is refusal, conducted entirely without words, because words are the one weapon the sentence took from her. Where Endara bears her display with total stillness, Azyrra bears hers in constant, restless motion — hair lifting, current running, weight shifting from foot to foot, a sharp, glittering smile fixed in place like a dare — because if she cannot speak, she intends at minimum to make certain Ravak never once sees the silence read as defeat. Whether the smile is real pleasure or simply the one expression she has chosen never to let slip in front of him is a question her own faithful cannot agree on, and she has never once settled it for them, because she cannot.
+
+None of this should be mistaken for virtue. Azyrra does not care what happens to mortals, has never claimed to, and ruled a thousand years of tyranny over an entire continent without losing a moment's sleep over the cost of it. Her argument with the Court, and with Ravak specifically, was never about what her rule did to Myrovia. It was about being right, and about making certain he knew it. What she withholds from him now is not forgiveness, and forgiveness was never on offer to begin with. It is simply the one thing left to a goddess chained, collared, and forbidden to speak: the satisfaction of watching her break.
+
+Physicality: Nothing about her sits still — hair, breath, even the set of her jaw all carry a faint, perpetual motion, current visibly threading beneath her skin the way lightning threads a storm cloud from within, a restlessness her own faithful hold is simply Chaos declining to pretend it has been calmed.
+
+Attire: Her dark, tattered wrap and ragged, layered skirt look shredded by weather rather than cut by any tailor, scant and asymmetric in a way that deliberately refuses her holy symbol's own doctrine of contained, bounded motion — Azyrra's dress is the vortex before the binding, not after it, and she wears it that way in open defiance of the chains meant to argue otherwise.
+
+Adornments: The jagged dark crown across her brow and the chains at wrist and ankle carry visible, living current, less a restraint than a circuit — lightning running the bond's length as though the chain itself belongs to the storm rather than checking it, a physical echo of the Bound Storm relic sealed in glass on an Aureate shelf, weather contained and none of it actually stilled.
+
+Posture: She stands barefoot always, even amid open lightning, weight shifting constantly from foot to foot, a sharp glittering smile fixed in place like a dare — restless motion held deliberately against Endara's total stillness nearby, because a Chaos goddess forbidden to speak has decided that stillness is the one performance of defeat she will never once give Ravak the satisfaction of seeing.
+
 ### The symbol
 
 The holy symbol of Azyrra is a swirling vortex of three chaotic arcs, the only major Aureate symbol permitted asymmetry in its casting.
 
 The three arcs represent volatility, possibility, and reversal — the three qualities Aureate doctrine identifies within Chaos before it is bound. The vortex shape, rather than a settled geometric form, represents motion that has not been made to stop, only made to stay within its bounds. Unlike Azrakel's perfect circle-in-square, Azyrra's arcs never touch their outer edge at the same point twice across different castings.
+
+Temples inlay the symbol with shifting material — oil-slick glass, shot silk, anything that changes color with the angle of the light — so that no single viewing of it looks quite the same as the last.
+
+Among the faithful, the symbol carries several meanings:
+
+The Three Arcs represent volatility, possibility, and reversal.
+
+The Vortex represents motion contained rather than motion stopped.
+
+The Shifting Material represents Chaos mastered without being made static.
+
+A common saying among devotees: "Bind the storm and it becomes weather. Kill it and you have only stillness, which is worth nothing."
+
+Relic — The Bound Storm: A sealed glass orb containing a visibly moving weather system in miniature — lightning, cloud, and pressure, all contained and none of it escaping. The Golden House's preferred illustration of its own doctrine: proof, kept literally on a shelf, that chaos bound is chaos made ornamental rather than chaos destroyed.
 
 ### Worship
 
@@ -405,11 +707,37 @@ Selanna is the only Consort not paired to an Elder, and the only one to enter th
 
 Selanna bore Arkanor two sons before the Betrayal of the Veritarch — the only children ever born into a House that, by its own theologians' admission, had survived for millennia on nothing but Sovereignty and Loyalty alone. Their birth was not doctrine. Kratistos had no doctrine of children; Arkanor's entire cosmology concerned itself with the will of the one who ruled, not with succession, inheritance, or any of the ordinary machinery lesser Houses built around continuing themselves. Caedron and Valric were, by every account, simply wanted — the one indulgence Kratistos's founder permitted himself outside the doctrine he otherwise held without exception.
 
+### Description
+
+Selanna, Synkoitis to Arkanor, followed him into exile without recorded hesitation, and Sah'jarim's court art now depicts her exactly as devotedly as Heaven's once did — the softest-featured of any Consort, dark-haired, slight, with an expression that still rests naturally somewhere between serene and adoring, even with the Primal Court and every certainty it once guaranteed her now permanently behind them both. Her collar is remade grander at every one of Sah'jarim's own court feasts rather than Kratistos's Heavenly ones, gold worked with black rose motifs that echo her holy symbol directly, the tradition transplanted whole from the House she can no longer set foot in. Her garments remain the most revealing of any Consort's ever recorded, cut to bare her shoulders, back, and legs almost entirely and held together at a few key points by fine chain rather than seam — a presentation that has not softened one degree for exile, since Kratistan doctrine, wherever it is still practiced, has never once treated diminishment as cause to dress more modestly. Arkanor keeps her exactly as physically close as he ever did in Heaven — a hand at the small of her back, her wrist inside his, the collar's leash-ring turned outward rather than hidden — and Sah'jarim's theologians read this now as something closer to defiance than display: a ruler stripped of everything Heaven once granted him, choosing, in the one thing left entirely his to choose, to change nothing at all. Selanna's demeanor matches it exactly. She does not lower her eyes in the manner of shame, in exile any more than she ever did at Court; she meets the gazes drawn to her directly, and what witnesses report seeing there is the same settled, grateful pride Heaven's own portraits once recorded — the visible satisfaction of someone being seen exactly as she wishes to be seen, regardless of which throne, or which world, that seeing now happens upon.
+
+Physicality: She is slight and soft-featured beside every other Consort Heaven ever produced, and where exile has marked Arkanor with the first scars of his existence, it has left no visible trace on her at all — her build still read by Kratistan doctrine as devotion made deliberately delicate rather than diminished by it, a body kept, in every particular Sah'jarim's artists can capture, exactly as fine as the collar she is presented in.
+
+Attire: Her garments remain the most revealing of any Consort's, baring shoulders, back, and legs almost entirely and held together at a few key points by fine chain rather than seam — construction rather than concealment, framing her for the room she stands in the same way the silk cord of her holy symbol frames the rose rather than restraining it. Sah'jarim's tailors, trained by Kratistan refugees who followed the exile rather than accept absorption into Aureate, leave the chain visibly load-bearing exactly as Heaven's own once did, so that dress and doctrine still make the same argument they always have, on new ground.
+
+Adornments: Her collar is remade grander at every great feast Sah'jarim's court now holds in place of Kratistos's old Heavenly ones, gold worked through with black rose motifs lifted directly from her holy symbol — the current collar a living successor to the First Collar, which never left Heaven at all and now rests within the reconstituted Oikos Kratistos, a founding relic her own sons Caedron and Valric hold in trust rather than claim, since neither has ever pretended the devotion it represents was theirs to inherit rather than their mother's alone. The leash-ring is worn turned outward rather than hidden, exactly as it always was, by design rather than oversight.
+
+Posture: Arkanor keeps her physically close in every setting Sah'jarim's court records, a hand at the small of her back, her wrist inside his, and Selanna does not lower her eyes to meet this the way shame would — she meets the gazes drawn to her directly, chin level, the same settled posture of someone occupying exactly the side of the room she has chosen, unchanged by the fact that the room itself is no longer in Heaven. The Firstborn
+
 ### The symbol
 
 The holy symbol of Selanna is a thornless black rose, its stem bound in place of thorns by a single bowed cord of silk.
 
 The rose represents devotion offered rather than devotion demanded — beauty given willingly, without the need for anything sharp to compel it, at least as Kratistos tells it. The silk cord replacing the thorns represents restraint soft enough to be mistaken, by everyone including the one wearing it, for something chosen rather than imposed. The bow rather than a knot completes that reading — a wrapping presented as gift, never a shackle — which is precisely the difficulty Truth itself has never fully resolved where Selanna is concerned: a devotion this total leaves nothing of her own left standing against which a lie could ever be measured.
+
+Kratistan artisans are instructed to render the rose slightly wilted at the very edges of its outer petals in older castings, a small mark of time passing willingly beneath devotion, and left crisp and new in castings made for a fresh Kratistan generation.
+
+Among the faithful, the symbol carries several meanings:
+
+The Rose represents devotion given rather than extracted.
+
+The Absence of Thorns represents a nature that offers no resistance to what it has chosen.
+
+The Silk Cord represents restraint accepted as gift rather than imposed as force.
+
+A common saying among devotees: "No thorn ever held anything the rose did not first choose to keep."
+
+Relic — The First Collar: The very collar Arkanor placed upon her after the Zyssyn were exposed before the Primal Council. The Zyssyn were his creation as much as hers, made together so he could aid Azharek's rebellion while keeping his own hands visibly clean before the Elders. When the deception came to light, Selanna stepped forward and claimed the whole of it as her own doing — and nothing in her testimony was false, exactly, because by then she held no belief that had not first been Arkanor's. When she said she alone was responsible, she said it as plain truth, because to her it was. Kairon read the confession and found no lie in it, and refused to pass sentence regardless; a truth that total, offered by someone with nothing left of her own to weigh it against, struck him as its own kind of wrong even where no falsehood could be named. He was overruled. The other Elders ordered her contained, and Arkanor — risking nothing, losing nothing, and gaining a devoted, punished consort in the same stroke — fashioned the collar himself and fastened it around her throat as though the Council's punishment had been his own idea of a gift. Selanna received it exactly as he presented it, because she has never once, in any account, received anything from him any other way. She no longer wears this first collar; she wears its replacements, remade grander at each of Kratistos's great feasts, while the original stands in the House's central hall as its founding relic — remembered, in the hagiography Kratistos has told ever since, as the moment devotion chose itself freely, with no one left who witnessed it inclined to say otherwise.
 
 ### Worship
 
@@ -442,11 +770,37 @@ Varek, Hypatos of Honor, holds the office by the same proof that won him the Arc
 
 Varek and Caldros put the argument plainly before the Court: Elaris is Caldros's, and that ownership — freely entered, publicly sealed, twice witnessed at her own marriage and again at the Founding — supersedes a Compact drawn to protect a daughter from a husband's imposed authority, not to shield her from the authority she herself has chosen to place herself under. Kairon, they argued, had never been more than her father; upon her marriage and now upon her collaring he ceased to be, in any sense the Compact could still recognize, her owner.
 
+### Description
+
+Varek, Polemarch of the Veridai and Archangel since the Betrayal of the Veritarch, and Hypatos of Honor of Oikos Timēs kai Phylakēs since its Founding, is built like his father's judgment turned into muscle — tall, square-jawed, dark-haired, deliberately scarred rather than smoothed by centuries, since a god of Honor does not heal away a mark earned honorably. He wears practical war-plate even at rest, its surface worked rather than polished mirror-bright, and carries his blazing sword slung across his back rather than sheathed at his hip, ready before it is needed rather than merely available. His stance is wide and grounded even standing still, weight settled as if bracing for a blow that has not yet been thrown, and his voice carries the flat, carrying clarity of a man used to being heard over the noise of a field. His demeanor is direct to the point of bluntness, quick to challenge and quicker to respect anyone who meets the challenge honestly.
+
+Physicality: He is built square and dense rather than lean, every old scar left visibly unhealed across jaw and forearm — a deliberate inheritance from Ravak's own refusal to smooth away what a wound cost, worn here in the name of Honor rather than Wrath, but drawn from the very same doctrine.
+
+Attire: His war-plate is worked rather than polished mirror-bright, functional dents and honest wear left visible across every surface, and he wears it even at rest rather than reserving it for the field — practicality over ceremony being, in his theology, the truest form of respect a soldier can pay his own honor.
+
+Adornments: His blazing sword is slung across his back rather than sheathed at the hip, ready before it is needed rather than merely available — the trailing flame of his holy symbol rendered literal in the way the blade is said to smoke faintly even at rest. He wears no ring or chain of office; the Twinned Blade paired with it, given to Zyri and never drawn by her, is the only ornament his theology recognizes, and it hangs, unworn, at his sister's own hip rather than his. Since his investiture as Polemarch he has added exactly one mark to this otherwise unornamented presentation — a plain iron cord knotted once at the shoulder, worn where a lesser commander might display braid or medal, deliberately unadorned in a way the Veridai themselves have taken to imitating.
+
+Posture: He stands wide and grounded even at full rest, weight settled forward as if bracing for a blow that has not yet been thrown — a stance his faithful read as challenge offered openly, precisely as his holy symbol's blade is always drawn angled upward rather than resting flat.
+
 ### The symbol
 
 The holy symbol of Varek is a blazing sword raised straight upward, its flame trailing rather than surrounding the blade.
 
+The sword represents War and Honor made instrument — truth, in his theology, carried into the field rather than simply spoken from a throne. The upward angle represents challenge offered openly, never from ambush or behind. The trailing flame, rather than fully engulfing the blade, represents glory as a consequence of the strike rather than a quality of the metal itself — earned in the swing, not painted on beforehand.
+
 War-shrines cast the symbol in whatever metal was on hand at the founding of a given company or house, so that no two military banners bearing Varek's sword are made of the same material — Varek's faithful hold that this variation honors him more than uniformity would.
+
+Among the faithful, the symbol carries several meanings:
+
+The Sword represents Honor made instrument rather than merely declared.
+
+The Upward Angle represents challenge offered openly.
+
+The Trailing Flame represents glory earned in the act, not assumed beforehand.
+
+A common saying among devotees: "Any blade can be raised. Only an honest one trails fire when it falls."
+
+Relic — The Twinned Blade: A sword forged in a single casting alongside a second, identical weapon given to Zyri and never drawn by her; the two are said to ring in sympathetic tone whenever either is unsheathed in a battle the other twin would have judged righteous.
 
 ### Worship
 
@@ -475,11 +829,37 @@ Zyri is the goddess of all three moons—Tira, Sova, and Nym—and of Courage an
 
 Zyri entered kneeling. She knelt at the first invocation and through every one after it, and did not rise when it ended. At the point in the rite where a Solaran bride stands to give her vow, the Seneschal's clerk asked, as the form requires, whether she would stand. She said, "I could." She stayed on her knees, and the clerk entered that she knelt of her own standing — the legal phrase for a party who held both the capacity and the right to do otherwise. It is the only entry in the register that records a bride's posture, and it was made on Aequitus's instruction. No one present has ever suggested she was compelled to it. The Moon does not command the Day, she had told her priestess, years before. It yields to it. She yielded, in front of everyone, exactly as her doctrine had always said
 
+### Description
+
+Zyri is Varek's twin in feature but not in bearing — the same dark coloring, softened here into something quieter, her eyes pale and faintly reflective like her crescent symbol catching light with no visible source. She dresses in flowing silver-grey that moves half a beat behind her own motion, as though trailing rather than following her exactly — cut lower at the throat and shorter at the hem than Seraphiae has ever approved of, though her mother has long since stopped saying so aloud. The neckline is no accident: whatever else she wears, the collar is never once obscured by it. She moves without hurry, speaking rarely enough that mortals report remembering every individual word she has said to them. Her demeanor is watchful, patient, and steady — courage read not as boldness but as the willingness to hold a position without needing to be seen holding it.
+
+Physicality: Zyri is medium height and built with the specific density of someone who is both fighter and dancer: compact, muscular without bulk, with a quality of coiled potential that reads differently than Varek's readiness — his is command-readiness, hers is joy-readiness, the body of a being who might at any moment begin moving and have it be both beautiful and dangerous. Her eyes are pale and faintly reflective in a way witnesses liken directly to her crescent symbol catching light that has no visible source.
+
+Attire: A short crimson and dark gold skirt falling to mid-thigh — weighted at the hem not by fabric but by the narrow sword hanging at her left hip, which provides the only ballast the skirt needs. The cut is deliberate: she must be able to move. Above the waist, she wears a close-fitted top of deep crimson and dark gold with wildflowers worked into the seaming — not decorative but structural, integral to the fabric, exposing a large swath of exposed skin across her mid section. A cord of twisted gold and leather sits at her waist, practical, from which the sword hangs alongside small dried wildflowers she has not removed. She is never in a gown. The Consecrated Bond never required it, and since the Founding of Oikos Timēs kai Phylakēs the cut serves a second purpose besides freedom of movement: it leaves whatever marks she is currently carrying in plain view rather than hidden beneath court dress. She does not heal them away. Where her devotion was once chosen without needing to be displayed, House doctrine now holds the two inseparable — a bond kept private, however total, is a bond only half proven — and Zyri, characteristically, has never treated the distinction as a hardship.
+
+Adornments: Since the Consecrated Bond she wears the collar Varek designed in place of the first: star-iron and moonstone worked together, gold laid over the iron, the iron bare along its inner edge, his blazing sword cut into the band, her own moonstone recut into a crescent at its front and the ring hanging below it, worn openly and never covered by any neckline she chooses. She wears the Twinned Blade at her hip, forged in a single casting alongside Varek's own sword and never drawn — the two weapons said to ring in sympathetic tone whenever either is unsheathed in a battle the other twin would judge righteous, a bond worn rather than spoken between them. A single small pendant in the shape of her crescent-and-star symbol sits at her throat, understated beside the sword's presence rather than competing with it.
+
+Posture: She moves without hurry and holds a position rather than advancing into one, courage read in her theology as the willingness to be seen holding ground rather than the boldness of taking it — a stillness that, like the star cradled just off-center in her holy symbol, looks passive only until something threatens what she has planted herself in front of.
+
 ### The symbol
 
 The holy symbol of Zyri is a crescent moon cradling a small star within its curve.
 
 The crescent represents the Moon's incomplete, watchful light — never as bright as full day, always present regardless. The small star cradled inside it represents the smaller thing kept safe by the larger — courage read, in her theology, not as the absence of fear but as guardianship offered to something more fragile than oneself. The star is always placed just off-center, nearer the crescent's lower horn, so it appears cradled rather than merely contained.
+
+Households that keep a small shrine to Zyri place it near a threshold rather than a hearth, since her domain is watching over what crosses in and out rather than what stays warmed within.
+
+Among the faithful, the symbol carries several meanings:
+
+The Crescent represents watchful, incomplete light that endures regardless.
+
+The Star represents the smaller, more fragile thing kept safe within it.
+
+The Off-Center Placement represents guardianship as an active posture rather than a passive containment.
+
+A common saying among devotees: "The moon does not need to be full to keep its star."
+
+Relic — The Kept Star: A single point of cold, silver light housed in a lantern never observed to flicker, dim, or need refueling — said to be a literal star, the very one her crescent is shown cradling.
 
 ### Worship
 
@@ -508,11 +888,37 @@ Serayne was beauty made inseparable from submission — Azrakel and Endara's dau
 
 Serayne was not sentenced. She was offered restoration: her domains, her place among the Firstborn, and a return to her father's halls. She refused.
 
+### Description
+
+Serayne, even in apostasy, carries the Golden House's collared bearing in every seated portrait — dark hair loose beneath a crown of deep red roses, her pale skin marked across the chest and collarbone with dark, dried streaks that read equally as old blood or old wine, no theologian willing to settle which. Her top is a dark, structured corset worked through with roses and fine bronze chain rather than lace, cropped to bare her midriff, and thigh-high boots trimmed in the same rose-and-chain motif rise from beneath a heavy, dark skirt pooled around her. She sits rather than stands in nearly every depiction, hands folded together over one raised knee, head tilted slightly downward beneath a faint, private smile that never quite reaches into anything as plain as happiness. Every color in her portraits runs toward sepia and shadow rather than the bright gold of the House she left. Her demeanor is distant and unreadable — not cold, precisely, but the expression of someone who has already made the one decision that mattered and sees little reason to perform any feeling about a decision since.
+
+Physicality: Her pale Aureate coloring survives the Fall unchanged, but every portrait renders it a shade duller than her mother Endara's own, as though the apostasy dimmed her without disfiguring her — dark streaks of old blood or old wine marking chest and collarbone in every depiction, permanent rather than freshly applied.
+
+Attire: Her structured corset is worked through with roses and fine bronze chain rather than lace or gold, cropped to bare the midriff — a deliberate downgrading of the Golden House's own bright metal into something darker and cheaper-looking, matching the cracked crown her post-Fall symbol carries in place of the rose she was born beneath. The thigh-high boots share the same rose-and-chain motif, rising from beneath a heavy dark skirt that pools around her mid-thigh rather than falls cleanly, in keeping with sepia-toned portraiture that refuses her any of Aureate's old brightness.
+
+Adornments: Her crown of deep red roses stands in visual echo of the cracked-crown symbol her apostate cult now carries, while a single silk ribbon — the same color and cut as the Renunciation Ribbon left behind in Oikos Aureate — is worked somewhere into nearly every portrait, at the wrist or threaded through the rose crown itself, the one piece of her old devotion her own theologians insist survived the Fall entirely intact. The defining element of her attire is the heavy iron collar locked tightly at her throat. This collar is permanently attached to thick, dark chains that lead directly to Dominus’s hand or the base of his throne, ensuring she is always kept close, always restrained, and always presented as his prized possession. She does not flinch from the weight, nor does she gesture toward or away from it; the collar and its chains are the immovable, visual signs of the choice she made, and she wears them with a devastating, flawless grace.
+
+Posture: She kneels rather than stands in nearly every depiction, hands folded together, head tilted slightly downward beneath a faint, private smile — a seated stillness that recalls her mother Endara's own composed submission while offering nothing of Endara's readable calm in exchange, since Serayne, by every account, has already made her decision and sees no further use in performing feeling about it.
+
 ### The symbol
 
 Serayne is unusual among the gods in having worn two symbols in sequence rather than one.
 
 Before her Fall, her symbol — recorded still in the oldest genealogies — was a rose bound by a silken ribbon, near-identical in spirit to Selanna's own, marking her as Azrakel and Endara's daughter raised within the Golden House's collared discipline. After she chose the Abyss freely before the assembled Primes, the rose is said to have cracked into the shape of a broken crown, the ribbon alone surviving the change unaltered. This later symbol — a cracked crown bound by a silken ribbon — is the one carried by her apostate cult today.
+
+The crack running through the crown represents the finality of a renunciation made twice: once when Azharek took the choice of her devotion from her, and once again when she chose the Abyss on her own terms after that choice was restored. The unbroken ribbon, unchanged from her first symbol to her second, represents the one continuity her theologians insist survived the Fall entirely intact: her capacity for devotion itself, redirected rather than destroyed.
+
+Among her scattered faithful, the symbol carries several meanings:
+
+The Cracked Crown represents a renunciation made freely, not once but twice.
+
+The Silken Ribbon represents the devotion that outlived every other part of her old self.
+
+The Survival of the Ribbon Through Both Symbols represents apostasy read, by her own cult, as redirection rather than ruin.
+
+A saying kept only in the Abyss-facing shrines that still bear her name: "The crown broke. The ribbon did not. Ask which one was ever truly hers."
+
+Relic — The Renunciation Ribbon: The ribbon cut from her own hair on the day she chose the Abyss freely, left behind in Oikos Aureate rather than taken with her — the only piece of herself Serayne is known to have left for the world she abandoned rather than the one she chose.
 
 ### Worship
 
@@ -543,11 +949,39 @@ Lysara is Healing, Life, Motherhood & Hope — the child cult tradition calls bo
 
 Lysara and Seraphiae wept when she went. Lysara had taught her. Seraphiae had seated her. Hope, which Tessara had carried as Lysara's student, went back into Lysara's hands, where it had been before it was ever shared.
 
+### Description
+
+Lysara is dark-haired rather than golden like her mother, her long waves loose and windblown beneath a crown of fresh pink and cream roses, her eyes a warm hazel-green that catch and hold light the way her mother's veil deliberately does not. Where Seraphiae is composed, Lysara is in motion — caught mid-step in nearly every depiction, hem already lifting before she's finished the stride, hair a half-second behind the rest of her. Her gown is a flowing, sheer peach-and-pink confection gathered at the waist by nothing more than a clasp of gold vine, and it bares her shoulders, one full arm, and most of her legs without her ever once appearing to have noticed. Living vines and small blossoms climb one bare arm like jewelry that took root there and simply stayed. She carries, more often than not, a small vial of shimmering liquid — an elixir, half medicine and half miracle, the line between the two something even her own priests decline to draw — and a woven basket of loose-cut blooms braced against one hip, flowers spilling loose over the rim as she walks rather than arranged to stay put. She goes sandaled, straps threaded through with living leaf, feet often bare beneath the hem regardless. What reads on Endara and Azyrra as display, imposed from outside, reads on Lysara as simply not having room in her for the question — she is warm-blooded, barefoot, disheveled, glowing, and entirely, radiantly unbothered, because nobody has ever asked her to be anything else and she has never once thought to ask herself.
+
+This is where mother and daughter genuinely diverge, and where — in the same breath — they are also completely aligned. Seraphiae, older and formed by a stricter age, finds her daughter's hemlines a small, ongoing scandal and says so, plainly, at every feast where Lysara appears in something new and shorter than the last. It is real disapproval, not performed for doctrine's sake. But it stops exactly there. Kairon, for his part, has no opinion on the matter whatsoever — Truth does not concern itself with the length of a hem, and by every account he finds his daughter's dress no more remarkable than her laugh, which is to say he adores both without evaluating either. He spoils her openly and completely, and has never once sided with his wife in the argument, nor needed to be asked not to. No theologian has ever recorded an actual rupture between Seraphiae and Lysara over it, because there isn't one to find — this is an old queen finding her youngest daughter's fashion a little much, nothing graver, and the two remain, in every sense that matters to Solara doctrine, entirely and unshakeably united. Lysara's own demeanor is unguarded, visceral warmth — restless, tactile, quick to touch a hand or a wound alike — and an ease with mortals that makes her, by wide agreement, the easiest of all the gods to approach and the hardest to imagine ever standing still long enough to refuse a plea.
+
+Physicality: She runs warmer-blooded than her mother in every reported sense, skin flushed rather than composed, hair and hem both a half-second behind her own motion — a body built, her priests say, for reaching rather than for resting, the direct physical opposite of Seraphiae's deliberate stillness.
+
+Attire: A soft, earth-toned dress in natural hues rests lightly against her form, its bodice simple and fitted, leaving her midsection gently exposed in an unselfconscious expression of life and physical presence. The skirt is airy and fluid, flowing freely with her movement, its hem falling above mid-thigh so that each step feels unrestrained and grounded. The fabric breathes as she does — unadorned, functional, and alive — designed for comfort and motion rather than display, sleeveless so that her arms remain bare and available. She is barefoot, always: where she steps, grass thickens, and flowers lean toward her. She often carries a woven basket of herbs or a humble cup of clear spring water, freely offered — the implements of someone who works rather than presides.
+
+Adornments: Her hair is long, flowing, threaded with living blossoms and trailing vines that renew naturally — flowers blooming and fading with the seasons, placed there by grateful hands she has not removed. A simple circlet of fresh roses or seasonal flowers rests lightly upon her head. Flowering vines and ivy wind across her arms as she moves, decorative and alive simultaneously. Tears are always close to her surface — not from sadness but from the proximity of feeling she maintains. A small scar on her right palm: old, self-given, from the moment she chose to share the first mortal death rather than merely witness it. Her aura is presence with restoration — near her, pain eases, wounds knit slowly, and living things nearby remember how to grow. The absolute sensation of being accompanied, that one is not alone in what one is enduring. She carries a small vial of shimmering elixir and a woven basket of loose-cut blooms braced against one hip, flowers spilling over the rim rather than arranged to stay put — practical relics of care rather than ornament for its own sake, in keeping with the First Bloom that never wilts in Oikos Solara's healing wards, and every bit as unconcerned with looking composed while it works.
+
+Posture: Leaning in, always — genuinely inclined toward whoever or whatever she is attending to, the physical enactment of her function. She stands or walks openly, hands relaxed and welcoming, often already reaching forward before words are spoken. She kneels easily to tend the earth or comfort the wounded, her movements light yet grounded. In the Celestial Court, she is among the few gods who will cross the room to sit beside someone carrying something heavy. She does not ask first. Her presence is gentle, unhurried, and constant — less a visitation than a quiet arrival into whatever moment requires care. She is caught mid-step in nearly every depiction, hem lifting before the stride finishes, feet often bare beneath sandals threaded through with living leaf — motion rather than pose, a restless, tactile readiness to close the distance to whoever needs her hands next. There is one collar in Astraia she has never once been recorded attending without going still first — not Zyri's, worn cheerfully and without apology under her own father's roof, but the collar Kratistos fastened at Isyra's throat the day the girl she raised chose her brothers' house over the one that raised her. Solaran court record notes that Lysara attended the rite in full, said nothing any scribe present thought worth setting down, and did not remain for the feast that followed. She has missed no Kratistan hearth-feast since, and keeps her own door standing open to Isyra exactly as her ward's holy symbol keeps its ring of firelight unclosed — on the same theory, whether she has ever said so aloud or not, that a door shut out of grief has stopped being a door at all. But witnesses who have watched her arrive at Kratistos and watched her arrive anywhere else in Astraia describe the same small difference, without ever quite agreeing on where to place it: somewhere between the threshold and the girl, the one goddess who cannot stop herself from reaching toward a wound stops reaching, for exactly as long as it takes to compose whatever needs composing, before she closes the distance the way she always has.
+
 ### The symbol
 
 The holy symbol of Lysara is a pair of hands cupping a blooming lily, deliberately shown without weapon, scale, or any other tool of judgment nearby.
 
 The cupped hands represent care offered directly, hand to hand, rather than administered through office or ritual distance. The lily in full bloom, rather than bud or seed, represents life given at the point it is most vulnerable and most worth protecting — flowering rather than merely surviving. The absence of any other object in the symbol represents her domain's entire orientation: what to do for someone, never what to require of them.
+
+Healers of the Radiant House wear a small enamel version pinned close to the collarbone rather than the chest proper, so that it is the first thing a frightened patient sees when looking up.
+
+Among the faithful, the symbol carries several meanings:
+
+The Cupped Hands represent care given directly, without intermediary.
+
+The Blooming Lily represents life protected at its most vulnerable, not merely preserved.
+
+The Absence of Any Other Object represents devotion oriented entirely toward others' need rather than toward judgment of it.
+
+A common saying among devotees: "She asks nothing of the flower. She only cups her hands beneath it."
+
+Relic — The First Bloom: A single lily that has never wilted, grown from no visible root, kept in the healing wards of Oikos Solara's greatest temple and reputed to ease the passing of the dying and the pain of the newly born in equal measure.
 
 ### Worship
 
@@ -578,11 +1012,39 @@ Aurista, goddess of prosperity, trade, contracts, and lawful enterprise, is the 
 
 Aurista carries her mother's beauty into a register Sophisra never occupied. Where Sophisra's beauty invites contemplation from across a quiet hall, Aurista's beauty invites approach—the same proportion, the same underlying architecture, rendered warm instead of crystalline. She is tall, full-figured, and carries herself with the specific confidence of someone who has never once needed to argue her own worth. Her skin is a warm, luminous bronze, the color of metal that has spent its life in sunlight and handling rather than in a vault. Her hair falls in a long, thick cascade of deep chestnut shot through with copper and rose-gold, catching light the way coin catches light rather than the way silk does. Her eyes are her most discussed feature and shift according to the condition of trade
 
+### Description
+
+Aurista carries her mother's beauty into a register Sophisra never occupied. Where Sophisra's beauty invites contemplation from across a quiet hall, Aurista's beauty invites approach—the same proportion, the same underlying architecture, rendered warm instead of crystalline. She is tall, full-figured, and carries herself with the specific confidence of someone who has never once needed to argue her own worth. Her skin is a warm, luminous bronze, the color of metal that has spent its life in sunlight and handling rather than in a vault. Her hair falls in a long, thick cascade of deep chestnut shot through with copper and rose-gold, catching light the way coin catches light rather than the way silk does. Her eyes are her most discussed feature and shift according to the condition of trade itself—gold in prosperity, silver in stability, bronze in uncertainty—though no state is ever entirely pure; flecks of the other colors always remain, a small and permanent admission that the ledger is never fully settled. Her gaze is direct in a way that unsettles those unused to it: she does not appear to be judging the person in front of her, but rather appearing to price them.
+
+Aurista is precise in dress as she is in contract — fitted, well-tailored clothing in solid, businesslike colors, a quill always tucked somewhere on her person whether or not she intends to use it. She is sharp-eyed and quick-spoken, her demeanor brisk and faintly transactional even in casual conversation, though those who deal honestly with her report her as scrupulously, almost inconveniently fair.
+
+Physicality: She is trim and exact in build, holding herself the way a well-drawn ledger holds its columns — nothing wasted, nothing left visibly out of place, a precision that reads as deliberate rather than merely tidy.
+
+Attire: A gown of ivory and deep wine-red silk, fitted close through the torso and falling loose from the hip, held at the shoulder by golden fastenings shaped like interlocking coins. The cut is bolder than anything her parents would choose for themselves or ask of her—high at the thigh, bare at the shoulder—worn without any of the self-consciousness that might make the boldness read as defiance. A wide belt of hammered gold, set with coinage from a hundred nations living and vanished, bears her symbol at its center: the balanced scale crossed by a key. A quill is tucked somewhere on her person at all times, functioning as much as accessory as tool, echoing the quill that circles the coins of her holy symbol.
+
+Adornments: She wears an extraordinary quantity of jewelry without ever appearing burdened by it—gold, silver, copper, platinum, and electrum in the same breath, each metal a different denomination of the same argument. A necklace of three interlocking rings—gold, silver, copper—turns constantly against itself and has never once been seen to stop. Among her rings, one is different from the rest: a plain iron band, worn on the hand she extends to close a bargain, that she has never once removed. It is not gold, nor valuable by any measure she otherwise cares about; it represents the one principle underneath all her others—trust—and is the single ornament on her entire body that was not chosen to be seen. Her aura is not command but arithmetic—the specific, mild sensation of suddenly noticing what one has and what one lacks. Her smile is her mother's, structurally, though nothing in Sophisra's demeanor prepares a person for what Aurista does with it. She wears two small interlocking rings, one on each hand, a personal echo of the two interlocking coins at her symbol's center; the First Contract, ink never fading, is not carried on her but consulted directly in the rare disputes even her own courts cannot resolve, its wax seal image the one she stamps across every signature line that binds a mortal agreement.
+
+Posture: Unhurried and entirely present—she does not scan a room, she appraises it, and does so without appearing to look for anything at all. Her hands move constantly in negotiation: offering, withdrawing, turning a coin between two fingers, extending an open palm. When she finally shakes on a bargain, the gesture is understood by every merchant in the Oikos Solara's worship to mean the agreement is settled—not because she binds it magically, but because no one accepts her hand without already having decided the trade is worth keeping
+
 ### The symbol
 
 The holy symbol of Aurista is two interlocking coins circled by a single quill.
 
 The interlocking coins represent exchange as mutual rather than one-directional — trade that binds two parties rather than simply moving wealth from one to the other. The quill circling them represents the record that legitimizes the exchange; in her theology, a trade unwritten is a trade unfinished, whatever goods have already changed hands.
+
+Merchant houses under her patronage seal contracts with a wax stamp of this symbol pressed directly across the signature line, so the coins and quill are quite literally struck through the names of the parties bound by them.
+
+Among the faithful, the symbol carries several meanings:
+
+The Interlocking Coins represent exchange as a mutual bond.
+
+The Quill represents the record that completes any exchange it circles.
+
+The Seal Struck Across a Signature represents a contract's legitimacy inseparable from its written form.
+
+A common saying among devotees: "A coin remembers nothing. The quill remembers everything."
+
+Relic — The First Contract: The original written agreement said to have sealed the earliest trade compact between two mortal kingdoms, its ink never fading, its terms said to bind supernaturally rather than merely legally anyone who signs a copy of it in good faith.
 
 ### Worship
 
@@ -610,11 +1072,37 @@ Seraifi governs Art, Inspiration, and Knowledge — Aurista's sister, and the Fi
 
 Seraifi dresses looser and more colorfully than her sister Aurista, ink and paint perpetually somewhere on her hands, her dark hair often escaping whatever style she started the day with. Her demeanor is restless and delighted, easily distracted by anything beautiful or strange, and considered by other gods to be the least dignified Firstborn in the most affectionate sense of the word.
 
+### Description
+
+Seraifi dresses looser and more colorfully than her sister Aurista, ink and paint perpetually somewhere on her hands, her dark hair often escaping whatever style she started the day with. Her demeanor is restless and delighted, easily distracted by anything beautiful or strange, and considered by other gods to be the least dignified Firstborn in the most affectionate sense of the word.
+
+Physicality: She carries herself looser and less deliberately composed than Aurista, ink and paint perpetually somewhere on her hands and forearms, her dark hair escaping whatever style she began the day in — a body that looks, by design, mid-project rather than finished.
+
+Attire: Her clothing runs looser and more colorful than her sister's business dress, cut for reaching and bending over a canvas or a page rather than for standing still to be admired, sleeves rolled or stained more often than they are kept pristine.
+
+Adornments: She wears a small quill-and-brush pin crossed in the shape of her holy symbol's own crossed tools, worn plainly rather than as a formal mark of office; her true relic, the Unfinished Canvas that shows a different final brushstroke to each viewer, hangs in a gallery within Oikos Solara rather than on her person, since Seraifi holds that inspiration displayed too close to the artist stops being anyone else's to finish.
+
+Posture: She leans, reaches, and fidgets rather than holding any single formal stance for long, easily distracted mid-gesture by anything beautiful or strange nearby — a restlessness other gods find, almost universally, more endearing than undignified.
+
 ### The symbol
 
 The holy symbol of Seraifi is a quill crossed with a paintbrush set inside a sunburst.
 
+The crossed quill and paintbrush represent the written and the painted as two faces of one inspiration rather than rival crafts. The sunburst surrounding them represents the sudden, illuminating quality of true creative insight — arriving all at once rather than accumulating slowly. Neither tool is drawn longer or more prominent than the other in any sanctioned casting, since Seraifi's faithful consider ranking the arts against one another a small betrayal of her.
+
 Art guilds under her patronage often commission the sunburst rays in a color specific to their craft — ink-black for scribes, pigment-bright for painters — while keeping the crossed tools themselves in plain, unpainted metal.
+
+Among the faithful, the symbol carries several meanings:
+
+The Quill represents inspiration given written form.
+
+The Paintbrush represents inspiration given painted form.
+
+The Sunburst represents insight arriving whole, rather than built up by increments.
+
+A common saying among devotees: "Ask her which she loves more and she will hand you a blank page and a blank canvas and walk away."
+
+Relic — The Unfinished Canvas: A painting perpetually one brushstroke from completion, displayed in a gallery within Oikos Solara; artists who study it report seeing a different final stroke each time, and none agree on what the finished work would show.
 
 ### Worship
 
@@ -643,11 +1131,37 @@ Obscyra found the gap first, and told no one — least of all her father. What p
 
 Obscyra found the trace before he did — the same instinct that led her to the Veritarch's ledgers led her first to a current of devotion running somewhere it had no sanctioned business running — and mentored the god who grew from it the way she keeps everything else that is hers to know and no one else's: disclosed to nobody, useful to her alone. She reads the arrangement as a mirror of her own long silence with Azyrra — contained, quiet, satisfying to hold precisely because no one else knows to ask about it — and has likely mistaken a god who wants a throne badly enough to arrange two king-killings for one who could still be managed. Whether she still controls what she started, or has simply been the second person in this arrangement to mistake being useful for being in charge, is a
 
+### Description
+
+Obscyra, publicly honored and restored to Oikos Aureate since the Betrayal of the Veritarch — briefly Kyria of the interim Kratistos before the House passed to Arkanor's own sons — is difficult to describe with any consistency, and her faithful hold that this is the point rather than a failure of record. Most accounts agree on a deep hood drawn low over long, dark hair that moves as though stirred by wind indoors, and a fractured silver mask worked across half her face in fine, spiderweb-thin lines — one eye, a sharp and unnaturally vivid green, visible through the cracked metal, the other lost entirely to shadow beneath the hood. Her bodice is dark, structured leather worked in fine metal filigree, cut low and finished at the collar in a stiff, high-standing edge that frames her jaw; long gloves rise past the elbow, tipped in claw-like points at each finger, and thigh-high boots complete a silhouette built for moving unseen rather than for standing still to be admired. A tattered dark cloak trails from her shoulders far longer than her body, drifting and coiling around her of its own accord. Her demeanor, insofar as it can be judged, is amused, evasive, and entirely unbothered by being called untrustworthy, since trust was never the point. Only one relationship in her long existence has ever made her something other than fully unreadable, and even Kesrin cannot always tell whether what he's seeing from her is honesty or simply a very good performance of it — a state of affairs that, by every account, delights them both equally.
+
+Physicality: No two accounts of her actual build agree — some call her tall, others slight, a few insist she seems to change height depending on the light in the room — and her faithful hold this inconsistency is not failed observation but Obscyra's own nature refusing to be pinned to a single, verifiable shape.
+
+Attire: Her structured leather bodice, worked in fine metal filigree and cut low with a stiff high collar, is built for moving unseen rather than for standing still to be admired, matched by claw-tipped gloves rising past the elbow and thigh-high boots — a silhouette assembled entirely for exit rather than entrance. The tattered dark cloak trailing far longer than her body drifts and coils on its own, echoing the shadow half of her mask in constant, restless motion.
+
+Adornments: The fractured silver mask across half her face is worked in spiderweb-thin lines, dark iron against polished silver so that the two halves never sit at the same temperature to the touch — a direct rendering of her holy symbol's own even split between shadow and light, worn on her actual face rather than merely carried as a token. The Silent Mask, the relic said to move on its own between owners who need it most, is never seen worn alongside her personal mask; the two are held, by her own scattered faithful, to be different objects entirely, though neither Obscyra nor anyone else has ever bothered to settle the question.
+
+Posture: She favors deep shadow and doorway angles over open floor, one green eye visible through the cracked metal and the other lost entirely beneath her hood — a stance built for being half-seen rather than fully present, amused and entirely unbothered by whichever half a given observer happens to catch. She has not once been recorded taking Oikos Kratistos's formal seat at the Court's own table, preferring, as ever, to be understood to be present rather than seen sitting in it. The Equilibrants
+
 ### The symbol
 
 The holy symbol of Obscyra is a mask split evenly down its center into shadow and light.
 
 The two halves represent the doubled nature of everything within her domain — secrets that protect and secrets that harm, lies that wound and lies that spare, drawn from the same source and impossible to fully separate. The even split, neither half larger than the other, represents her doctrine's refusal to declare one side of her nature the true one and the other a mere disguise.
+
+The symbol is the only one in the pantheon reliably carved with the two halves in different materials — dark iron for shadow, polished silver for light — so that the mask is never quite the same temperature to the touch on either side.
+
+Among the faithful, the symbol carries several meanings:
+
+The Shadow Half represents secrecy, concealment, and the lie that wounds.
+
+The Light Half represents discretion, protection, and the lie that spares.
+
+The Even Split represents her refusal to name either half a mask over the other.
+
+A common saying among devotees: "Ask her which half is real and she will only ask which half you needed to be true."
+
+Relic — The Silent Mask: A physical mask that alters the voice of anyone who dons it so that they cannot be identified by sound, kept by no fixed temple because it is said to move on its own between owners who need it most — or say they do.
 
 ### Worship
 
@@ -679,11 +1193,37 @@ Thaldrin, god of Craft, Forge, and Work, was mentored by Azrakel and Endara, inh
 
 Thaldrin sanctifies that labor. In his doctrine, work possesses dignity regardless of status. A king's decree may alter a nation, but so may the mason who raises its walls, the farmer who feeds it, and the smith who equips it. Craft is not merely the making of objects. It is the act of imposing purpose upon the world through effort.
 
+### Description
+
+Thaldrin is stocky and soot-marked, forearms thick from work rather than war, dressed in a smith's leather apron even in the halls of Oikos Aureate where finer dress would be expected. He keeps his beard cropped short to keep it clear of the forge, and his hands, permanently marked with old burns he has never bothered to have healed, move with the unhurried, exact economy of someone who has repeated the same motion ten thousand times and trusts it completely. Blunt, practical, and cheerfully unimpressed by rank that hasn't built anything.
+
+Physicality: He is stocky and soot-marked, forearms built thick from repeated labor rather than combat, his hands permanently scarred with old burns he has never had healed — Thaldrin's own doctrine holding that a smith who heals away the forge's mark has forgotten what the forge actually cost him.
+
+Attire: He wears a smith's leather apron even in the halls of Oikos Aureate, where finer dress would ordinarily be expected of a god so closely tied to the Golden House — a plain, practical garment his faithful read as the same doctrine his holy symbol enforces: a tool too precious to use has already failed its purpose.
+
+Adornments: He wears no ring or chain, only a small iron pendant struck from the same fragment of the First Anvil that consecrates every master smith's forge under his patronage — carried rather than displayed, its edges left rough rather than polished smooth.
+
+Posture: He moves with the unhurried, exact economy of someone who trusts a motion he has repeated ten thousand times, weight planted low and square before every swing — echoing, in his own body, the hammer caught mid-strike his holy symbol renders in metal.
+
 ### The symbol
 
 The holy symbol of Thaldrin is a hammer caught mid-strike against an anvil, the moment of impact rendered rather than the tools at rest.
 
 The hammer represents force applied with intention. The anvil represents the resistance that force must meet to become anything worth keeping — Thaldrin's doctrine holds that creation without resistance is merely motion, not craft. The mid-strike moment, rather than the finished object, represents work as an ongoing discipline rather than a product to be admired once and set aside.
+
+Forges under his patronage keep a working hammer and anvil, plain and unconsecrated, in the exact center of the workshop floor, on the reasoning that a symbol too precious to use has already failed his teaching.
+
+Among the faithful, the symbol carries several meanings:
+
+The Hammer represents force applied with purpose.
+
+The Anvil represents the resistance that gives force meaning.
+
+The Mid-Strike Moment represents work as ongoing discipline rather than finished product.
+
+A common saying among devotees: "The anvil that has never rung has never been used for anything."
+
+Relic — The First Anvil: The anvil upon which Thaldrin is said to have forged their own first working tool under Azrakel and Endara's instruction; every master smith's forge in the Golden House's sphere is consecrated with a fragment of iron struck from it.
 
 ### Worship
 
@@ -713,11 +1253,37 @@ Tessara no longer holds a seat in this count. She wed Caedron, Kyrios of Kratist
 
 Tessara, goddess of Nature, Harvest, and Freedom within Nature, was mentored by Lysara, inheriting her teacher's devotion to life while turning that concern away from healing and toward growth itself. Hope, which she carried as Lysara's student, went back to Lysara when she left Oikos Solara. Her symbol, a leaf encircling a droplet, represents life's need for nourishment without excess and freedom held within its natural limit.
 
+### Description
+
+Tessara goes barefoot by preference, dressed in undyed, plant-fiber cloth that seems to grow slightly greener the longer she stands in one place. Easygoing, unhurried, and the only Equilibrant who regularly ignores formal court protocol without apparent consequence.
+
+Physicality: She goes barefoot by preference and unhurried in every motion, skin carrying a faint, healthy color that deepens the longer she remains in any one place — a body that seems, quite literally, to take root rather than merely stand still.
+
+Attire: Practical domestic dress of deep forest-green, warm brown, and worn linen, with an apron when she is working (which is most of the time). The hem of her dress is perpetually slightly damp, slightly muddy — the evidence of the threshold she tends between hearth and forest. Her hair is bound back practically for work and left loose only at rest. She carries, always, a key: large, iron, warm from contact with her hand, worn at her belt — the key to the home, the key to the den, the key she will not be asked to explain. Her undyed, plant-fiber cloth grows slightly greener the longer she wears it in one spot, an unforced, living change rather than any dye a weaver could apply — a direct echo of her holy symbol's leaf, given room to grow rather than growth forced upon it.
+
+Adornments: She wears no jewelry of any formal kind, only whatever seed, leaf, or blossom happens to have settled naturally into her hair or hem that day; the Evergreen Seed, capable of growing into any plant native to Astraia given sincere intent, is never carried on her but left wherever it is most likely to be planted rather than merely displayed. Her hair is dark brown, thick, practical — worn in a bun for work, down at rest, with the occasional leaf or small creature in it that she has not noticed. Her eyes are the most distinctive thing about her: a warm, steady hazel, shifting between green and brown, with the quality of something that sees everything at ground level and does not miss it — the gaze of a being who has been paying attention to small things for longer than most deities have existed. No ornament. No jewelry. Her aura has two registers: inside, near a hearth, it is safety — the specific sensation of being in a place that is genuinely, actively protecting you; outside, in wild terrain, it shifts to something older and less comfortable: the wild is real, and I am part of it, and so are you.
+
+Posture: She stands and sits with unhurried, unforced ease, ignoring formal court protocol without apparent consequence — freedom read, in her own doctrine, as flourishing within a natural limit rather than as any performance of defiance against one. Working posture, always: slightly forward, weight toward the task, hands available. She does not hold herself in the manner of a deity receiving attendance. She holds herself in the manner of someone between tasks: not resting, not idle, but paused at the interval between one necessary thing and the next. In divine assembly, she is always slightly out of place in the way of someone who has come directly from somewhere practical and is about to return there. She is the only deity who brings food to the Celestial Court. Since the Marriage: In Kratistan temple art she stands at Caedron's side wearing one addition to her working dress, a collar of braided living vine, green and left to grow, closed at her throat by his hand. It is the plainest collar in the House beside Selanna's gold and Isyra's hearth-flame, and Tessara has never asked that it be otherwise. She keeps Kratistan household law as she keeps every law of her own nature, without effort. The goddess who once ignored the protocol of the Celestial Court without consequence has never been seen to ignore the protocol of her husband's table.
+
 ### The symbol
 
 The holy symbol of Tessara is a single leaf encircling a droplet of water at its center.
 
+The leaf represents growth given room rather than growth forced. The droplet at its center represents the small, sufficient measure that growth actually requires — Tessara's doctrine holds that nature asks for enough, never for excess. The encircling shape, open at no point, represents freedom as something that grows within its own natural limit rather than by breaking every limit it meets.
+
 Rural shrines to Tessara are rarely built; more often a living leaf is simply chosen, marked lightly, and left to fall and be replaced on its own schedule rather than preserved.
+
+Among the faithful, the symbol carries several meanings:
+
+The Leaf represents growth given room to occur naturally.
+
+The Droplet represents sufficiency rather than excess.
+
+The Unbroken Circle represents freedom flourishing within its own natural limit.
+
+A common saying among devotees: "The leaf does not ask for the whole river. A single drop, held well, is enough."
+
+Relic — The Evergreen Seed: A single seed that has never sprouted and never rotted, said to be capable of growing into any plant native to Astraia should it ever be planted with sincere intent rather than curiosity.
 
 ### Worship
 
@@ -746,11 +1312,37 @@ undermines itself.
 
 Aequora, goddess of Justice and Mercy, was mentored jointly by Aequitus and Sophisra, inheriting Law's commitment to principle and Wisdom's concern for circumstance. Her symbol, a sword balanced upon a feather, reflects her central doctrine: justice must remain strong enough to matter and merciful enough to deserve obedience.
 
+### Description
+
+Aequora dresses in unadorned grey, deliberately unornamented so that no visitor to her hearings can read wealth or favor into her appearance before she has rendered anything. Calm, exact, and famously difficult to rush.
+
+Physicality: She holds herself with an exact, unhurried calm, her frame neither imposing nor slight, built for standing through the full length of a hearing rather than for any single dramatic gesture within it.
+
+Attire: Her robe is woven from heavy, matte grey cloth whose color sits deliberately between ash and stone, a shade chosen for its refusal to flatter or distinguish. It falls in clean, uninterrupted lines from shoulder to hem, without embroidery, trim, jeweled fastenings, heraldic devices, or even decorative stitching. The sleeves are generously cut to allow comfort during long hearings, but otherwise the garment seems almost austere in its simplicity. Every visible feature serves a practical purpose and nothing more. The fabric is well-made and meticulously maintained, yet reveals nothing of expense, status, or patronage to an observer. No petitioner can look upon it and guess whether they stand before a judge inclined toward nobles, merchants, laborers, or kings. In this, it stands as a direct doctrinal cousin to Aequitus's own dull bronze robe: both garments are intentionally stripped of signals that might suggest preference before judgment has been rendered. The robe's plainness is itself a statement of principle, declaring that every petitioner must be weighed before the merits of the case rather than the rank they possess.
+
+Adornments: She wears no ring, chain, or symbol of office; a single feather, taken from no bird in particular, is kept tucked into her sleeve rather than worn openly, and the true Feather-Sword — a blade balanced impossibly upon a standing feather — is displayed rather than carried, a standing demonstration courts under her patronage keep beside the judge's bench alongside a plain feather of their own.
+
+Posture: She sits through the full length of any hearing without visible impatience, hands still, back straight, famously difficult to rush toward a verdict before every weight has actually been placed on the scale.
+
 ### The symbol
 
 The holy symbol of Aequora is a sword balanced upon a single standing feather, neither tipping the other.
 
+The sword represents the cutting force of justice — judgment capable of real consequence. The feather beneath it represents mercy's lightness, and the fact that it bears the sword's full weight without breaking represents Aequora's central claim: that mercy is not the absence of force but the thing sturdy enough to carry it without being crushed. Any depiction showing the sword resting on anything heavier than a feather is considered a theological error, not an artistic choice.
+
 Courts that invoke her keep an actual feather on the judge's bench beside the gavel, a quiet reminder before any sentence is passed.
+
+Among the faithful, the symbol carries several meanings:
+
+The Sword represents justice's capacity for real consequence.
+
+The Feather represents mercy's lightness, tested rather than assumed.
+
+The Balance represents mercy proven sturdy enough to bear justice's full weight.
+
+A common saying among devotees: "If the feather breaks, the fault was the sword's, not the feather's."
+
+Relic — The Feather-Sword: A blade so precisely weighted that it rests, point-down, balanced upon a single standing feather without toppling — displayed rather than wielded, a standing demonstration that true justice requires no more force than the minimum the scale demands.
 
 ### Worship
 
@@ -777,11 +1369,37 @@ wounds too old to heal through judgment alone.
 
 Solaya, goddess of Light, Family, Forgiveness, and Deliverance, was mentored by Seraphiae. Together they embody Astraia's complementary lights: moonlight that guides the lost and sunlight that restores what has been found. Her symbol, a radiant sun bearing twelve rays, marks the hours of the old Astraian day and the continual renewal of mercy.
 
+### Description
+
+Solaya dresses in pale gold that seems to gather ambient light rather than reflect it, soft-spoken and gentle enough that mortals report feeling forgiven before she has actually said anything.
+
+Physicality: Solaya appears as an ethereal elven figure of extraordinary beauty, woven from sunlight and celestial fire. Long golden hair cascades in luminous waves beneath a delicate, translucent veil embroidered with intricate gold patterns. A filigreed crown resembling a halo of starlight rests upon her brow, while pointed elven ears mark her otherworldly heritage. She emits a brilliant, radiant warmth; behind her spread immense, luminous feathered wings that glow with warm white and gold light. Concentric circles of sacred light and a radiant celestial halo manifest behind her head, bathing the surroundings in dawn-like brilliance.
+
+Attire: The goddess is clad in an ornate ceremonial garment crafted from translucent white and pale gold fabrics. The attire is notably brief and revealing, featuring a fitted top and low-slung waistpiece that leaves her midsection and thighs exposed. Intricate gold chains, filigree, and celestial starburst ornaments drape across her waist and torso. Flowing translucent veils trail weightlessly from her shoulders and arms, billowing out around her. She wears high, thigh-length white boots adorned with intricate gold filigree, vine-like tracery, and high heels. Circles of sacred light and shimmering celestial sigils often manifest behind the goddess, reinforcing the divine aura that surrounds the immortal being. The goddess is clad in an ornate ceremonial dress crafted from layers of pale ivory and gold fabric. The attire is notably brief and designed to evoke both elegance and divine splendor, leaving the midsection exposed and emphasizing intricate chains and jeweled adornments that drape across the waist and torso. Countless golden ornaments, gemstones, and sun-shaped motifs are worked into every layer of the garment, causing it to sparkle like captured sunlight. Flowing translucent veils trail from the attire and drift weightlessly around the goddess as though moved by an unseen heavenly breeze. High thigh-length boots of white and gold complete the ensemble, their surfaces adorned with delicate vine-like tracery and radiant embellishments befitting a celestial sovereign. In place of a warrior's blade, the Lady of Light carries a magnificent wand crowned by a brilliant solar emblem. The artifact serves as both symbol and conduit of divine power, concentrating the goddess's mastery over light, illumination, healing, and sacred energies. Wherever the wand is raised, golden sparks and shimmering motes gather around it like miniature stars answering a celestial command. Together, the glowing wings, veiled regalia, radiant wand, and sunlit attire create an image of a divine being whose presence embodies purity, hope, and the eternal triumph of light over darkness.
+
+Adornments: She wears a small sundial pendant marked in notches rather than numbers, meant to be read by feel as much as by sight; the Forgiving Glass, which shows any face as it appeared before its worst act, is kept within the Radiant House and consulted only by request during rites of confession, never carried on her person.
+
+Posture: She stands and speaks softly, without hurry, in a manner mortals report leaves them feeling forgiven before she has actually said a word — a stillness that offers rather than withholds, the same doctrine her equal-length rays enforce in metal.
+
 ### The symbol
 
 The holy symbol of Solaya is a radiant sun bearing twelve distinct rays, each ray drawn to equal length.
 
 The sun represents Light offered without preference for who stands beneath it. The twelve rays, each marking an hour of the old Astraian day, represent forgiveness as something renewed on a fixed schedule rather than granted once and exhausted. That every ray is drawn the same length represents her doctrine that no hour of the day — and no wrongdoer's hour of need — receives more or less of her light than any other.
+
+Sundials consecrated to her mark each hour-line with a small notch rather than a number, so worshippers read the hour by feel as much as by sight.
+
+Among the faithful, the symbol carries several meanings:
+
+The Sun represents Light given without preference.
+
+The Twelve Rays represent forgiveness renewed on a fixed and reliable schedule.
+
+The Equal Length of Each Ray represents mercy withheld from no hour and no petitioner.
+
+A common saying among devotees: "Every hour gets the same sun. Ask forgiveness in whichever one you're standing in."
+
+Relic — The Forgiving Glass: A pane of colored glass that shows any face looking into it as it appeared before its worst act, rather than as it looks now — used, rarely and only by request, in rites of confession within the Radiant House.
 
 ### Worship
 
@@ -811,11 +1429,43 @@ Mystrielle, goddess of Fate, Memory, and Passage, is the only Equilibrant shaped
 
 Mystrielle found the Cosmic Order converging on a single future with unusual persistence — a Heaven united beneath one sovereign will, stable, orderly, efficient, and unmistakably an echo of every divine overreach the Weave had ever recorded and regretted. As Keeper of Fate, Memory, and Passage, she recognized the shape of the thing before she could name who was shaping it.
 
+### Description
+
+Mystrielle is the hardest Equilibrant to describe with confidence, appearing differently to nearly everyone who meets her — young to some, ancient to others, always dressed in unraveling grey thread that never seems to run out. Quiet, unbothered by mortality's fear of her, and reportedly the only god who finds the Loom's silence comfortable rather than unsettling.
+
+Physicality: She appears differently to nearly everyone who meets her — young to some, ancient to others — a physical inconsistency her faithful hold reflects the Loom's own perspective more closely than any other god's fixed and singular form.
+
+Attire: She is dressed always in unraveling grey thread that never seems to run out, the fabric itself echoing her holy symbol's three interwoven strands braided endlessly around the turning wheel — a garment that is, quite literally, still being woven even as she wears it.
+
+Adornments: She wears the Loose Thread openly, wound loosely once around one wrist rather than tied off — the single thread the Loom left untied when it manifested her directly, and the one relic in the pantheon that Mystrielle herself is said to carry rather than any temple housing on her behalf.
+
+Posture: She sits or stands with total, unbothered quiet, reportedly the only god who finds the Loom's own silence comfortable rather than unsettling — a stillness that reads less as waiting than as already knowing how the thread in her hand will eventually be tied off.
+
 ### The symbol
 
 The holy symbol of Mystrielle is a spinning wheel encircled by three interwoven threads.
 
 The wheel represents the eternal turning of Fate and the unending motion of the Cosmic Weave. Woven through its spokes are three distinct strands, braided together into a single cord. These threads symbolize the three channels of the Cosmic Weave from which all destinies are formed. No life is woven from a single thread alone; every mortal fate emerges from their union.
+
+In most depictions, the threads descend from the upper half of the wheel, pass through its center, and emerge below as a single braided cord, signifying that all paths eventually become one in death and passage.
+
+Priests often craft the symbol from silver, bone, or polished wood. Funerary markers commonly depict a simpler version consisting only of the wheel and braided threads, while temple iconography may show the three strands glowing with different colors to emphasize the distinct channels of the Weave.
+
+Among the faithful, the symbol carries several meanings:
+
+The Wheel represents Fate.
+
+The Three Threads represent the Cosmic Weave.
+
+The Braided Cord represents mortal life.
+
+The Turning of the Wheel represents Death and Passage.
+
+The Unbroken Weave represents the journey of the soul beyond mortal existence.
+
+A common saying among devotees: "All threads pass through the Wheel, and none are ever truly lost."
+
+Relic — The Loose Thread: A single loose end of fiber, kept by no Oikos because Mystrielle answers to none, said to be the literal thread the Loom left untied when it manifested her directly — the one thing in creation that theologians agree still awaits a final knot.
 
 ### Worship
 
@@ -845,11 +1495,37 @@ Zephyra, goddess of Sea, Wind, and Navigation, was mentored by Zyri, whose moonl
 
 Zephyra arose to answer it. In her theology, the sea serves as a metaphor for mortal existence. It is vast, unpredictable, and impossible to control completely. Yet it remains navigable. One need not command the waters to cross them. This understanding has made her popular far beyond coastal regions. Sailors invoke her for safe passage, but so do migrants, explorers, pilgrims, merchants, and those embarking upon major changes in life.
 
+### Description
+
+Zephyra is depicted as a radiant, otherworldly woman with hair like deep, shimmering aquamarine, heavily interwoven with glittering silver strands and intricate filigree that sparkles like sunlight on waves. She is dressed in translucent, ethereal blues and turquoises that flow like moving water, adorned with delicate pearls, small seashells, and crystal droplets, and appears to be formed from the sea and foam itself.
+
+Physicality: Her sea-green hair, a mesmerizing blend of deep aqua, silvery filaments, and delicate pearls, moves dynamically as if captured by a coastal gale, even against a serene backdrop, its constant motion echoing the sea and wind. Her eyes, the deep color of clear tropical water, hold a powerful, distant gaze.
+
+Attire: She wears a sheer, layered gown of iridescent blue fabrics that flow like liquid glass, swirling around her legs like the current itself. The bodice is structured with sea-glass pieces and metallic filigree, creating a garment that looks less like woven cloth and more like solidified sea foam and light, drifting and shifting as she moves.
+
+Adornments: Far from lacking physical tokens, her form is adorned with fixed relics of her domain: a delicate pearl necklace, sparkling earrings, intricate silver filigree, and strands of pearls woven through her hair. Her wrists are circled with silver bracelets, and her bare ankles bear delicate anklets, grounding her presence in a wealth of sea-inspired artistry.
+
+Posture: She carries herself with the serene, unhurried confidence of something that has never once needed to outlast a storm, standing barefoot on a rugged rock. Her head is held high, her profile strong, and her right arm is extended, palm up, in a gesture that is both commanding and welcoming, guiding the sailors under her watch.
+
 ### The symbol
 
 The holy symbol of Zephyra is a silver compass rose bearing a single white sail at its center.
 
 The compass rose represents direction found rather than direction assumed — the seas and winds, left to themselves, offer no path, and Zephyra's role is to give them one. The sail at its center represents the vessel carried by that direction: not the sea itself, nor the wind itself, but the craft and the sailor trusting both to bring them home. The rose's eight points are always drawn of equal length, a rejection of the idea that any single heading is inherently favored over another.
+
+Coastal shrines to her are built facing the open water rather than inland, and sailors touch the compass point nearest their intended heading before departing rather than the symbol's center.
+
+Among the faithful, the symbol carries several meanings:
+
+The Compass Rose represents direction given to what would otherwise be trackless.
+
+The Sail represents the vessel and sailor who trust that direction.
+
+The Equal Points represent no heading favored over any other by the sea itself.
+
+A common saying among devotees: "The sea offers no path. She only ever offers a heading."
+
+Relic — none formally recorded. Sailors under her patronage hold that her true relic is not a single object but the compass of whichever ship currently carries her most faithful captain — a doctrine that conveniently prevents any port from claiming a monopoly on her favor.
 
 ### Worship
 
@@ -878,11 +1554,37 @@ Neythros, god of Death, Decay, and Disease, was mentored by Mystrielle, inheriti
 
 Neythros is gaunt rather than skeletal, his skin a weathered grey-brown like bark left out through many winters, hairless but for a pale, moss-fine growth at his temples that thickens or thins on no season anyone has managed to track. Fine white fungal threads trace beneath the skin of his hands and throat, more vein than blemish, and small pale mushroom-caps occasionally open, unhurried, at his collar or knuckles before folding shut again days later. He dresses in plain, half-composted cloth that seems to belong to the ground more than to him, and moves without hurry, entirely unbothered by how long anything — a season, a sentence, a dying — takes to finish. His voice is low, dry, and without malice in it that any god or mortal has ever managed to find. Even the gods who dislike him
 
+### Description
+
+Neythros is gaunt rather than skeletal, his skin a weathered grey-brown like bark left out through many winters, hairless but for a pale, moss-fine growth at his temples that thickens or thins on no season anyone has managed to track. Fine white fungal threads trace beneath the skin of his hands and throat, more vein than blemish, and small pale mushroom-caps occasionally open, unhurried, at his collar or knuckles before folding shut again days later. He dresses in plain, half-composted cloth that seems to belong to the ground more than to him, and moves without hurry, entirely unbothered by how long anything — a season, a sentence, a dying — takes to finish. His voice is low, dry, and without malice in it that any god or mortal has ever managed to find. Even the gods who dislike him admit, when pressed, that he has never once given them cause to.
+
+Physicality: He is gaunt rather than skeletal, skin weathered grey-brown like bark left out through many winters, fine white fungal threads visible beneath the skin of hands and throat — a body already partway into the process his own domain governs, decay worn openly rather than concealed or fought off.
+
+Attire: His plain, half-composted cloth seems to belong to the ground more than to him, unwashed of soil rather than kept clean of it — a garment that mirrors his holy symbol's own blackened leaf, whole rather than crumbling, an ending taken plainly rather than resisted.
+
+Adornments: Small pale mushroom-caps occasionally open at his collar or knuckles before folding shut again days later — living ornament rather than crafted jewelry, growing directly from him the way his symbol's ring of mushrooms grows from the leaf at its center. The Undying Bloom, a single luminous fungal growth that has neither spread nor withered in centuries, is kept in unconsecrated ground behind a temple's working garden rather than upon him or any altar.
+
+Posture: He moves without hurry, entirely unbothered by how long anything — a season, a sentence, a dying — takes to finish, a stillness that reads not as indifference but as a god fully at ease inside a timescale most mortals and gods alike find unbearable to sit within.
+
 ### The symbol
 
 The holy symbol of Neythros is a blackened leaf resting within a ring of pale mushrooms, the leaf whole rather than crumbling, the ring closed fully around it rather than merely bordering it.
 
 The blackened leaf represents an ending taken plainly — not a wound, not a punishment, simply a thing that has finished being what it was. The ring of mushrooms represents what that ending makes possible rather than what it destroys: growth that could not have taken root while the leaf still lived, drawing on exactly what the leaf can no longer use. The unbroken circle represents Neythros's central claim, that decay does not interrupt the Cosmic Order from outside it. It is the Cosmic Order, completing a turn.
+
+Temples of Neythros are rarely raised apart from the ground they stand on. Most are gardens before they are shrines, planted directly over consecrated grave-soil, so that priesthood and produce are never permitted to pretend they draw from different sources.
+
+Among the faithful, the symbol carries several meanings:
+
+The Blackened Leaf represents an ending accepted rather than resisted.
+
+The Ring of Mushrooms represents growth that decay alone makes possible.
+
+The Unbroken Circle represents decay as the Cosmic Order's continuation, not a breach within it.
+
+A common saying among devotees: "Nothing is spent. It is only handed on to whatever waits to use it next."
+
+Relic — The Undying Bloom: A single pale, faintly luminous fungal growth that has neither spread nor withered in any account spanning several centuries, kept in unconsecrated ground behind a temple's working garden rather than upon any altar — his faithful holding that a relic of permanence is most honestly displayed where nothing was ever meant to last.
 
 ### Worship
 
@@ -911,11 +1613,37 @@ Kesrin, god of Luck, Fortune, and Reversal, was mentored by Obscyra — or so th
 
 Kesrin manifested in the long, unsettled wake left by Azyrra's Eyes, where Chaos and the raw Weave still surface without warning and without regard for who happens to be standing there when they do. No god before him had ever spoken plainly for the mortal experience of an outcome that answers to nothing at all — not worth, not virtue, not law, not even the Weave's own inheritance. By then, every House beneath the Primes had found some way to insist that what befalls a mortal reflects what that mortal is. Kesrin exists because the Loom judged that insistence, however useful to those who governed by it, to be a lie told often enough to be believed.
 
+### Description
+
+Kesrin, publicly honored and restored to Oikos Aureate alongside Obscyra since the Betrayal of the Veritarch — briefly Kyrios of the interim Kratistos before the House passed to Arkanor's own sons — is lean, quick to smile, and dressed in clothes that never quite match themselves — one sleeve richly embroidered, the other plain, one boot fine leather and the other scuffed, as though he had dressed from two different lives at once and never noticed the difference. His hair is dark, threaded unevenly with silver that seems to come and go depending on the light, and his eyes are two different shades, one warm brown and one pale grey, a detail every portraitist renders faithfully and no theologian has ever explained. He carries no weapon and no obvious mark of office, only a single coin he turns constantly across his knuckles without ever once looking down to check it. His demeanor is easy, quick-witted, and entirely untroubled by outcomes that would devastate any other god — he laughs as readily at his own ruin as at anyone else's fortune, on the theory, often repeated among his faithful, that a god who flinched at the coin would have no business governing it. He and Obscyra are rarely seen apart at Court, and rarer still is either one troubled by being seen; whatever theologians should call the arrangement between them, neither has ever offered to settle the matter, and both plainly enjoy the ongoing confusion more than a clear answer would be worth to either.
+
+Physicality: He is lean and quick to smile, his two different-colored eyes — one warm brown, one pale grey — the single physical detail every portraitist renders faithfully despite no theologian ever managing to explain it, a mismatch his own faithful take as fitting for a god whose entire domain is the outcome that could have gone either way.
+
+Attire: His clothes never quite match themselves — one sleeve richly embroidered against a plain other, one boot fine leather against a scuffed match — as though dressed from two different lives at once and never troubled by the difference, a walking rendering of his holy symbol's own coin split evenly into light and shadow.
+
+Adornments: He carries no weapon and no formal mark of office, only a single coin turned constantly across his knuckles without ever once being checked — the coin understood by his faithful to be, or to stand in for, the Uncalled Wager itself, flipped in an unfinished game longer than any record confirms and never yet landed.
+
+Posture: He stands and moves easily, untroubled by outcomes that would devastate any other god, laughing as readily at his own ruin as at anyone else's fortune — a looseness that mirrors his coin's own perpetual midpoint, an outcome belonging to no one until the exact instant it is finally allowed to land.
+
 ### The symbol
 
 The holy symbol of Kesrin is a coin split evenly into light and shadow, caught at the precise midpoint of a spin so that neither face is ever shown.
 
 The light half represents fortune granted; the shadow half represents fortune withheld — and Kesrin's doctrine insists the coin, once thrown, no longer answers to the hand that threw it, nor to any virtue that hand might claim on its behalf. The perpetual midpoint of the spin represents an outcome that belongs to no one until the instant it lands, at which point the god himself claims no further authority over what has already fallen. No caster has ever successfully rendered the coin at rest; every attempt is said to crack along the seam between the two halves, as though the symbol itself refuses the very idea of a decided outcome.
+
+Gambling halls keep no shrine so much as a single coin set spinning within a wheel that is never permitted to fully stop, oiled and rebalanced by hand rather than replaced — on the theory that a coin finally allowed to land loses the god's attention the moment it does.
+
+Among the faithful, the symbol carries several meanings:
+
+The Light Half represents fortune granted, without regard to merit.
+
+The Shadow Half represents fortune withheld, without regard to fault.
+
+The Perpetual Spin represents an outcome that belongs to no one until it lands.
+
+A common saying among devotees: "Ask the coin which face it prefers and you have already lost the wager."
+
+Relic — The Uncalled Wager: A single coin, indistinguishable from any minted currency of its era, that has been flipped in the same unfinished game for longer than any single record can confirm — and has never yet landed, caught mid-air, every time, by whichever hand next happens to reach for it.
 
 ### Worship
 
@@ -946,11 +1674,37 @@ Tenyros, god of Orphaned Devotion, Vows Outlived, and the Unclaimed Faithful, wa
 
 Tenyros wants a throne. He has watched two mortal-born brothers passed over their own father to head Kratistos, watched Obscyra herself sit a Kyria's seat only to have it taken back within a season as a debt kept warm rather than a crown truly given, and concluded, correctly by every precedent the Court has itself established, that sovereignty in this pantheon is handed to whoever proves most useful rather than to whoever is born owed it. His calculation is patient rather than urgent: Azharek remains bound, not erased, remembered by the whole of the Cosmic Order rather than cut from it — a distinction Tenyros alone among the living gods appears to have understood as a weakness rather than a mercy. Should the Seal ever weaken, the Watch ever falter, or another conspiracy prove as patient
 
+### Description
+
+Tenyros is spare rather than gaunt, dressed plainly in undyed cloth the color of old parchment, his bearing so carefully unremarkable that petitioners at Court often fail to recall, moments after an audience, precisely what he looked like. His hair is a flat, unremarkable brown, cut short and without style; his eyes are a pale, watchful grey that gives away nothing of what he has heard. He carries himself with the patient, unhurried stillness of someone counting something he has no intention of announcing the total of. His voice is even and unremarkable, pitched to be forgotten rather than remembered — which those few who have studied him closely consider the single most deliberate thing about him.
+
+Physicality: He is spare rather than gaunt, of middling height and unremarkable build, deliberately forgettable in a pantheon of gods built to be recognized on sight — his own faithful hold that a god entrusted with devotion no one else is watching cannot afford to be memorable.
+
+Attire: He dresses in plain, undyed cloth the color of old parchment, unadorned by any device of Oikos Aureate despite his standing within it — a plainness that reads, to those who bother to notice, closer to Aequora's deliberate refusal of signal than to any Aureate love of achievement openly displayed.
+
+Adornments: He wears a single unspent coin on a plain cord beneath his collar rather than openly displayed, kept from view the same way his temples keep their own coin dishes unremarked beside the hearth; the Tally Unclosed is never carried on his person, held instead in the one shrine no Aureate priest has ever thought to catalogue.
+
+Posture: He stands and sits with the patient, unhurried stillness of someone keeping a count he has no intention of announcing, unbothered by silence and disinclined to fill it — a stillness his few close observers describe as watchful rather than at rest.
+
 ### The symbol
 
 The holy symbol of Tenyros is a single unspent coin laid flat upon a pair of closed eyes, the coin never shown mid-transaction, the eyes never shown open.
 
 The closed eyes represent a devotion whose object can no longer see it received — a prayer that continues to be offered though the one it was built for cannot answer it, will not answer it, or, as Tenyros's own faithful are careful never to specify which, simply has not answered it yet. The unspent coin represents the vow itself, kept rather than paid: an obligation carried forward against a debt that has never been formally discharged, either by restoration or by release. That the coin is never rendered mid-transaction, always resting rather than exchanged, represents Tenyros's central and carefully worded teaching — that a vow does not require its object's awareness to remain valid, only the discipline of the one who continues to keep it.
+
+Zheradim household shrines under his patronage keep a single coin unspent in a small dish beside the hearth, replaced only when tarnished beyond recognition and never once spent regardless of the household's need — a practice his clergy describe as "keeping faith with what is owed" and decline, when pressed, to say to whom.
+
+Among the faithful, the symbol carries several meanings:
+
+The Closed Eyes represent a devotion whose object cannot, or does not, answer it.
+
+The Unspent Coin represents a vow kept rather than discharged.
+
+The Coin at Rest, Never Mid-Transaction, represents faith that requires no acknowledgment to remain valid.
+
+A common saying among devotees: "Pay it forward, and it is spent. Pay it and hold it, and it is only ever kept."
+
+Relic — The Tally Unclosed: A ledger similar in binding to Caedron's Steward's Ledger, kept instead in a Zheradim shrine no Aureate priest has ever catalogued, recording not names but debts — every household, bloodline, and old oath still reckoned owed to a power the ledger never names outright. The tally has never once been closed, and no keeper has ever recorded what settling it would require.
 
 ### Worship
 
@@ -984,11 +1738,37 @@ Aurevia, goddess of War-craft, Espionage, and Field Medicine, is the manifestati
 
 Aurevia is rendered lean and unornamented, built for movement rather than display, in grey and dust-brown that reads as plain cloth from any distance greater than arm's reach — Aureate artisans render her this way deliberately, since a goddess whose entire doctrine concerns being overlooked gains nothing from a casting that draws the eye. Her hair is kept short or bound tight against the skull, out of the same practical discipline that shapes everything else about her. She carries the veiled sword of her holy symbol at one hip, wound in dark cloth exactly as her Hands are taught to wind their own, and a small satchel of herb and bandage-cloth slung opposite it — the two halves of her domain worn on the same body, with neither given precedence over the other. Her face, in every sanctioned
 
+### Description
+
+Aurevia is rendered lean and unornamented, built for movement rather than display, in grey and dust-brown that reads as plain cloth from any distance greater than arm's reach — Aureate artisans render her this way deliberately, since a goddess whose entire doctrine concerns being overlooked gains nothing from a casting that draws the eye. Her hair is kept short or bound tight against the skull, out of the same practical discipline that shapes everything else about her. She carries the veiled sword of her holy symbol at one hip, wound in dark cloth exactly as her Hands are taught to wind their own, and a small satchel of herb and bandage-cloth slung opposite it — the two halves of her domain worn on the same body, with neither given precedence over the other. Her face, in every sanctioned casting, is composed rather than expressive: not cold, but withheld, the same discipline of Silence her Martial Virtues demand of every woman who serves her.
+
+Physicality: She is lean and economical in build, every proportion chosen for movement rather than admiration — a body built to be forgotten in a crowded room and remembered, briefly and too late, in an empty one.
+
+Attire: Grey and dust-brown, unornamented and close-cut, chosen to read as plain cloth from any distance beyond arm's reach; she wears no court dress in any sanctioned casting, and none has ever been recorded requesting one.
+
+Adornments: The veiled sword of her holy symbol at one hip, a satchel of herb and bandage-cloth at the other — her only ornaments, and the only two objects Aureate artisans render with any real care, since between them they carry the whole of her doctrine.
+
+Posture: She is rendered still and unhurried in every casting, weight settled and unremarkable, in the same instant-before-motion Aureate artisans reserve for Vaskyra alone elsewhere in the pantheon — the student, temple scholars note, is the only figure in Astraia's art permitted to share her teacher's exact stillness. The Secondborn
+
 ### The symbol
 
 The holy symbol of Aurevia is a veiled sword: a blade sheathed not in a scabbard but in a length of dark cloth wound the length of hilt and guard, obscuring the weapon's shape without ever placing its edge out of reach.
 
 The veil represents concealment as the discipline itself — Aurevia's doctrine holds no interest in a blade that announces itself before it is needed. That the cloth never fully hides the blade's outline, only its detail, represents a threat felt rather than seen, present in rooms her Hands have stood in without once being counted among the room's dangers. The edge beneath, kept honed regardless of how long it goes undrawn, represents the readiness her Third Martial Virtue demands: a weapon does not dull simply because it waits.
+
+Order artisans at the Sealed House wind the veil themselves at the moment of casting, using cloth cut from an Aitousa's own postulant robe rather than any bought or blessed fabric — the last piece of the girl she was before the Anakalypteria, worked permanently around the instrument she becomes.
+
+Among the faithful, the symbol carries several meanings:
+
+The Veil represents concealment as craft rather than shame.
+
+The Unremoved Cloth represents a threat that need never announce itself to remain real.
+
+The Honed Edge Beneath represents readiness that does not depend on being seen to be trusted.
+
+A saying kept among the Aphanai, spoken only within the Sealed House's own walls: "The door was never the house."
+
+Relic — The First Veil: The original length of cloth said to have wound the first blade Aurevia herself ever sheathed, kept at the Sealed House rather than displayed in any Aureate temple. Postulants are shown it exactly once, on the eve of their own Anakalypteria, and told nothing else about it.
 
 ### Worship
 
@@ -1019,7 +1799,7 @@ Elowen, Lady of Blossoming, governs beginnings: the spring, the orchard, the fie
 
 ### The symbol
 
-The codex gives her no holy symbol, and the Lost Household hold no relic of office; her shrines are an orchard bough or a bare branch tied with cord.
+The codex gives her a holy symbol in a single line — a blossom on a bare branch — and no further account of it; the Lost Household hold no relic of office. Her shrines are an orchard bough or a bare branch tied with cord.
 
 ### Worship
 
@@ -1044,7 +1824,7 @@ Valthor, Lord of Lineage, governs what a man owes to those under his authority a
 
 ### The symbol
 
-The codex gives him no holy symbol, and the Lost Household hold no relic of office.
+The codex gives him a holy symbol in a single line — a hand laid flat upon a doorframe — and no further account of it; the Lost Household hold no relic of office.
 
 ### Worship
 
@@ -1069,7 +1849,7 @@ Nekyra, Lady of the Last Bloom, governs the final season of a thing: not death a
 
 ### The symbol
 
-The codex gives her no holy symbol, and the Lost Household hold no relic of office.
+The codex gives her a holy symbol in a single line — a flower in autumn, shedding its final petals — and no further account of it; the Lost Household hold no relic of office.
 
 ### Worship
 
@@ -1102,11 +1882,37 @@ Caedron is built broad and settled rather than towering — a mature, weathered 
 
 Caedron inherited his father's belief in absolute authority and never questioned the Kratistan principle that power belongs entirely to the head of a household. Under his law, family members are treated as property of the household rather than independent individuals with rights or consent. A wife is transferred through a bride-price transaction and may be commanded, pledged, or sold if doing so serves the household's needs. Sons are subject to the same principle: they can be pledged into service, stripped of status, or sold to settle debts.
 
+### Description
+
+Caedron is broad-shouldered and settled rather than towering, a mature god who reads, on first sight, as a well-regarded steward rather than a sovereign — plain traveling cloak, a single unadorned iron ring, hands calloused in a manner no god strictly requires of himself. He keeps his dark hair and beard trimmed close and practical rather than grown long in the manner his father once wore his own, a small difference every Kratistan artisan renders deliberately. His eyes are his mother's — a soft, unremarkable brown that gives nothing away, in sharp contrast to Arkanor's own famous, arresting gaze. He carries himself with the unhurried, load-bearing patience of a man who expects to still be standing at the household's threshold long after whoever is currently being celebrated has moved on to the next glory. His demeanor is measured, watchful, and entirely without the easy charisma that made his father so difficult to refuse.
+
+Physicality: He is built broad and grounded rather than tall, weight settled low, hands permanently calloused from labor no god of his rank strictly requires himself to perform — a working steward's build rather than a king's.
+
+Attire: He wears plain regalia rather than royal ornament — a traveling cloak more often dusty than clean, a single unadorned iron ring the only mark of his office — since Kratistan doctrine under his rule holds that ornament asserts what conduct alone should be left to prove.
+
+Adornments: He wears nothing beyond the iron ring; his true relic, the Steward's Ledger, remains in Kratistos's central hall rather than on his person, its running account never closed and never fully totaled.
+
+Posture: He stands with the settled patience of a man prepared to outlast the room, hands open and visible rather than clasped or hidden — a King's stillness his father once wore as certainty, worn by Caedron instead as accountability.
+
 ### The symbol
 
 The holy symbol of Caedron is a hand cupped beneath an unlit lamp, the fingers spread to catch it should it fall rather than closed around it to hold it up.
 
 The unlit lamp represents a burden not yet proven — a household, a province, an office not yet tested by the hour that will decide whether it was well kept. The cupped hand beneath it, rather than around it, represents Caedron's central doctrine: that a steward's task is to catch what he did not light and cannot fully control, not to seize it and claim its flame as his own doing. The gap between palm and lamp, never quite closed in any sanctioned casting, represents the trust the office requires — a steward who closed his hand around the lamp would only prove he had stopped trusting it to stand on its own.
+
+Kratistan households under Caedron's reformed doctrine keep an actual unlit lamp in the seat of household authority — the family hearth, the magistrate's bench, the steward's hall — lit only at the hour it is needed and otherwise left dark, on the theory that a lamp burning for show has already forgotten what it was kept for.
+
+Among the faithful, the symbol carries several meanings:
+
+The Unlit Lamp represents a burden not yet tested by need.
+
+The Cupped, Open Hand represents stewardship that catches rather than claims.
+
+The Gap Between Palm and Lamp represents the trust every office of authority requires of the one who holds it.
+
+A common saying among devotees: "Light the lamp when it is needed. Until then, only hold your hand beneath it."
+
+Relic — The Steward's Ledger: A plain, leather-bound account book kept in the central hall of the re-founded Oikos Kratistos, its pages filled not with Caedron's own deeds but with a running record of every household, province, and office that has prayed to him for the strength to keep functioning through an absent lord's difficulties; the ledger is never closed, and priests who have tried to total its final sum report only that the number keeps changing whenever no one is looking directly at the page.
 
 ### Worship
 
@@ -1134,11 +1940,37 @@ companies and guilds.
 
 Valric is warmer and more approachable in bearing than his twin, quicker to laugh, rarely still, and almost never rendered alone in temple art — companions crowd every portrait of him, a compositional rule Kratistan artisans observe as strictly as any formal doctrine. He shares Caedron's dark hair but wears it looser, and his eyes carry more of Arkanor's old warmth than his brother's do, though tempered by something their father's gaze never had to learn. He dresses practically, close to a soldier's kit even at rest, and keeps two crossed spears — his holy symbol made personal effect — slung across his back more often than any weapon a Kratistan lord would strictly need indoors. His demeanor is easy, quick to include a stranger in a circle already closed, and visibly uncomfortable
 
+### Description
+
+Valric is warmer and more approachable in bearing than his twin, quicker to laugh, rarely still, and almost never rendered alone in temple art — companions crowd every portrait of him, a compositional rule Kratistan artisans observe as strictly as any formal doctrine. He shares Caedron's dark hair but wears it looser, and his eyes carry more of Arkanor's old warmth than his brother's do, though tempered by something their father's gaze never had to learn. He dresses practically, close to a soldier's kit even at rest, and keeps two crossed spears — his holy symbol made personal effect — slung across his back more often than any weapon a Kratistan lord would strictly need indoors. His demeanor is easy, quick to include a stranger in a circle already closed, and visibly uncomfortable whenever a room insists on treating him as singularly important.
+
+Physicality: He is built leaner and quicker than his brother, a soldier's frame rather than a steward's, always angled toward whoever he is nearest rather than toward the room's formal center.
+
+Attire: He dresses close to a common soldier's kit even within Kratistos's own halls, plain and practical, with two crossed spears bound at the haft slung across his back as often as any weapon he might actually need.
+
+Adornments: He wears a single plain cord about one wrist, matched — deliberately, and without exception — by an identical cord on whichever companion happens to be nearest him at the time.
+
+Posture: He leans into conversation rather than presiding over it, and has never once been recorded standing at any formal distance from the men he commands — a closeness his own doctrine treats as the entire argument for his office.
+
 ### The symbol
 
 The holy symbol of Valric is two crossed spears bound at the haft by a single cord, neither spear resting above the other in any sanctioned casting.
 
+The crossed spears represent strength paired rather than strength alone — a soldier's weapon is proof of nothing, in Valric's doctrine, until it stands beside another exactly like it. The binding cord represents the bond itself: not a chain, not a collar, and pointedly never rendered in gold, since Valric's faithful hold that fellowship debases itself the moment it starts imitating ownership. The equal crossing, with no haft laid over the other, represents brotherhood as a bond between equals — the one relationship in Kratistos that the House's patriarchal reform has left deliberately unranked.
+
 Military companies under his patronage bind two spears with plain rope rather than ornamented cord at the founding of any new company, and the rope is never replaced for the life of that unit, however worn it becomes — a fraying cord is read as evidence of use, not neglect.
+
+Among the faithful, the symbol carries several meanings:
+
+The Two Spears represent strength that means nothing until it stands beside another.
+
+The Unranked Crossing represents fellowship as the one bond in Kratistos not built on hierarchy.
+
+The Plain Cord, Never Gold, represents brotherhood's refusal to be mistaken for ownership.
+
+A common saying among devotees: "A spear alone is a tool. A spear crossed with another is a promise."
+
+Relic — The First Binding: The original cord said to have bound the first two spears Valric himself crossed, kept coiled rather than displayed in the war-halls of his oldest companies; soldiers who carry a fragment of it into battle report, without exception, that they were never once alone in the moment they most expected to be.
 
 ### Worship
 
@@ -1169,11 +2001,37 @@ Kaelor was begotten by Ravak and Azyrra before her descent into Astraia and the 
 
 Kaelor she affords the respect owed an heir, and nothing beyond it. She has never disputed his office. She has been recorded questioning his fitness for it exactly once, to a priest who repeated the remark precisely because he had not expected her to make it so plainly: that a prince of Aureate who loves his wife rather than governing her — who left Lysara entirely her own, ungoverned and unclaimed, and calls the arrangement a marriage rather than an unfinished correction — has mistaken Solara's softness for something worth preserving rather than something owed to a firmer hand. Kaelor, informed of the remark, is said to have observed only that his sister has never once been wrong about anything she was told to be right about, which every theologian at Court has since agreed is not, on
 
+### Description
+
+Kaelor is scarred rather than beautiful and weathered rather than crowned, and no sanctioned portrait has ever shown him at the moment of victory — every rendering catches him afterward, upright, bloodied, and still counting what the standing cost him. His hair is cropped rough and short, more out of necessity than style, and a single old scar runs the length of one forearm where his holy symbol's cracked shield is said to have first split. His eyes are pale and steady in a face otherwise built for absorbing damage rather than displaying it. He wears practical, well-worn armor rather than ceremonial plate, and where other gods carry a relic as an ornament, Kaelor carries his — the actual Unmended Shield — as working equipment, strapped and ready rather than displayed. His demeanor is quiet, unhurried, and entirely unbothered by suffering that would unsettle a lesser god to witness.
+
+Physicality: He is built solid and scarred rather than beautiful, every old wound left visible rather than healed away, a body that reads plainly as something that has already been tested and did not stop standing for the testing.
+
+Attire: He wears practical, well-worn armor rather than ceremonial plate, plain beneath a weathered cloak, since Kaelor's own doctrine holds that armor kept pristine has never yet been asked to prove anything.
+
+Adornments: He carries the Unmended Shield itself, strapped across his back as working equipment rather than displayed as ornament, its single unhealed crack left plainly visible to anyone who looks.
+
+Posture: He stands upright after the fact rather than triumphant in the moment, weight settled and unhurried, exactly as his holy symbol renders him — a god caught permanently in the act of still standing.
+
 ### The symbol
 
 The holy symbol of Kaelor is a cracked shield that has never been replaced, the crack rendered as a single unhealed line rather than a shattering.
 
 The shield represents defense that has already failed once and continued to serve regardless — Kaelor's doctrine holds no interest in shields that have never been struck. The crack running through it, never repaired in any sanctioned casting, represents the wound that endurance does not erase, only carries forward. That the shield is never shown replaced, only ever cracked and still raised, represents his central teaching in its purest form: survival is not the absence of the wound. It is standing again with the wound still in you.
+
+Temple smiths forging his symbol strike the crack into the metal themselves, deliberately, at the moment of casting — no shield of Kaelor's has ever been made whole and asked to break naturally, since his faithful hold that a wound chosen honestly at the start is worth more than one that arrives by accident later.
+
+Among the faithful, the symbol carries several meanings:
+
+The Shield represents defense that has already been tested and has not been abandoned for the testing.
+
+The Unhealed Crack represents a wound survival carries forward rather than erases.
+
+The Absence of Repair represents endurance as continuation, not restoration.
+
+A common saying among devotees: "Ask a whole shield what it has survived. It has nothing to tell you."
+
+Relic — The Unmended Shield: The actual first shield Kaelor is said to have raised, cracked in a battle no surviving record names, carried since through every subsequent age without ever once being reforged; common folk who touch it in his temples during hardship report no vision, no voice, and no comfort beyond the plain fact of the crack still holding.
 
 ### Worship
 
@@ -1205,11 +2063,37 @@ Caldros was born to Azrakel and Endara in the long years after the Abduction —
 
 Caldros is immaculately ordered in every rendering — armor polished past the point vanity would require, cloak arranged with a precision that borders on the geometric, and never once depicted relaxed, seated informally, or caught mid-motion. He shares his father Azrakel's flat, unreflective grey eyes and close-cropped dark hair, though his frame runs leaner, built for standing a post rather than bearing structural load. He keeps one hand resting habitually near whatever threshold, gate, or doorway happens to be nearest him, an inherited gesture temple scholars trace directly to his father's own habit of confirming, by touch, that the structure beneath him is holding. His demeanor is calm, watchful, and faintly humorless — Aureate doctrine holds this to be entirely correct, and no
 
+### Description
+
+Caldros is immaculately ordered in every rendering — armor polished past the point vanity would require, cloak arranged with a precision that borders on the geometric, and never once depicted relaxed, seated informally, or caught mid-motion. He shares his father Azrakel's flat, unreflective grey eyes and close-cropped dark hair, though his frame runs leaner, built for standing a post rather than bearing structural load. He keeps one hand resting habitually near whatever threshold, gate, or doorway happens to be nearest him, an inherited gesture temple scholars trace directly to his father's own habit of confirming, by touch, that the structure beneath him is holding. His demeanor is calm, watchful, and faintly humorless — Aureate doctrine holds this to be entirely correct, and no theologian within the Golden House has ever seriously argued otherwise.
+
+Physicality: He is leaner than Azrakel, built for endurance at a fixed post rather than for bearing load, every proportion held to the same exacting symmetry his father's own frame is known for.
+
+Attire: His armor is polished past what vanity alone would require, each seam aligned with a precision Aureate smiths use as a training reference, worn whole and fastened even at rest.
+
+Adornments: He wears no ornament beyond his father's own square-and-circle sigil worked small over the breastplate; his relic, the Sleepless Lamp, is never carried, kept instead burning at the threshold his worship exists to guard.
+
+Posture: He stands squared to whatever doorway is nearest, one hand resting against it as if confirming, by touch, that it still holds — a stance he has never once been recorded abandoning, even at rest.
+
 ### The symbol
 
 The holy symbol of Caldros is an unblinking eye set within a closed gate, the eye rendered open in every casting regardless of hour, season, or the temple's own hours of rest.
 
 The closed gate represents the threshold that must not be crossed without leave — Order's boundary, inherited whole from his father Azrakel, applied now to a single doorway rather than to the architecture of existence itself. The unblinking eye set within it represents the vigilance that gate requires to mean anything: a gate closed and unwatched is not security, in Caldros's doctrine, but merely an invitation delayed. That the eye is never shown closed, in any hour or any casting, represents the specific wound his birth was meant to answer — a threshold once left unwatched, in his own family's history, at exactly the hour it mattered most.
+
+Golden House sentries posted to any threshold Caldros is invoked to guard keep a small lamp burning through the night beside his symbol, not for light but for warmth — his faithful hold that vigilance kept cold eventually becomes indistinguishable from neglect, whatever its intentions.
+
+Among the faithful, the symbol carries several meanings:
+
+The Closed Gate represents the boundary that legitimate authority is owed.
+
+The Unblinking Eye represents the vigilance that alone makes a boundary real.
+
+The Eye Never Shown Closed represents a wound in his own household's history that his worship exists to answer.
+
+A common saying among devotees: "The gate that watches nothing is not a gate. It is only a wall waiting to be found unwatched."
+
+Relic — The Sleepless Lamp: A lamp kept burning without oil or fuel at the threshold of Oikos Aureate's inner court, said to have been lit the night Caldros first took up his post and never once extinguished since, even by gods who have tried; Golden House doctrine holds that the lamp will only go dark on the night a threshold under Caldros's watch is finally breached, and no priesthood has ever wished to test the claim.
 
 ### Worship
 
@@ -1238,11 +2122,37 @@ Elaris is Kairon and Seraphiae's daughter, born to them well after Varek, Zyri, 
 
 Elaris is soft-featured and deliberately composed rather than dazzling on first sight, a beauty her faithful describe as built to be approached slowly rather than struck by all at once. She wears fine, pale gauze drawn loosely across the lower half of her face in the manner of her holy symbol's own veiled lily — never fully closed, always liftable, and lifted without exception in the presence of whichever god or mortal she has chosen to fully regard. Her hair is worn long and unbound beneath the veil, and her eyes, the one feature never obscured, are a warm and steady gold that Solaran hymnody insists never once wavers, whatever is asked of her. She dresses in fine, unhurried fabric that trails rather than fits close, cut for stillness rather than motion. Her demeanor is gentle, unshaken,
 
+### Description
+
+Elaris is soft-featured and deliberately composed rather than dazzling on first sight, a beauty her faithful describe as built to be approached slowly rather than struck by all at once. She wears fine, pale gauze drawn loosely across the lower half of her face in the manner of her holy symbol's own veiled lily — never fully closed, always liftable, and lifted without exception in the presence of whichever god or mortal she has chosen to fully regard. Her hair is worn long and unbound beneath the veil, and her eyes, the one feature never obscured, are a warm and steady gold that Solaran hymnody insists never once wavers, whatever is asked of her. She dresses in fine, unhurried fabric that trails rather than fits close, cut for stillness rather than motion. Her demeanor is gentle, unshaken, and entirely without the anxious eagerness to please that mortals sometimes mistake her doctrine for; Elaris's own faithful insist there is a considerable difference between a goddess who submits and a goddess who needs to.
+
+Physicality: She is soft-featured and composed rather than immediately striking, a beauty her own doctrine holds is completed by approach rather than spent at first glance.
+
+Attire: She wears fine, trailing fabric cut for stillness, with pale gauze drawn loosely across the lower face in the shape of her holy symbol's veil — never sealed shut, and lifted plainly for whoever she has chosen to fully regard.
+
+Adornments: She wears a single golden thread wound loosely about one wrist, echoing the thread bound at the stem of her holy symbol's lily, and no other ornament.
+
+Posture: She holds herself still and unhurried, gaze steady rather than downcast, since Elarian doctrine insists that what she offers is chosen rather than compelled — and a compelled posture, in her own teaching, would only prove the opposite of everything her worship claims.
+
 ### The symbol
 
 The holy symbol of Elaris is a veiled lily bound at the stem by a golden thread, the veil drawn close enough to soften the bloom without ever fully hiding it.
 
 The lily represents beauty as a soul's visible fact rather than mere ornament — a beauty finished, in her doctrine, only once it has found the authority it exists to be seen by. The veil across it represents composure rather than concealment, Grace's own inheritance from her mother Seraphiae turned toward a bond nearer than the divine service Seraphiae's own veil was cut for. The golden thread at the stem, rather than a ribbon or a chain, represents Elaris's most contested doctrinal claim: that what binds the lily was never resistant to the binding to begin with, and gold is used rather than silk or iron precisely because her faithful insist no force was ever required to make the claim true.
+
+The symbol is worn increasingly among Ashblade households alongside the collar itself, a pairing the Covenant of the Living Flame has noted with visible discomfort and has not, as of this compilation, moved to forbid.
+
+Among the faithful, the symbol carries several meanings:
+
+The Lily represents beauty as the visible sign of a soul that has found its rightful authority.
+
+The Veil represents composure offered rather than concealment imposed.
+
+The Golden Thread represents a binding her doctrine insists was never resisted in the first place.
+
+A common saying among devotees: "Unveil the lily and you have only made it colder. Let the veil compose it, and it blooms exactly as it was always meant to be seen."
+
+Relic — The Unwilting Veil: A single length of fine, pale gauze kept folded in the Radiant House's antechamber for brides to draw across their own faces before a betrothal is spoken aloud; it has never once yellowed, torn, or failed to lift cleanly away at the ceremony's close, which her priesthood reads as proof that what it composes was never meant to be permanent concealment, only the moment just before being fully seen.
 
 ### Worship
 
@@ -1277,11 +2187,37 @@ Isyra was born shortly before the Betrayal of the Veritarch, too young to follow
 
 Isyra is rendered with the warm, dark beauty of a sovereign's daughter raised to be looked at and welcomed rather than feared — Selanna's black hair and honey-dark skin, worn long and dressed with none of her mother's old severity, and Arkanor's own striking eyes, amber rather than the flat brown Caedron inherited, lit from within in every sanctioned casting as though a hearth burned permanently behind them. She is styled throughout Kratistan temple art as a princess of the household rather than a ruler of it: a fine gold diadem low across her brow, from which a length of sheer, dark veil falls loose down her back rather than across her face, framing rather than hiding her. Her garments are cut close, layered, and deliberately scant beside her brothers' practical dress — a fitted bodice
 
+### Description
+
+Isyra is rendered with the warm, dark beauty of a sovereign's daughter raised to be looked at and welcomed rather than feared — Selanna's black hair and honey-dark skin, worn long and dressed with none of her mother's old severity, and Arkanor's own striking eyes, amber rather than the flat brown Caedron inherited, lit from within in every sanctioned casting as though a hearth burned permanently behind them. She is styled throughout Kratistan temple art as a princess of the household rather than a ruler of it: a fine gold diadem low across her brow, from which a length of sheer, dark veil falls loose down her back rather than across her face, framing rather than hiding her. Her garments are cut close, layered, and deliberately scant beside her brothers' practical dress — a fitted bodice of dyed linen leaving the midriff bare, a wrapped skirt slit to the hip and weighted at the hem with gold, both chosen by Kratistan artisans to recall the old riverland courts rather than any Solaran or Aureate fashion. She wears more gold than either of her brothers combined, and her doctrine has never once treated this as a contradiction of her hearth-born humility; her faithful hold that a house's welcome should be as richly kept as its guest. At her throat she wears a fine gold collar worked with a hearth-flame motif rather than her mother's black roses — the one piece of Kratistan regalia every visitor's eye finds first and lingers on longest, and the one no Solaran chronicler has ever managed to describe without pausing over the word.
+
+Physicality: She is warm and dark-featured rather than pale or severe, a beauty built for closeness rather than distance, every proportion softened toward welcome in a way her brothers' harder frames are not.
+
+Attire: Her garments are fine, close-cut, and deliberately revealing beside her brothers' practical dress — a bare midriff, a skirt slit to the hip and weighted with gold at the hem — with a length of sheer dark veil falling from a low gold diadem down her back rather than drawn across her face, framing her rather than concealing her.
+
+Adornments: She wears more gold than the rest of her household combined — wide cuffs at both wrists, chained anklets that sound faintly with every step — and at her hip, on a fine chain, the plain iron key of her holy symbol, worn as jewelry rather than displayed as relic. Kratistan artisans render none of it with the care they give the collar at her throat: gold, worked through with a hearth-flame motif in place of her mother's roses, fastened there the day she swore herself to the re-founded House — by both brothers' hands together rather than one husband's alone, since Kratistos keeps no other rite for taking in a companion who was never meant to be a bride. Kratistan doctrine reads it exactly as it reads Selanna's own: not a punishment accepted, but an offering made, willingly, by a goddess whose nature has never once required anyone to force it from her. Solaran doctrine has never fully agreed that this distinction is the one Kratistos believes it to be.
+
+Posture: She stands turned slightly open, one arm extended rather than folded, in the manner of a woman perpetually mid-welcome rather than posed for admiration — a stance Kratistan artisans render as invitation first and beauty only second, however plainly the second is also true.
+
 ### The symbol
 
 The holy symbol of Isyra is a key suspended within a ring of firelight, the key rendered plain and unornamented in every sanctioned casting, the ring never closed into a fixed circle but always rendered as flame caught mid-flicker, in motion rather than settled.
 
+The key represents entry granted rather than entry seized — a door opened from within to whoever is recognized as belonging, never a lock kept against them nor a threshold stormed to claim it. That the key is plain, without the gold or jewel-work Kratistan smiths lavish on Caedron's ring or Caldros's sigil, represents Isyra's own teaching that a house is not opened by what its keeper is owed, but by what its keeper chooses to extend. The ring of firelight surrounding it represents the hearth itself — warmth that does not diminish for being shared, and light enough by which a stranger might be recognized rather than merely seen. That the ring is never closed, painted always as flame still moving rather than settled into a fixed band, represents the central claim of her doctrine: belonging is not a boundary drawn once and defended, but a warmth kept alight and continually renewed.
+
 Kratistan households under Isyra's patronage keep an actual key hung near the hearth rather than in a locked coffer, and it is considered a small domestic sin, though rarely a spoken one, to let that key go unused long enough to grow cold to the touch. A house that has not opened its door to a stranger within a season is, by old custom in Isyra's calendar, owed a visit from its own priesthood to ask why.
+
+Among the faithful, the symbol carries several meanings:
+
+The Plain Key represents belonging extended rather than authority asserted.
+
+The Ring of Firelight represents a warmth that is not diminished by being shared.
+
+The Unclosed Ring represents belonging as a flame kept alight, not a boundary fixed and defended.
+
+A common saying among devotees: "A locked door keeps out the thief and the guest alike. Isyra keeps only one key, and it hangs where anyone may reach it."
+
+Relic — The Hearthkey of Solara: The plain iron key said to have hung above the hearth of the Solaran household that raised Isyra to maturity, carried with her when she returned to the re-founded Kratistos and hung now above its own central hearth in turn; the ledger kept beneath it, unlike Caedron's Steward's Ledger, records no debts and no accounts, only names — every guest, exile, and orphaned stranger who has ever been given a place at that table, and none, in all the years the ledger has been kept, has ever been struck from it.
 
 ### Worship
 
@@ -1312,11 +2248,37 @@ Vaskyra was not manifested to fill an absence so much as to correct a misreading
 
 Vaskyra is rendered, deliberately, as a goddess easy to overlook — not plain in the manner of a mortal who has simply gone unnoticed, but composed with a precision that makes overlooking her feel correct rather than careless. She has her mother's dark hair, worn bound close and unloosened in every sanctioned casting, none of the storm-loose wildness Azyrra's own portraits are known for, and her father's eyes, a banked, dull-ember red that no temple artisan has ever painted at full blaze, because she has never once been recorded requiring it. She dresses in plain, high-necked grey, unornamented beside Isyra's gold or Elaris's fine trailing fabric, cut close and unrestrictive rather than for display. She is not rendered beautiful in the manner the rest of her generation is beautiful, and
 
+### Description
+
+Vaskyra is rendered, deliberately, as a goddess easy to overlook — not plain in the manner of a mortal who has simply gone unnoticed, but composed with a precision that makes overlooking her feel correct rather than careless. She has her mother's dark hair, worn bound close and unloosened in every sanctioned casting, none of the storm-loose wildness Azyrra's own portraits are known for, and her father's eyes, a banked, dull-ember red that no temple artisan has ever painted at full blaze, because she has never once been recorded requiring it. She dresses in plain, high-necked grey, unornamented beside Isyra's gold or Elaris's fine trailing fabric, cut close and unrestrictive rather than for display. She is not rendered beautiful in the manner the rest of her generation is beautiful, and Aureate doctrine treats this, too, as correct rather than as anything requiring apology: a weapon is not admired for its finish. At rest she is nearly invisible in any hall that contains her, present the way furniture is present, until the moment she is not.
+
+Physicality: She is built neither delicate nor imposing, deliberately unremarkable in a way no other rendering in the pantheon achieves so completely, every proportion chosen to be looked past rather than looked at.
+
+Attire: She wears plain, high-necked grey, close-cut and unornamented, cut for economy of movement rather than for display — the visual opposite of both Isyra's gold and Elaris's fine trailing fabric.
+
+Adornments: She wears a single iron collar, unlocked and worn by her own hand rather than fastened by another's, from which a length of chain hangs coiled at her hip — the same chain rendered in her holy symbol, carried rather than worn as ornament, and the only detail in any casting of her that Aureate artisans render with real craft.
+
+Posture: She stands with eyes down and hands still, unremarked and unremarkable, until given a command — the single transition her temple art most often chooses to depict, the instant before stillness becomes motion.
+
 ### The symbol
 
 The holy symbol of Vaskyra is a leash drawn taut into the shape of a closed fist, its links fused into a single unbroken length by heat rather than joined by clasp or ring.
 
-The leash represents obedience owed and rendered without gap between the two — Vaskyra's doctrine holds no interest in a leash that must be checked for slack. That it is drawn taut in every casting, never shown loose or coiled at rest, represents a will with nothing held back from the hand that directs it. The closed fist it is drawn into represents the same submission turned outward: the same leash that binds her is the instrument by which she binds others, obedience and violence rendered as a single unbroken action rather than two. The fusing of the links by heat, rather than the fastening common to lesser bindings, represents a correction meant to hold permanently — unlike Endara's cord, which is read by its fraying, Vaskyra's chain is not made to be tested for wear, because Golden
+The leash represents obedience owed and rendered without gap between the two — Vaskyra's doctrine holds no interest in a leash that must be checked for slack. That it is drawn taut in every casting, never shown loose or coiled at rest, represents a will with nothing held back from the hand that directs it. The closed fist it is drawn into represents the same submission turned outward: the same leash that binds her is the instrument by which she binds others, obedience and violence rendered as a single unbroken action rather than two. The fusing of the links by heat, rather than the fastening common to lesser bindings, represents a correction meant to hold permanently — unlike Endara's cord, which is read by its fraying, Vaskyra's chain is not made to be tested for wear, because Golden House doctrine holds that hers was never meant to require re-proving.
+
+Aureate smiths forging her symbol fuse the final link over open flame rather than cold-setting it, and none has ever been recorded attempting to add a clasp for later removal — the chain, once made, is doctrine that the making is finished.
+
+Among the faithful, the symbol carries several meanings:
+
+The Taut Leash represents obedience rendered without gap or slack.
+
+The Closed Fist represents submission turned into an instrument rather than merely borne.
+
+The Fused Link represents a correction made to hold without need of re-proving.
+
+A common saying among devotees: "Ask her where the leash ends. She will not understand the question."
+
+Relic — The Answering Link: A single iron link, said to have worked itself loose from Azyrra's own bindings on the night Vaskyra was drawn fully into godhood, recovered still warm from the floor of the chamber where her mother is kept. Golden House scholars hold that Ravak's fire, which had spent centuries failing to fully close around Azyrra's defiance, succeeded at last in shaping something else entirely out of the attempt. The link is kept at the foot of Vaskyra's own shrine rather than returned to her mother's chain, and no priest of Aureate has ever proposed moving it.
 
 ### Worship
 
