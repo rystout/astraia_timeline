@@ -1788,8 +1788,8 @@ than as persons with rights or consent.
 His theology is Kratistan doctrine as he rewrote it, and it is the
 pantheon's coldest. He holds that a household head who must be loved has
 already lost the household, and that a law which depends on consent has
-handed the decision to the ones who should obey it; his Kyria and his
-Synkoitis hold their seats by his grant rather than by right.
+handed the decision to the ones who should obey it; his Despoina holds
+her seat by his grant rather than by right.
 
 ### The symbol
 
@@ -1903,8 +1903,9 @@ pantheon's plainest answer to why anyone continues.
 His theology is late in every sense. Begotten in the same years as
 Obscyra, he did not manifest into full godhood until centuries after his
 mother's silencing, when Astraia's need for him had grown large enough
-for the Loom to draw him fully into being; Aureate theologians read
-that delay as his doctrine, since a god of endurance can afford to wait.
+for the Loom to draw him fully into being; theologians differ on whether
+the delay was the Loom's choice or Ravak's own, since Wrath is not a
+domain known for haste.
 
 ### The symbol
 
