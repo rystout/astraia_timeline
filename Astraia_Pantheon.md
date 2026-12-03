@@ -22,7 +22,7 @@ tier: First Goddess
 house: Court Beneath
 office: First Creation of the Loom
 domains: Air, Earth, Fire, Water
-symbol: Four-pointed elemental spiral
+symbol: A four-pointed elemental spiral, its arms curling inward
 status: Imprisoned in the Abyss; unremembered by all gods except the Elders
 portrait: aevysera
 
@@ -51,10 +51,14 @@ but a silence where a memory should be.
 
 ### The symbol
 
-The four-pointed spiral closes on itself: air, earth, fire and water drawn as
-one line returning to its own start. It is not a diagram of dominion but of
-circulation, each element at once the beginning and the end of the others. It
-no longer describes a world, either, since the whole it pictured was unmade.
+The four-pointed elemental spiral is forbidden in every Oikos now and
+reproduced only in scholarly reconstruction: each of its four arms curls
+inward toward a shared, empty center rather than outward toward a direction.
+It is a diagram of circulation rather than dominion, each element at once the
+beginning and the end of the others.
+
+It no longer describes a world, either, since the whole it pictured was
+unmade.
 
 ### Worship
 
@@ -80,7 +84,7 @@ tier: Elder
 house: Oikos Solara
 office: King of Oikos Solara
 domains: Truth
-symbol: Flame and pillar of light
+symbol: A flame crowned with a vertical beam of light
 portrait: kairon
 
 Kairon is the flame that does not flicker: the Elder of Truth, and by the Primal
@@ -190,7 +194,7 @@ tier: Elder
 house: Oikos Solara
 office: Seneschal of Oikos Solara
 domains: Law
-symbol: Scale with a single flame
+symbol: A balanced scale with a single flame at its fulcrum
 portrait: aequitus
 
 Aequitus is the Elder of Law, appointed Kairon's Seneschal in the ordering of the
@@ -243,7 +247,7 @@ tier: Elder
 house: Oikos Aureate
 office: Co-Archon of Oikos Aureate
 domains: Wrath
-symbol: Burning broken crown
+symbol: A jagged, broken crown engulfed in fire
 portrait: ravak
 
 Ravak is the Elder of Wrath and co-Archon of Oikos Aureate: where Azrakel builds
@@ -277,7 +281,8 @@ The burning broken crown is the starkest holy image in the pantheon: a crown
 is authority, the break is judgment, and the fire is the manner of it.
 Nothing in the figure survives except the fact that something was struck,
 and the faithful read that as the whole theology: wrath leaves a mark and
-nothing else.
+nothing else. The crown is jagged and its asymmetry deliberate in every
+depiction, because a break made symmetrical has been made into an ornament.
 
 ### Worship
 
@@ -300,7 +305,7 @@ tier: Brother
 house: Court Beneath
 office: Former Anax of Oikos Kratistos
 domains: Dominion, Fear
-symbol: Thorned chain and scepter
+symbol: A spiked scepter crossed with a thorned chain
 fate: Slain in mortal form; judged; banished to the Abyss
 portrait: azharek
 
@@ -354,7 +359,7 @@ tier: Brother
 house: Sah'jarim
 office: Founder and former Kyrios of Oikos Kratistos
 domains: Leadership, Valor
-symbol: Laurel-crowned lion
+symbol: A lion's head crowned with a laurel
 status: Wed to Selanna; stands among the Primes as proof that recoil need not become ruin
 portrait: arkanor
 
@@ -628,7 +633,7 @@ consort: Arkanor
 house: Sah'jarim
 office: Former Synkoitis of Oikos Kratistos
 domains: Submission & Loyalty
-symbol: A thornless black rose wrapped around a switch
+symbol: A thornless black rose, its stem bound in place of thorns by a single bowed cord of silk
 portrait: selanna
 
 Selanna is the only Consort not paired to an Elder, and the only one to enter the
@@ -636,7 +641,8 @@ pantheon after the Ten Primes had otherwise completed themselves. Wed to Arkanor
 and given the seat of Synkoitis in his self-founded Oikos Kratistos, her domains of
 Submission and Loyalty mirror Endara's in substance but arrive by different means:
 not collared by rite, but bound by her own devotion to a husband the Elders had
-not fully welcomed. Her symbol, a thornless black rose around a switch, is beauty
+not fully welcomed. Her symbol, a thornless black rose, its stem bound in place of thorns by
+a single bowed cord of silk, is beauty
 made deliberately without defense — discipline chosen rather than imposed.
 
 ### Theology
@@ -655,11 +661,12 @@ choose.
 
 ### The symbol
 
-The thornless black rose wrapped around a switch is submission drawn as
-something that holds without force: the rose because the binding is soft,
-the switch because it could be used and is not, and the absence of thorns
-because a beauty that must defend itself was never trusted. The control
-that is never used is the whole of the figure.
+The thornless black rose, its stem bound in the place of thorns by a single
+bowed cord of silk, is submission drawn as something that holds without
+force: the rose because the binding is soft, the silk because it is bowed
+rather than knotted tight, and the absence of thorns because a beauty that
+must defend itself was never trusted. The control that is never used is the
+whole of the figure.
 
 ### Worship
 
@@ -739,7 +746,7 @@ consort: Varek
 house: Oikos Timēs kai Phylakēs
 office: Doulē of the Hypatos of Honor (Oikos Timēs kai Phylakēs)
 domains: Moon, Courage, Yielding
-symbol: A crescent moon cradling a small star
+symbol: A crescent moon cradling a small star within its curve
 portrait: zyri
 
 Zyri is the goddess of the Moon, Courage and Yielding, Firstborn twin of Varek and
@@ -763,9 +770,9 @@ the only thing that was ever truly held.
 
 ### The symbol
 
-The crescent cradling a small star, set off center toward its lower horn, is
-courage drawn as an incomplete light: never as bright as full day and
-present regardless. The star is more fragile than the crescent that holds
+The crescent cradling a small star just off-center, nearer its lower horn,
+is courage drawn as an incomplete light: never as bright as full day, the
+star cradled rather than merely contained, and present regardless. The star is more fragile than the crescent that holds
 it, and the holding is the whole figure; a full moon would have had nothing
 to protect.
 
@@ -818,8 +825,8 @@ for.
 The cracked crown bound by a silken ribbon is apostasy drawn as a thing that
 keeps its shape after its authority has gone: the crown is what she was, the
 crack is what she refused, and the ribbon is the softness that still binds
-her to it. She wore two symbols in sequence, and the ribbon is the one part
-that did not survive the change.
+her to it. She wore two symbols in sequence, and where the rose cracked
+into the crown, the ribbon alone survived the change unaltered.
 
 ### Worship
 
@@ -1334,7 +1341,8 @@ portrait: zephyra
 Zephyra is the goddess of Sea, Wind and Navigation, mentored by Zyri, whose
 moonlit guidance complements her own mastery of journeys and direction. Her silver
 compass rose bearing a white sail holds destination and the means of reaching it in
-a single image. Mortals know her as mistress of oceans, tides and favorable winds,
+a single image. Mortals know her as mistress of oceans, tides, currents and favorable
+winds,
 but theologians argue that Navigation is her truest domain: the question every
 mortal eventually faces, where do I go from here, which few of the earlier gods
 ever concerned themselves with.
@@ -1412,8 +1420,9 @@ consolation and asks for none.
 The blackened leaf within a ring of pale mushrooms is decay drawn as a
 cycle rather than as a stop: the leaf is what has finished, the ring is
 what grows from it, and together they hold that the end of a thing feeds
-the next. Nothing in the figure is permanent, and its impermanence is the
-doctrine.
+the next. The leaf is drawn whole rather than crumbling and the ring closed
+fully around it rather than merely bordering it, so that nothing in the
+figure has yet finished coming apart.
 
 ### Worship
 
@@ -1576,7 +1585,8 @@ a war are the ones no one will ever name.
 The veiled sword is power drawn as a thing that works unseen: the sword is
 the force, the veil is the withholding of its recognition, and the two
 hold that a blade which must be seen to be feared has not been used well.
-No other holy image in the pantheon hides its own instrument.
+The cloth is wound the length of hilt and guard, so the weapon's shape is
+obscured without its edge ever being put out of reach.
 
 ### Worship
 
@@ -1786,8 +1796,9 @@ Synkoitis hold their seats by his grant rather than by right.
 The hand cupped beneath an unlit lamp is stewardship drawn as
 responsibility without display: the hand is what bears the weight, the
 lamp is the household, and the lamp is unlit because a steward does not
-supply the light — he keeps it from going out. The figure is
-deliberately plain, and its plainness is the doctrine.
+supply the light — he keeps it from going out. The fingers are spread to
+catch it should it fall rather than closed around it to hold it up, and the
+figure is deliberately plain.
 
 ### Worship
 
@@ -2072,8 +2083,9 @@ someone who was not her parent.
 A key suspended within a ring of firelight is belonging drawn as access
 rather than possession: the key is what admits, the ring is the
 household, and the key hangs inside the light rather than being held by
-anyone — a household admits rather than owns. The key is suspended
-rather than held, and that is the doctrine.
+anyone — a household admits rather than owns. The key is rendered plain
+and unornamented, and the ring is never closed into a fixed circle but
+left as flame caught mid-flicker, in motion rather than settled.
 
 ### Worship
 
@@ -2132,8 +2144,8 @@ neither side can settle it.
 The leash drawn into a fused fist is obedience drawn as two things become
 one: the leash is what is held, the fist is what holds, and the fusion
 is the point — a hand and a leash that can still be told apart have not
-yet finished. Nothing in the figure is loose, and its tightness is the
-doctrine.
+yet finished. Its links are fused into a single unbroken length by heat
+rather than joined by clasp or ring, and nothing in the figure is loose.
 
 ### Worship
 
