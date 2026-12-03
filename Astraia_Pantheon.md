@@ -36,48 +36,20 @@ banishment knows she existed, except the four who put her there.
 
 ### Theology
 
-Aevysera's doctrine is one claim: that wholeness is not company. She is the
-only god who ever held every domain at once, and the only evidence the Loom has
-that totality and identity are different things — she contained the world and
-was still alone inside it. Her case is the Loom's first lesson and its most
-expensive: a god needs another, not a portfolio.
-
-No part of her teaching survives except what the Elders concede. She has no
-living priest, no festival, no shrine, and no name a mortal can learn; when
-the Elders speak of her they speak as witnesses rather than as worshippers,
-and they say only that the four of them did what had to be done and have not
-been at peace with it since. To the rest of the pantheon she is not a memory
-but a silence where a memory should be.
+Aevysera was the Loom's first attempt at a god, and its only attempt at totality in a single vessel. She held all four base elements at once and shaped the whole of Astraia with them — continents from Earth, oceans from Water, sky from Air, the world's inner fire from Fire. She had no name to answer to but her own, no other god to define herself against, and no purpose beyond the act of creation itself. Wholeness, it turned out, was not the same as identity. Alone with everything, she was still alone, and in her solitude the same elements that built the world turned against each other inside her — fire against what earth had raised, water against what fire had lit — until she was unmaking Astraia faster than she had made it.
 
 ### The symbol
 
-The four-pointed elemental spiral is forbidden in every Oikos now and
-reproduced only in scholarly reconstruction: each of its four arms curls
-inward toward a shared, empty center rather than outward toward a direction.
-It is a diagram of circulation rather than dominion, each element at once the
-beginning and the end of the others.
+The holy symbol of Aevysera — forbidden now, reproduced only in scholarly reconstruction — is a four-pointed elemental spiral, each of its four arms curling inward toward a shared, empty center.
 
-It no longer describes a world, either, since the whole it pictured was
-unmade.
+No priesthood crafts this symbol today; its reconstruction exists only in a handful of pre-Banishment ruins and in the private notebooks of theologians willing to risk the discomfort of remembering her.
 
 ### Worship
 
-There is no worship, and that is the doctrine. Prayer does not return from
-the wound, no Oikos keeps her name, and no god born after her banishment
-may be taught that she existed. The First Thread sits at the center of no
-temple because none of the four has ever agreed which of them had the right
-to house it.
-
-What contact remains runs through the wound: Serayne's Oracles, who have
-entered the Abyss's uncertainty where only free beings can go, can be reached
-from and can reach her there. That is not a cult and does not call itself
-one, and the four have never said her name where a god born after her could
-hear it.
+No saying survives her worship, because her worship was unmade along with her name. No priesthood crafts her symbol today, and her name is not spoken in any rite.
 
 <!-- Elder -->
-
 <!-- Elder -->
-
 ## Kairon
 title: god of Truth
 tier: Elder
@@ -96,43 +68,19 @@ architecture rather than weakness.
 
 ### Theology
 
-Kairon's doctrine is that truth is not a virtue but a structure: something
-that bears weight and can be built on, and that a lie fails not morally but
-architecturally. He judges a claim by what it can carry rather than by what it
-intends, and he holds the strictest position in the pantheon on almost nothing
-being simply true — most of what mortals say is neither lie nor truth but
-approximation, and approximation is a debt paid later.
+Kairon is the flame that does not flicker: the Elder of Truth, and by the Primal Council's own election, King of the Primal Court and Oikos Solara. His symbol — a flame crowned with a vertical beam of light — is read by mortal scholars as truth burning upward, refusing to bend toward comfort. He is not cruel. He is exact. Every account of him agrees on this: Kairon does not lie, cannot be lied to for long, and has never once reversed a judgment once truth had settled it. His household is his proof of principle — a King who built an entire chivalric order around the idea that devotion, properly ordered, is not weakness but architecture.
 
-His court is his argument. The Veridai are his order rather than his
-congregation: a chivalric body sworn to the whole of the Cosmic Order and
-never privatized to a single household, and their Polemarch is Varek. He does
-not command belief; he waits for it and then builds on it, and the waiting is
-why the Primal Court has never hurried and never been taken.
+Kairon was elected and installed as the first King, with his Beloved, Seraphiae, serving as Queen. His first act was the creation of the heavenly host: the seraphim and cherubim, collectively known as the Veridai, who formed the armies of heaven.
 
 ### The symbol
 
-Flame and pillar of light are the two things truth does to a room: it burns
-away what cannot survive it and shows exactly where the load is carried. The
-pillar is not ornament; it is the part that takes the weight. The symbol is
-therefore less an emblem than a test, and the faithful read a question into it
-— what remains when this burns?
+The holy symbol of Kairon is a vertical flame crowned by a beam of light rising straight upward from its tip.
+
+Priests forge the symbol from gold laid directly over untreated iron, the plainness of the base metal left visible beneath the gold rather than fully concealed — Solara doctrine holds that an honest symbol should not hide the material it is built from any more than Kairon hides the judgments he renders. Court seals of the Radiant House stamp a smaller, unadorned version in plain iron alone, reserved for verdicts rather than ceremony.
 
 ### Worship
 
-Worship of Kairon is exact and unadorned: no petition phrased as a bargain,
-since a bargain offered to Truth admits that the truth was in doubt, and no
-incense, which would suggest the answer can be persuaded. A prayer names the
-matter plainly, asks what is the case, and accepts the answer.
-
-The ordering of prayer is his own decree. No woman approaches the King or his
-Seneschal directly: her prayers are entrusted to Seraphiae and Sophisra, who
-carry them before the throne on her behalf, while a man stands before Kairon
-himself without intermediary and answers personally for what he asks. His
-priests forge the symbol from gold laid directly over untreated iron, the
-plainness of the base metal left visible beneath it, and Court seals of the
-Radiant House stamp a smaller, unadorned version in plain iron alone,
-reserved for verdicts rather than ceremony.
-
+Mortal women pray to any of the goddesses — a priestess petitions Solaya for deliverance, a mother petitions Lysara for healing — and the goddess so petitioned either carries the prayer upward through the Lady Paramount and the Queen, or, where the matter lies squarely within her own direct domain, bears the Plea to the King herself.
 ## Azrakel
 title: god of Order
 tier: Elder
@@ -151,43 +99,19 @@ violated his halls and his daughter is a wound the Golden House has never closed
 
 ### Theology
 
-Azrakel's doctrine is that order is not the enemy of possibility but its
-condition: a shape given before anything is permitted to fill it, and
-permission granted only to what fits. He holds that freedom without
-arrangement is not freedom but noise, and that the arrangement has to come
-first if the noise is ever to mean anything.
+Azrakel is possibility given shape before it is given permission — the Elder of Order, who arranged what could be out of the raw structure Kairon had defined as what is. His symbol, a perfect square containing a circle, is the oldest piece of Astraian geometry: the bounded holding the boundless. Co-Archon of Oikos Aureate alongside Ravak, Azrakel rules by architecture rather than decree — he does not tell a thing what to become so much as build the frame within which it has no other choice. It was Azrakel's halls, and Azrakel's daughter, that Azharek violated in the Abduction, a wound the Golden House has never fully closed.
 
-His theology carries a wound no doctrine repairs. The Abduction took his
-daughter from his own halls, and the Golden House has never closed the account:
-order was proven insufficient at the one point that mattered to him, and
-Aureate theologians have never settled whether the fault lay in the frame or
-in the one who should have guarded it. He does not answer the question, and
-his silence about it is the loudest thing in his cult.
+Azrakel agreed with the sentence, but did not join in passing it; he stood beside the outcome without putting a hand to the act itself. Kairon and Aequitus objected, and did not soften the objection afterward — not because Azyrra’s thousand years of tyranny were without answer, but because Wrath silencing a Consort by unilateral decree was, to them, its own kind of wound in the Weave, one no less real for being lawful. Ravak’s sentence stood regardless. Wrath was not a domain Kairon could contest directly, and the Court had no mechanism for a challenge to a judgment lawfully passed, however it was reached.
 
 ### The symbol
 
-The square containing the circle is Astraia's oldest geometry: the bounded
-holding the boundless, a figure that says a thing may be infinite and still be
-placed. The corners are drawn sharper than the circle is round, because a
-frame is not a suggestion. The faithful take from it that nothing is lost by
-being given a place and nothing is kept by being refused one.
+The holy symbol of Azrakel is a perfect square containing a circle, drawn so precisely that the circle touches all four sides at once.
+
+The square represents the bounded frame of Order — the limits within which existence is made stable. The circle represents everything given shape by that frame, touching every wall of its container without ever exceeding it. Together they render Azrakel's core doctrine in a single image: the bounded holding the boundless, not by force but by exact fit.
 
 ### Worship
 
-Aureate worship of Azrakel is architectural: a rite is judged by whether it
-holds, and the Rite of Golden Binding is the first and highest law of the
-House — that rightful authority possesses the power to bind what falls
-beneath it. His priests are architects and keepers of boundaries before
-they are preachers, and a rite is entered in a fixed sequence, because the
-sequence is the claim.
-
-The Abduction is kept as an absence rather than a festival. The Frame
-Unbroken stands in the Golden House's inner court, an iron lattice salvaged
-from the ruin of his own halls, and no smith has determined what it once
-framed; it is the House's reminder that Order's own house was breached
-once, and only once. No liturgy explains the relic, because the Golden
-House will not teach a grief it has not finished.
-
+Kairon's love for her exceeds even his love for Lysara, and Court gossip holds that his protectiveness of Elaris is the one subject on which even Truth is said to lose his composure. What that love required of Azrakel before it would permit her marriage is recorded in full below — as is the Second Ruling, decades later, by which the Primal Court held that love no longer sufficient grounds to govern her, and named Caldros her owner in fact as well as in doctrine. Since the Founding of Oikos Timēs kai Phylakēs she is styled Doulē of the Hypatos of Vigilance, and holds no seat in any council, Solaran or otherwise; her own theology of chosen submission, preached for an age before anyone thought to ask whether she meant it entirely, is what her faithful point to when asked whether the change
 ## Aequitus
 title: god of Law
 tier: Elder
@@ -206,41 +130,19 @@ truth to impartial weighing: law that answers to fact rather than convenience.
 
 ### Theology
 
-Aequitus holds that law is the arithmetic of what must be: not the will of the
-strongest but the consequence of what is and what could be, worked out
-patiently and applied without preference. Where Kairon says what is true, he
-asks what must follow, and he refuses the shortcut of deciding first and
-reasoning afterwards.
+Aequitus is the Elder of Law, appointed Kairon's Seneschal in the ordering of the Primal Court — the one who took what is and what could be and asked what things must do. His symbol, a balanced scale bearing a single flame, marries Kairon's truth to impartial weighing: law that answers to fact rather than to convenience. Where Kairon is absolute and unmoving, Aequitus is absolute and deliberative — he took longer than any other Elder to condemn Azharek, not from mercy but from thoroughness, and having found no mitigating fact, condemned him without a second thought once he had.
 
-His slowness is doctrinal. He took longer to condemn Azharek than any other
-Elder, and Solaran theologians insist this was not hesitation but his method
-working as it does: a judgment reached quickly is not a judgment he made. He
-holds that a law which must be enforced by affection has already failed.
+Aequitus objected with all the force Law could muster, yet once Wrath’s judgment was passed, he could not overturn it — for Law cannot unmake what has been lawfully done.
 
 ### The symbol
 
-The scale bearing a single flame at its fulcrum is truth weighed rather
-than truth declared: the two pans hang in perfect equilibrium beneath it,
-and the flame sits at the center rather than in either pan, because a
-balance that must be filled before it reads would be a bargain, and his
-law is a finding. A flame placed in one pan would make the scale an
-argument; placed at the fulcrum, it makes the scale a premise.
+The holy symbol of Aequitus is a balanced scale bearing a single flame at its fulcrum, the two pans hanging in perfect equilibrium beneath it.
+
+The scale represents Law's obligation to weigh rather than declare. The flame at the fulcrum represents the fact that never goes out while the weighing continues — Aequitus does not judge in darkness, and the flame is never permitted to gutter until a verdict is reached. The perfect balance of the pans, maintained even when empty, represents impartiality that exists prior to any case being placed upon it.
 
 ### Worship
 
-Aequitus is invoked by magistrates, arbitrators and anyone who must decide
-and cannot yet see how, and by every man who stands before the throne
-without an intermediary, since the Seneschal hears what is said to the King.
-A trial the Radiant House considers unprecedented is heard with both relics
-present, the Uncounted Scale and the Unfinished Scroll consulted together.
-
-No offering is made to him on a day of judgment, and the faithful fast until
-the finding is given: the outcome is not theirs to purchase. Solaran doctrine
-permits one petition to him only, for patience enough to hear the whole of
-it. His vestments carry no gold, because ornament would suggest a case can
-be won by appearance, and a verdict is sealed in plain iron rather than in
-ceremony.
-
+Whether this violates the letter of Ravak’s judgment, its spirit, or nothing at all, is a question no one at Court has ever been positioned to ask, since no one at Court besides Obscyra knows there is a question to ask in the first place. She has never told her father. This is not caution so much as it is pleasure — Obscyra has never once denied enjoying the specific, private satisfaction of a secret kept successfully from the one god least equipped to forgive her for keeping it, and her own faithful suspect, though none will say it where she might hear, that she would keep the secret even if the danger in doing so evaporated entirely, purely for what it is worth to her to hold it. Should Ravak ever learn the truth, the Court does not doubt he would move to close the gap. Whether a
 ## Ravak
 title: god of Wrath
 tier: Elder
@@ -263,42 +165,22 @@ instead to transform what his fire leaves behind.
 
 ### Theology
 
-Ravak's doctrine is that wrath is judgment arriving before deliberation has
-finished, and that the delay which remains is not a fault in the wrath but a
-cost of the world. He does not claim to be just; he claims to be the
-counterweight, the thing that acts while the scales are still being loaded, and
-Aureate theologians defend him on the ground that a law which never strikes is
-not a law at all.
+Ravak is the Elder of Wrath, co-Archon of Oikos Aureate, and the purifying half of Azrakel's ordering hand — where Azrakel builds the frame, Ravak burns away whatever does not fit inside it. His symbol, a broken crown engulfed in fire, marks him as the Elder least interested in preserving what has already failed. Ravak's fire is not rage without purpose; it is judgment that acts before deliberation finishes, the necessary counterweight to Aequitus's patience. It is telling that no Consort was ever made to soften him directly — Azyrra, bound to him, was made instead to transform what his fire left behind, not to temper the fire itself.
 
-His fire is not rage without purpose, and his cult is careful to say so. What
-it burns is what does not fit the frame: the excess, the false claim, the
-ornament on a thing that has not earned it. He is invoked as often by builders
-clearing ground as by kings going to war.
+Ravak, her husband and the God of Wrath, understood the danger immediately. He forbade her from intervening further. The Council's decision had been made. The matter was closed. Azyrra rejected both judgments. Unable to overturn the Council's ruling, she chose instead to circumvent it. Against the expressed will of her peers. Against the command of her husband. Against the authority of the Court itself. The Goddess of Magic descended to Astraia. She came as Empress.
 
 ### The symbol
 
-The burning broken crown is the starkest holy image in the pantheon: a crown
-is authority, the break is judgment, and the fire is the manner of it.
-Nothing in the figure survives except the fact that something was struck,
-and the faithful read that as the whole theology: wrath leaves a mark and
-nothing else. The crown is jagged and its asymmetry deliberate in every
-depiction, because a break made symmetrical has been made into an ornament.
+The holy symbol of Ravak is a jagged, broken crown engulfed in fire, its shape rendered deliberately asymmetrical in every depiction.
+
+The broken crown represents authority that has failed to hold — every claim to rule that could not survive contact with true strength. The fire consuming it represents Wrath's function: not the crown's destruction for its own sake, but the clearing away of whatever proved too weak to remain standing. Aureate doctrine insists the asymmetry is correct, since wrath answers to no template and no artisan should ever render it the same way twice.
 
 ### Worship
 
-Aureate worship of Ravak is loud and short: a single declaration, a single
-act and an end, with no procession and no repetition. Temple smiths introduce
-small, individual flaws into every casting of his symbol — a crack here, an
-extra jagged point there — so that no two symbols of Ravak in existence are
-identical, and the flaw is read as the doctrine rather than as a defect.
+Throughout her reign, Azyrra repeatedly demonstrated that the Council's restrictions could be bypassed. She awakened Embercores. She created champions. She elevated consorts, kings, generals, priests, and warlords into living symbols of her argument. Yet she never extended these gifts broadly. Every awakening was performed by her hand. Every empowered servant owed their station to her favor. Every miracle served as another challenge directed toward the Court. The Tempest Dominion was never an experiment in mortal freedom. It was an argument.
 
-War-shrines cast the symbol in whatever metal was on hand when a company or
-a house was founded, so that no two banners bearing his sword are made of the
-same material, and the variation is held to honor him more than uniformity
-would. No Consort was made to soften him: Azyrra was made to transform what
-his fire leaves behind, and the prayer is not that the wrath pass but that
-it land where it should.
-
+<!-- Brother -->
+<!-- Brother -->
 ## Azharek
 title: god of Dominion and Fear
 tier: Brother
@@ -319,40 +201,19 @@ can scar.
 
 ### Theology
 
-Azharek's doctrine was power without a frame: the form a universe takes when
-it must preserve and erase in the same breath, and the one claim that control
-is what truth becomes once it is no longer willing to be tested. He was not
-evil in the way mortals use the word. He was the proof that a principle held
-without limit stops being a principle.
+Azharek was not evil in the way mortals use the word. He was the form taken by a universe forced to preserve and erase in the same breath. Where Kairon defined truth, Azharek defined control. Where Aequitus governed law, Azharek governed power unconstrained by it. Where Azrakel created order, Azharek imposed obedience.
 
-His case is the one the pantheon keeps closed, and it is studied far more
-than his cult is served. Slain in mortal form, judged by the Elders who had
-refused to judge Aevysera, and banished to the Abyss, he is the precedent
-every later deity is measured against: the Loom has shown what it does with a
-god who will not be corrected, and it has shown it once.
+Azharek, even in the fragmentary descriptions that survive his erasure from most polite worship, is remembered as beautiful in the specific way that makes mortals distrust beauty on sight — symmetrical past the point of comfort, dark-haired, pale-eyed, his features composed with a stillness that reads as serenity right up until it doesn't. He was tall, though not so tall as Kairon, and moved with a deliberate, unhurried grace clearly designed to be watched rather than simply to carry him from one place to another. He dressed, at the height of the Tyranny, in fabrics too fine for the violence he was capable of — dark, richly worked cloth, heavy gold at the throat and wrists, a spiked scepter never far from his hand even in private company. His voice is described, without exception, as
 
 ### The symbol
 
-A spiked scepter crossed with a thorned chain is dominion drawn as two
-instruments in one hand: the scepter for what is claimed, the chain for what
-is held, and the thorns for what both cost whoever is under them. Nothing
-in the figure is decorative, and every part of it wounds either the holder
-or the held. The broken half of that same scepter survives as the Broken
-Scepter, sealed beneath Oikos Solara rather than destroyed.
+The holy symbol of Azharek — carved now almost exclusively in secret, in ruin, or in the private shrines of unrepentant Zheradim — is a spiked scepter crossed with a thorned chain.
+
+The scepter represents dominion claimed rather than granted; its spikes make plain that Azharek's authority was never meant to be comfortable to hold or comfortable to kneel beneath. The thorned chain crossing it represents the bond he placed upon everything he ruled — a bond that wounds whoever tries to escape it and whoever holds it just the same.
 
 ### Worship
 
-His worship survives as a prohibition rather than a rite. No sanctioned
-cult remains and no priest may be ordained, but his symbol is still carved
-almost exclusively in secret, in ruin, or in the private shrines of
-unrepentant Zheradim, and the broken half of his scepter is sealed beneath
-Oikos Solara rather than destroyed.
-
-The Elder courts permit one thing of him: that his case be read aloud and
-argued, because his error can be examined only where it is named. No god
-born after his banishment may be compared to him in praise, and the
-comparison is the fastest way to lose a case in any court.
-
+The greatest test of the House came when Azharek rebelled against the Order of Heaven. Cast into the Abyss and transformed into the Tyrant remembered in later ages, Azharek's fall shook the celestial order. Many expected Arkanor to break faith with the heavenly cause, grieve his brother, or challenge the judgment. Instead he laughed. To the faithful of Kratistos, the lesson is obvious. The weak rebel. The strong endure.
 ## Arkanor
 title: god of Leadership and Valor
 tier: Brother
@@ -377,43 +238,22 @@ ruin.
 
 ### Theology
 
-Arkanor's doctrine is that command is something a leader carries rather than
-something a leader is given: presence that moves others because it steadies
-them, and authority that grows where it is used to hold something together.
-He holds that a king is not the one who can compel but the one others follow
-willingly, and that an army's courage is borrowed from whoever is standing
-steadily in front of it.
+Arkanor and Selanna descended into Sah'jarim and settled among peoples who had always existed at the margins of Heaven's victories — Zyssyn descendants, Dominari remnants, Zheradim holdouts, peoples whose histories had never once been written by the winning side. There Arkanor was received as a living Pharaoh, a sovereign in the flesh rather than in principle, diminished but not broken. For the first time in his existence he could bleed. He could suffer. He could die — and if he died, the Abyss, not the Loom, would be waiting.
 
-His theology is written from exile. The seat the Primal Court offered him
-while refusing his brother changed what his doctrine had to mean: leadership
-that accepts a seat is rule, and leadership that is refused one is proof.
-Stripped and exiled to Sah'jarim, he stands among the Primes as the
-demonstration that recoil need not become ruin, and as the one whose fall
-was not a judgment.
+Arkanor and Selanna were not the only ones cast down into Sah'jarim. The fifty thousand soldiers of the five broken Legions — the Obscurari, once Kairon's own Veridai remade in secret by the sovereign they had followed — went down into the same diminished flesh and settled the same ground, some at Arkanor's own summons and some for lack of anywhere else in Astraia to go. The Severance closed over them there, distinct from the sentence of mortality itself: a cutting-off from covenant with Heaven, so that whatever prayer they still had cause to raise no longer reached anyone above it. What Arkanor's engineering had built into their flesh went down with them unaltered. The Loom's judgment on it, if any came, would wait two thousand years.
 
 ### The symbol
 
-The laurel-crowned lion is valor that was awarded rather than merely
-displayed: the lion is the surge, the laurel is the recognition it did not
-ask for, and together they hold that courage is crowned only after it has
-been needed. There is no weapon in the figure, and the omission is the
-theology — he leads with what he is rather than with what he holds.
+The holy symbol of Arkanor is a lion's head crowned with a laurel, worked in warm gold rather than Aureate's colder metals.
+
+The lion's head represents leadership that commands by presence rather than decree — strength recognized on sight, requiring no further proof. The laurel represents valor rewarded rather than assumed; Kratistan doctrine holds that the crown is earned in the field before it is ever worn in court.
 
 ### Worship
 
-Kings of Kratistan lineage are crowned beneath a reproduction of the
-Herald's Laurel, the wreath the Primal Council itself placed on his brow
-when he was seated among the Primes; the true laurel never leaves Oikos
-Kratistos, and is said to grow one new leaf for every mortal ruler who
-dies still faithful to him.
+The greatest test of the House came when Azharek rebelled against the Order of Heaven. Cast into the Abyss and transformed into the Tyrant remembered in later ages, Azharek's fall shook the celestial order. Many expected Arkanor to break faith with the heavenly cause, grieve his brother, or challenge the judgment. Instead he laughed. To the faithful of Kratistos, the lesson is obvious. The weak rebel. The strong endure.
 
-The circlet he wears in Sah'jarim is his own reforging, not the relic: the
-true laurel never left Heaven, and his sons keep it in the reconstituted
-Oikos Kratistos as custodians rather than as kings. Sah'jarim's theologians
-insist his own circlet needs no leaves, since the loyalty it marks is
-measured now by how many of his mortal subjects still call him sovereign
-after everything Heaven took from him.
-
+<!-- Consort -->
+<!-- Consort -->
 ## Seraphiae
 tier: Consort
 consort: Kairon
@@ -433,42 +273,19 @@ and the ruin suffering leaves behind, by grace alone.
 
 ### Theology
 
-Seraphiae's doctrine is that grace is not the absence of demand but the
-willingness inside it: to serve what is true, wholly and gladly, is itself a
-form of truth. She holds that Kairon's flame is necessary and not
-sufficient — that a thing can be true and hateful, and that what makes truth
-livable is not more truth but love of it.
+Seraphiae made Truth beloved rather than merely real. As Kairon's Queen and Beloved, seated at his side in Oikos Solara, she is the grace his flame does not by itself provide — Grace and Femininity given divine form, an entire theology of adoration built around the idea that to serve what is true, wholly and gladly, is itself a form of truth. Her symbol is read across Astraia as grace made visible. Alongside Sophisra, she was appointed Intercessor for mortal women, who pray to her rather than to Kairon directly — a role she is said to carry not as burden but as the fullest expression of what her domain already is.
 
-Her theology is the pantheon's answer to the Elders' arithmetic. Where they
-built a court that could not be argued with, she made devotion voluntary and
-therefore worth something, and her claim is that service which must be
-compelled was never service. Solaran usage calls her the Beloved rather than
-the Consort, and the distinction is the doctrine.
+Seraphiae, Sophisra, Endara, and Azyrra retain their seats, their precedence, and their standing voice of Counsel and Plea — but do not cast an independent vote. The Council's clerks are exact that this is a formalization rather than a demotion: no Consort's vote has ever been recorded against her own Elder's in the Court's full history, and the ruling simply states in law what practice had already shown to be true for every House except, as it turned out, the one that no longer had an Elder left standing to pair a vote against.
 
 ### The symbol
 
-The silver veil issuing from a pearl-set diadem and encircling a golden flame
-holds that grace is a covering rather than a hiding: the veil does not dim
-the flame, it makes the flame approachable. The diadem is office and the
-veil is the manner of holding it, and the flame within is Kairon's — grace
-does not replace truth, it stands around it.
+The holy symbol of Seraphiae is a silver veil issuing from a pearl-set diadem and encircling a golden flame, worked in white gauze over gold thread so that the flame appears to burn through the cloth without consuming it.
+
+The pearl-set diadem represents Heavenly Queenship, not as dominion or authority, but as belovedness elevated to divine dignity. It is the sign of Seraphiae's place beside Kairon in Oikos Solara and of the honor bestowed upon Grace by Truth itself. Where Kairon's crown proclaims sovereignty, Seraphiae's diadem proclaims devotion, dignity, and the sacred esteem in which she is held by both Heaven and the faithful.
 
 ### Worship
 
-Solaran women pray to her rather than to Kairon, and the practice is
-sanctioned rather than tolerated: an Intercessor exists so that a petitioner
-need not bring an inexact request to an exact god. Kairon's own decree is
-the warrant for it, and with Sophisra she shares the intercession by
-temperament: the grieving come to Seraphiae, the questioning to the Lady
-Paramount.
-
-The Unburned Veil is kept folded in the Radiant House's sanctum rather than
-worn, and the veil she appears in publicly is a sanctioned likeness of it;
-priestesses study the true relic's folds separately, as scripture rather
-than costume. Every council she attended in the Schism era ended in
-reconciliation, which is why her presence is carried into a room before
-her argument is.
-
+Seraphiae made Truth beloved rather than merely real. As Kairon's Queen and Beloved, seated at his side in Oikos Solara, she is the grace his flame does not by itself provide — Grace and Femininity given divine form, an entire theology of adoration built around the idea that to serve what is true, wholly and gladly, is itself a form of truth. Her symbol is read across Astraia as grace made visible. Alongside Sophisra, she was appointed Intercessor for mortal women, who pray to her rather than to Kairon directly — a role she is said to carry not as burden but as the fullest expression of what her domain already is.
 ## Endara
 tier: Consort
 consort: Azrakel
@@ -487,39 +304,19 @@ grief the myth-cycles record.
 
 ### Theology
 
-Endara's doctrine is that order must be endured before it can be commanded,
-and that endurance is not the opposite of discipline but its material. She
-carries Endurance and Discipline as disciplines in the oldest sense: the
-patient, repeated holding of a shape until it becomes permanent; cord that
-does not fray around stone that does not move.
+Endara taught Order how to endure rather than merely command. Bound to Azrakel in Oikos Aureate, collared in gold as the Dyarchy's founding rite demanded, she carries Endurance and Discipline as domains that are not punishments but disciplines in the oldest sense — the patient, repeated holding of a shape until it becomes permanent. Her symbol, a braided cord wrapped around a stone, is the clearest image in the pantheon of steadfastness: cord that does not fray, stone that does not move. She pleaded, uselessly, when Azharek took Serayne from Azrakel's halls — the one act of open grief the myth-cycles record from her.
 
-Her theology is the pantheon's record of grief without remedy. She pleaded
-uselessly when Azharek took Serayne from her husband's halls, and that plea
-is the one act of open grief the myth-cycles keep. Golden House doctrine
-makes her the counterweight to Azyrra: where one transforms what the fire
-leaves behind, the other holds what the fire has not yet reached.
+Endara, Servant of Azrakel, is pale-haired and long-limbed, her posture composed even in the deeply submissive positions Aureate ritual most often depicts her in — kneeling at Azrakel's side, one hand braced lightly against his armored leg, a fine gold chain looping from her wrist to his gauntlet as a visible, unbroken line between them. A sheer veil falls back from a simple headpiece over her hair, and a plain, unjeweled gold collar sits at her throat — the oldest and least ornamented of any Consort's, a deliberate mark of seniority within Aureate's hierarchy of bondage: the first collar earns the right to the least decoration, not the most. Her garment is cropped short at the waist and the shoulder, baring her midriff and arms almost entirely, gold cuffs at both wrists matching the
 
 ### The symbol
 
-The braided cord around the standing stone is discipline drawn as two things
-that only work together: the cord is what is repeated, the stone is what
-does not move, and neither means anything alone. The braid is deliberate —
-a single strand is a rope and only as strong as its weakest point, while a
-braid is strong because its strands are not the same.
+The holy symbol of Endara is a braided cord wrapped around a standing stone.
+
+The stone represents the burden that does not move — fixed, unchanging, indifferent to how long it must be borne. The cord wrapped around it represents endurance itself: not strength that lifts the stone away, but discipline that wraps around it and holds regardless. The braid rather than a single strand marks endurance as something woven from repetition, not a single act of will.
 
 ### Worship
 
-Aureate worship of Endara is repetitive by design: the same prayer at the
-same hour in the same words, and the repetition is the doctrine rather
-than a failure of imagination. She was bound to Azrakel at the founding,
-collared in gold as the Dyarchy's founding rite demanded, and her cult
-teaches duty through suffering rather than beside it.
-
-The faithful braid a cord around a stone at her shrines and leave it until
-it frays, and the fraying is the offering. No festival is kept to her;
-the day is kept by doing the ordinary thing that was done yesterday, and
-Golden House doctrine says a goddess of endurance has no holidays.
-
+Endara, Lady of Endurance and Discipline, embodies perfected submission to lawful authority. She endures burdens without complaint, labor without protest, and suffering without expectation of relief. Her faithful praise loyalty that remains unbroken regardless of circumstance and service that continues regardless of hardship.
 ## Sophisra
 tier: Consort
 consort: Aequitus
@@ -539,41 +336,19 @@ deliberately the quieter, more scholarly of the two.
 
 ### Theology
 
-Sophisra's doctrine is that law must be read before it is applied, and that
-a strict reading is not the same as a just one. She weighs wisdom against
-judgment rather than letter against letter, and she holds that the letter is
-a tool for finding the intent rather than a substitute for finding it.
+Sophisra taught Law how to choose. Paired with Aequitus, she balances wisdom against judgment rather than letter against letter, and it is this — not raw legal force — that makes Aequitus's law survivable rather than merely absolute. Her symbol, an owl atop a scroll, is a fittingly literal image for a goddess whose entire function is to read the law and know when strict reading is not the same as justice. She serves beside Seraphiae as Intercessor for mortal women, Lady Paramount of the Queen, her register deliberately the quieter, more scholarly of the two.
 
-Her theology is quiet by conviction. She is deliberately the more scholarly
-of the two Intercessors — where Seraphiae answers grief, Sophisra answers
-the question behind the grief — and she holds that most disputes are not
-about what the law says but about what the disputants have not yet
-understood.
+Sophisra is depicted with long, waving hair somewhere between silver and lavender, deep blue eyes, and a bearing more overtly regal than scholarly despite her domain. She wears a fitted, high-necked gown in deep celestial blue, cut in a halter that bares her shoulders while the rest of her is threaded through with fine silver embroidery like a map of stars laid over the fabric. She is often shown holding a golden lyre rather than the scroll of her symbol — Solara doctrine holds that Wisdom, properly kept, is meant to be sung as often as it is read, and that Sophisra's counsel travels through hymn and court song as readily as through her written judgments. Her demeanor is watchful and faintly amused, the expression of someone who has heard every excuse a mortal or god could offer and finds
 
 ### The symbol
 
-An owl perched atop an open scroll, its breast lit from beneath by a low
-flame that never scorches the parchment it rests on, is law read by its own
-light: the scroll is what was written, the owl is the reading of it, and the
-flame beneath the bird rather than on the scroll is what makes a reading
-possible without consuming the text. Put the flame on the scroll and you
-have a fire; put it beneath the bird and you have a reader.
+The holy symbol of Sophisra is an owl perched atop an open scroll, its breast lit from beneath by a single low flame that never scorches the parchment it rests upon.
+
+The owl represents Judgment that sees clearly in conditions where others cannot. The open scroll beneath it represents Wisdom recorded rather than merely held in memory — knowledge Sophisra intends to be read, not simply possessed. The small flame between them represents the illumination judgment requires, kept low and steady rather than blazing, since Sophisra's counsel is deliberate rather than sudden.
 
 ### Worship
 
-Solaran worship of Sophisra is a reading: her office is to say what a text
-requires before anyone is told what it commands, and she is Lady Paramount
-of the Queen, counselor, instructor and patroness of feminine excellence.
-Judges, mediators, magistrates and rulers keep her symbol beside
-Aequitus's, acknowledging that law alone cannot carry every burden placed
-upon it.
-
-The faithful bring her a question rather than an offering, and the answer
-given at her shrine binds no one: Sophisra advises and Aequitus finds, and
-Solaran doctrine is careful to keep the two apart. A woman's petition
-reaches the throne through her rather than through the King, and the
-intercession is the rite.
-
+Seraphiae made Truth beloved rather than merely real. As Kairon's Queen and Beloved, seated at his side in Oikos Solara, she is the grace his flame does not by itself provide — Grace and Femininity given divine form, an entire theology of adoration built around the idea that to serve what is true, wholly and gladly, is itself a form of truth. Her symbol is read across Astraia as grace made visible. Alongside Sophisra, she was appointed Intercessor for mortal women, who pray to her rather than to Kairon directly — a role she is said to carry not as burden but as the fullest expression of what her domain already is.
 ## Azyrra
 tier: Consort
 consort: Ravak
@@ -593,40 +368,19 @@ only useful — and magic in Astraia descends from her example.
 
 ### Theology
 
-Azyrra's doctrine is that magic is not order that has failed but power
-that was never meant to be orderly, only useful. She taught Wrath to
-transform rather than only to cleanse: what Ravak's fire leaves behind is
-not ash but material, and the material is hers.
+Azyrra taught Wrath how to transform rather than only cleanse, drawing magic from the chaos Ravak's fires leave behind. Bound to Ravak in Oikos Aureate, collared as Endara was, she is nonetheless the pantheon's most independently active Consort — it was Azyrra who reached beyond the veil of stars in the Age of Dawning and, with her siblings' reluctant aid, tore a dying star free to bind it above Astraia as Aelyr. Her symbol, a swirling vortex of three chaotic arcs, captures a goddess whose power was never meant to be orderly, only useful. Magic in Astraia descends from her example as much as from any single doctrine.
 
-Her theology is the most active in the pantheon. She reached beyond the
-veil of stars in the Age of Dawning and, with her siblings' reluctant aid,
-tore a dying star free to bind above Astraia as Aelyr — an act her doctrine
-treats not as a miracle but as a precedent. Magic in Astraia descends from
-her example, and her claim is that a power usable only lawfully has been
-halved.
+Azyrra did not seek to prove that all mortals deserved power. She sought to prove that the Primal Council had been wrong to diminish the importance of Magic. Mortals were the medium through which that argument was made. For a thousand years she cultivated dependency while calling it empowerment. She revealed no method of awakening Embercores. She established no schools of magical instruction. She recorded no systematic understanding of the processes she controlled. She created no institutions capable of surviving without her guidance. The knowledge remained with Azyrra because the purpose of the Dominion was never to make mortals independent of her. Every avenue of magical authority terminated at the same source. Azyrra.
 
 ### The symbol
 
-The vortex of three chaotic arcs is power drawn as motion rather than as
-shape: three arcs because chaos has more than one direction, and a vortex
-because the directions do not cancel. Nothing in the figure is closed, and
-its openness is the theology — an image that closed would be order wearing
-chaos's clothes.
+The holy symbol of Azyrra is a swirling vortex of three chaotic arcs, the only major Aureate symbol permitted asymmetry in its casting.
+
+The three arcs represent volatility, possibility, and reversal — the three qualities Aureate doctrine identifies within Chaos before it is bound. The vortex shape, rather than a settled geometric form, represents motion that has not been made to stop, only made to stay within its bounds. Unlike Azrakel's perfect circle-in-square, Azyrra's arcs never touch their outer edge at the same point twice across different castings.
 
 ### Worship
 
-The veneration of Azyrra is kept by the Maen'varii, who kept the ancestral
-name after the Ash of Age, while the majority took the name Maenari and
-dropped the root that tied them to the Malefica who had betrayed and used
-them. Her reign was built on seduction as much as storm: kings, warlords,
-priests and champions were elevated through her favor and bound to her by
-admiration and dependence as much as by fear.
-
-Her offering is a thing transformed rather than a thing given: metal melted
-and recast, cloth cut and remade, a name changed. No temple is kept to her
-and the absence is doctrine; the places held sacred to her are the ones
-where something is being made into something else.
-
+For the first time in a thousand years, Azyrra faced opponents who no longer accepted the legitimacy of her authority. Only the Maen'varii possessed the means to challenge her directly. Drawing upon the same inheritance she had created within them, they performed a forbidden rite forged of their own blood, lineage, and divine origin. The ritual severed Azyrra's connection to the Weave long enough for mortality to reach her. For the first time since her descent, she became vulnerable.
 ## Selanna
 tier: Consort
 consort: Arkanor
@@ -647,46 +401,22 @@ made deliberately without defense — discipline chosen rather than imposed.
 
 ### Theology
 
-Selanna's doctrine is that submission chosen is not submission imposed, and
-that the two differ in everything but appearance. She was not collared by
-rite but bound by her own devotion to a husband the Elders had not fully
-welcomed, and her claim is that loyalty given is worth more than loyalty
-required — the one sum the Elders' arithmetic cannot compute.
+Selanna is the only Consort not paired to an Elder, and the only one to enter the pantheon after the Ten Primes had otherwise completed themselves. Wed to Arkanor and given the seat of Synkoitis in his self-founded Oikos Kratistos, her domains — Submission and Loyalty — mirror Endara's in substance but arrived by different means: not collared by rite, but bound by her own devotion to a husband the Elders themselves had not fully welcomed. Her symbol, a thornless black rose wrapped around a switch, reads as beauty made deliberately without defense, discipline chosen rather than imposed. To Arkanor her arrival was completion; to Azharek, it was one more proof that his brother had been granted what he himself was never offered.
 
-Her theology is the pantheon's only late arrival. She entered after the Ten
-Primes had otherwise completed themselves, and Kratistan theologians treat
-that lateness as doctrine rather than accident: a household can be founded
-after the founding, and a seat can be taken by someone the court did not
-choose.
+Selanna bore Arkanor two sons before the Betrayal of the Veritarch — the only children ever born into a House that, by its own theologians' admission, had survived for millennia on nothing but Sovereignty and Loyalty alone. Their birth was not doctrine. Kratistos had no doctrine of children; Arkanor's entire cosmology concerned itself with the will of the one who ruled, not with succession, inheritance, or any of the ordinary machinery lesser Houses built around continuing themselves. Caedron and Valric were, by every account, simply wanted — the one indulgence Kratistos's founder permitted himself outside the doctrine he otherwise held without exception.
 
 ### The symbol
 
-The thornless black rose, its stem bound in the place of thorns by a single
-bowed cord of silk, is submission drawn as something that holds without
-force: the rose because the binding is soft, the silk because it is bowed
-rather than knotted tight, and the absence of thorns because a beauty that
-must defend itself was never trusted. The control that is never used is the
-whole of the figure.
+The holy symbol of Selanna is a thornless black rose, its stem bound in place of thorns by a single bowed cord of silk.
+
+The rose represents devotion offered rather than devotion demanded — beauty given willingly, without the need for anything sharp to compel it, at least as Kratistos tells it. The silk cord replacing the thorns represents restraint soft enough to be mistaken, by everyone including the one wearing it, for something chosen rather than imposed. The bow rather than a knot completes that reading — a wrapping presented as gift, never a shackle — which is precisely the difficulty Truth itself has never fully resolved where Selanna is concerned: a devotion this total leaves nothing of her own left standing against which a lie could ever be measured.
 
 ### Worship
 
-Kratistan worship of Selanna is praise for devotion rather than for
-endurance or conquest: she is not praised as Endara is praised for holding,
-nor as Arkanor for taking, but for having chosen. Her collar is gold, the
-plainest in the House beside Tessara's living vine and Isyra's hearth-flame,
-and she keeps Kratistan household law without effort, as she keeps every
-law of her own nature.
-
-Her offering is a thing given up rather than a thing given: a right
-relinquished, a claim dropped, a place yielded, and no rite can compel it,
-since a collar that could be fastened by force would not be hers. The
-Synkoitis is invoked by anyone who has chosen a household over a house,
-and the prayer is answered only where the choice was free.
+He inherited Arkanor's charisma and Selanna's loyalty exactly as his brother did, but where Caedron's loyalty runs downward — a lord's duty to those he keeps — Valric's runs sideways, to the men who stand beside him with nothing above or beneath the bond between them. No man stands alone, is the whole of his teaching, and Kratistan priests have never found reason to complicate it further. He is patron of comrades, brotherhoods, military companies, guilds, and the friendships that outlast every circumstance that first produced them, and he is especially beloved among soldiers — not because he blesses victory, which belongs to Varek, nor conquest, which belonged to his father, but because he blesses the specific, unglamorous fact of the man standing beside you when the battle turns bad.
 
 <!-- Firstborn -->
-
 <!-- Firstborn -->
-
 ## Varek
 tier: Firstborn
 rank: 1st (Firstborn Twin)
@@ -708,36 +438,19 @@ beforehand.
 
 ### Theology
 
-Varek's doctrine is that war is truth carried into the field rather than spoken
-from a throne, and that honor is the form the carrying takes. He holds that a
-challenge offered openly is stronger than any advantage taken quietly, and that
-a victory won from ambush is a debt the winner will pay in reputation.
+Varek, Hypatos of Honor, holds the office by the same proof that won him the Archangel's seat and the Polemarch's Legions: honor tested and not found wanting. Caldros, Hypatos of Vigilance, holds his by the same proof that lit the Sleepless Lamp at Aureate's own threshold and has never once let it go dark: a watch that does not lapse. Neither is subordinate to the other. What concerns the whole House requires both Hypatoi in agreement; what concerns the personal bond of each is his alone to govern.
 
-Glory, in his theology, is a consequence of the strike rather than a quality of
-the metal: earned in the swing, not painted on beforehand. He is the
-pantheon's answer to whether a god of war can be honorable, and his answer
-is that only a war which names itself can be.
+Varek and Caldros put the argument plainly before the Court: Elaris is Caldros's, and that ownership — freely entered, publicly sealed, twice witnessed at her own marriage and again at the Founding — supersedes a Compact drawn to protect a daughter from a husband's imposed authority, not to shield her from the authority she herself has chosen to place herself under. Kairon, they argued, had never been more than her father; upon her marriage and now upon her collaring he ceased to be, in any sense the Compact could still recognize, her owner.
 
 ### The symbol
 
-The blazing sword raised straight upward, its flame trailing rather than
-surrounding the blade, is war and honor made instrument: the blade is the
-claim and the flame is what carries it, and a flame trailing behind a sword
-is the part that announces rather than conceals. A sword wreathed in fire
-would be a threat; a sword with fire behind it is a summons.
+The holy symbol of Varek is a blazing sword raised straight upward, its flame trailing rather than surrounding the blade.
+
+War-shrines cast the symbol in whatever metal was on hand at the founding of a given company or house, so that no two military banners bearing Varek's sword are made of the same material — Varek's faithful hold that this variation honors him more than uniformity would.
 
 ### Worship
 
-Veridai worship of Varek is a muster: the faithful are counted, the count is
-read aloud, and the list is the prayer. His shrine is a raised blade in an
-open field, and the field is never enclosed, because an honor offered from
-behind a wall was not offered.
-
-His feast is kept on the day a grievance is declared rather than settled, and
-the declaration is the liturgy. No offering is made to him before a battle or
-after it: Solaran doctrine holds that a war god who can be bought has
-already lost, and the Veridai are forbidden to promise him victory.
-
+The compact among the four was struck privately before it was ever brought to Court: Varek and Caldros formalized the Dyarchy between them; Zyri and Elaris, already collared and already wed, reaffirmed their bonds under the new House's law, kneeling to accept the title Doulē openly, their collars either reforged or left standing as each Hypatos judged fit. Only once the private compact was settled did the four bring it to the Primal Court — not as a petition, but as a declaration: the House exists, it claims no territory from Solara or Aureate, it offers both alliance and mutual non-interference, and the Veridai and the Watch remain sworn to the whole of the Cosmic Order rather than to the House alone.
 ## Zyri
 tier: Firstborn
 rank: 2nd (Firstborn Twin)
@@ -758,36 +471,19 @@ bright as full day, present regardless.
 
 ### Theology
 
-Zyri's doctrine is that courage is not the absence of fear but guardianship
-offered to something more fragile than oneself. She holds that the larger
-thing which keeps the smaller safe is doing the work a god is for, and that
-a strength with nothing to protect has not yet become strength.
+Zyri is the goddess of all three moons—Tira, Sova, and Nym—and of Courage and Yielding. Though born only moments after her twin brother Varek, she stands as his perfect complement and deliberate opposite.
 
-Her theology is the pantheon's quietest, and the quietness is deliberate.
-The Consecrated Bond with Varek is the doctrine made visible: yielding is
-not surrender but the making of room, and a thing which can be given up is
-the only thing that was ever truly held.
+Zyri entered kneeling. She knelt at the first invocation and through every one after it, and did not rise when it ended. At the point in the rite where a Solaran bride stands to give her vow, the Seneschal's clerk asked, as the form requires, whether she would stand. She said, "I could." She stayed on her knees, and the clerk entered that she knelt of her own standing — the legal phrase for a party who held both the capacity and the right to do otherwise. It is the only entry in the register that records a bride's posture, and it was made on Aequitus's instruction. No one present has ever suggested she was compelled to it. The Moon does not command the Day, she had told her priestess, years before. It yields to it. She yielded, in front of everyone, exactly as her doctrine had always said
 
 ### The symbol
 
-The crescent cradling a small star just off-center, nearer its lower horn,
-is courage drawn as an incomplete light: never as bright as full day, the
-star cradled rather than merely contained, and present regardless. The star is more fragile than the crescent that holds
-it, and the holding is the whole figure; a full moon would have had nothing
-to protect.
+The holy symbol of Zyri is a crescent moon cradling a small star within its curve.
+
+The crescent represents the Moon's incomplete, watchful light — never as bright as full day, always present regardless. The small star cradled inside it represents the smaller thing kept safe by the larger — courage read, in her theology, not as the absence of fear but as guardianship offered to something more fragile than oneself. The star is always placed just off-center, nearer the crescent's lower horn, so it appears cradled rather than merely contained.
 
 ### Worship
 
-Her prayer is said at night and never at noon, and the hour is the doctrine:
-a light that is present without being dominant is the light her faithful are
-asked to be. Sailors, watchmen and the keepers of children invoke her, and
-the invocation is quiet by rule.
-
-Her offering is a small thing placed inside a larger one — a lamp in a window,
-a toy left on a sill, a candle set within a bowl of water. Kratistan and
-Solaran doctrine both permit her cult, and she is the one Firstborn whose
-shrines two households keep.
-
+Her healing, such as it is, is of a piece with her nature: cyclical, patient, and impersonal. Tira, her moon of healing and dreams, mends across its full twenty-eight-day turning — wounds given to moonlight knit while the sufferer sleeps, slowly and without miracle's drama. Zyri is Seraphiae's daughter but no member of the Triad's work; her devotion is aimed at Varek, not at people, and her moonlight falls on all alike precisely because it is not aimed at anyone. None pray to her for healing as they pray to Lysara. Those who mend beneath her moons often never know whose light did it.
 ## Serayne
 tier: Firstborn
 rank: 3rd
@@ -808,39 +504,21 @@ carries today.
 
 ### Theology
 
-Serayne's doctrine is that a gift given under compulsion is not a gift, and
-that the only honest answer to an unanswerable claim is refusal. She holds
-that servitude accepted is a kind of freedom and servitude imposed a kind of
-theft, and that the difference is consent — which is why her apostasy was a
-choice rather than a fall.
+Serayne was beauty made inseparable from submission — Azrakel and Endara's daughter, raised in the Golden House's collared discipline, until Azharek's Abduction took the choice of her devotion away from her entirely. Her story does not end there; see her apostasy under Tier Eight, where she alone among the gods chose the Abyss freely, after freedom had been fully restored to her. Since her Fall, she has assumed the domains of Apostasy & Servitude. Her hand in the world is her Oracles, who carry her Sacramental seal of servitude.
 
-Her theology is the pantheon's one account of a god who chose the Abyss.
-Carried away by Azharek in the Abduction, she chose the Abyss freely before
-the assembled Primes, and Apostate doctrine reads that choice not as despair
-but as the refusal of a court that had already decided what her beauty was
-for.
+Serayne was not sentenced. She was offered restoration: her domains, her place among the Firstborn, and a return to her father's halls. She refused.
 
 ### The symbol
 
-The cracked crown bound by a silken ribbon is apostasy drawn as a thing that
-keeps its shape after its authority has gone: the crown is what she was, the
-crack is what she refused, and the ribbon is the softness that still binds
-her to it. She wore two symbols in sequence, and where the rose cracked
-into the crown, the ribbon alone survived the change unaltered.
+Serayne is unusual among the gods in having worn two symbols in sequence rather than one.
+
+Before her Fall, her symbol — recorded still in the oldest genealogies — was a rose bound by a silken ribbon, near-identical in spirit to Selanna's own, marking her as Azrakel and Endara's daughter raised within the Golden House's collared discipline. After she chose the Abyss freely before the assembled Primes, the rose is said to have cracked into the shape of a broken crown, the ribbon alone surviving the change unaltered. This later symbol — a cracked crown bound by a silken ribbon — is the one carried by her apostate cult today.
 
 ### Worship
 
-Her cult is apostate and says so: no sanctioned liturgy exists, the priests
-name themselves, and the shrines are kept where a sanctioned cult would not
-put one. The faithful bring her what they have already refused, and the
-refusal is the offering.
+Lysara is Healing, Life, Motherhood & Hope — the child cult tradition calls born of love rather than duty, and the gentlest presence among Kairon and Seraphiae's line. Her symbol, hands cupping a blooming lily, is deliberately without weapon or scale; she is the one Firstborn whose entire domain is what to do for someone rather than what to require of them. Mortals who cannot bring themselves to pray to Varek's honor or Zyri's proper order often find Lysara easiest to approach.
 
-Her rite admits no intercessor and no advocate: a petitioner speaks for
-himself or is not heard, and Apostate doctrine holds that a servant who
-needs a mediator has not yet left. She is invoked by those leaving a
-household, a court or a vow, and her feast is kept on the day of a
-departure rather than an arrival.
-
+Hope is hers, and was hers first. She shared it with her student when she took Tessara in, and the Equilibrant tended it in the field and the harvest, where hope is a matter of whether the seed comes up. When Tessara left Oikos Solara to wed Caedron, Lysara took Hope back. She wept when she did it. Her faithful say it has never been safer than in her own hands.
 ## Lysara
 tier: Firstborn
 rank: 4th
@@ -861,40 +539,21 @@ people: Light holds, Grace opens, Life restores.
 
 ### Theology
 
-Lysara's doctrine is that healing is not the undoing of harm but the
-restoring of what harm interrupted, and that life is worth protecting at the
-point where it is most vulnerable rather than where it is most impressive.
-She holds that hope is a duty rather than a mood, because a hope which
-depends on the outcome was never hope.
+Lysara is Healing, Life, Motherhood & Hope — the child cult tradition calls born of love rather than duty, and the gentlest presence among Kairon and Seraphiae's line. Her symbol, hands cupping a blooming lily, is deliberately without weapon or scale; she is the one Firstborn whose entire domain is what to do for someone rather than what to require of them. Mortals who cannot bring themselves to pray to Varek's honor or Zyri's proper order often find Lysara easiest to approach.
 
-Her theology is deliberately without judgment. Her symbol is shown without
-weapon, scale or any tool, and the absence is the doctrine: care offered
-hand to hand rather than administered through office, and a goddess who holds
-no court because a court would put distance where she wants none.
+Lysara and Seraphiae wept when she went. Lysara had taught her. Seraphiae had seated her. Hope, which Tessara had carried as Lysara's student, went back into Lysara's hands, where it had been before it was ever shared.
 
 ### The symbol
 
-The hands cupping a blooming lily are care offered directly: the hands are
-the manner, the lily is the object, and the bloom rather than the bud is the
-moment she chooses — life at its most vulnerable and most worth
-protecting. The figure holds no tool, and the emptiness of the hands is the
-whole of the claim.
+The holy symbol of Lysara is a pair of hands cupping a blooming lily, deliberately shown without weapon, scale, or any other tool of judgment nearby.
+
+The cupped hands represent care offered directly, hand to hand, rather than administered through office or ritual distance. The lily in full bloom, rather than bud or seed, represents life given at the point it is most vulnerable and most worth protecting — flowering rather than merely surviving. The absence of any other object in the symbol represents her domain's entire orientation: what to do for someone, never what to require of them.
 
 ### Worship
 
-Her worship is the pantheon's most domestic: anyone may invoke her, and it
-became customary to invoke Lysara before surgeries, childbirths and rites of
-healing. Her shrines grew common within Aureate lands, particularly among
-soldiers, laborers and those enduring prolonged hardship, and a Lysaran
-house is a hospital, a healing ward or a midwife's room rather than a
-temple.
+Hope is hers, and was hers first. She shared it with her student when she took Tessara in, and the Equilibrant tended it in the field and the harvest, where hope is a matter of whether the seed comes up. When Tessara left Oikos Solara to wed Caedron, Lysara took Hope back. She wept when she did it. Her faithful say it has never been safer than in her own hands.
 
-Her clergy are sworn to do no harm: no Lysaran priest or healer takes up
-arms, attends a battlefield or lifts a hand in violence for any cause. What
-is hers is everything war leaves behind, and her offering is what a healer
-gives up — a night's sleep, a share of food, a portion of strength —
-offered to the patient rather than to the goddess.
-
+She is purity given a parish. Lysara alone among the gods grants true healing — restoration, not mere mending: organs regrown, bones reknit, and in the rarest of cases one taken by unnatural death called back — but never by rite alone. Every such petition comes before Lysara herself: she consults Mystrielle, to be certain Fate is satisfied, and searches the Loom for what the return would cost. She understands Life — which is why she also understands that sometimes Life must end. Sometimes she lets them die. Such workings are never casual; they require rite, ritual, and a depth of faith her clergy spend lifetimes learning to carry. And her clergy are sworn to do no harm — period. No Lysaran priest or healer takes up arms, attends a battlefield, or lifts a hand in violence for any cause;
 ## Aurista
 tier: Firstborn
 rank: 5th
@@ -915,38 +574,19 @@ must be agreed as well as measured.
 
 ### Theology
 
-Aurista's doctrine is that exchange binds two parties rather than moving
-wealth from one to the other, and that a trade unwritten is a trade
-unfinished. She holds that value must be agreed as well as measured, and
-that a contract is not the paperwork of an exchange but the exchange
-itself, made durable.
+Aurista, goddess of prosperity, trade, contracts, and lawful enterprise, is the daughter of Aequitus and Sophisra, the Firstborn who inherits her father’s unyielding law and her mother’s discerning wisdom in equal measure. In Auristan theology, a contract is law made mutual—a voluntary binding of two parties who choose order over chaos, clarity over risk, and cooperation over exploitation.
 
-Her theology is the pantheon's most worldly and least apologetic. Where the
-Elders built courts that could not be argued with, she built the argument
-and made it fair, and her claim is that a prosperity won without contract
-is a debt owed to whoever was not consulted.
+Aurista carries her mother's beauty into a register Sophisra never occupied. Where Sophisra's beauty invites contemplation from across a quiet hall, Aurista's beauty invites approach—the same proportion, the same underlying architecture, rendered warm instead of crystalline. She is tall, full-figured, and carries herself with the specific confidence of someone who has never once needed to argue her own worth. Her skin is a warm, luminous bronze, the color of metal that has spent its life in sunlight and handling rather than in a vault. Her hair falls in a long, thick cascade of deep chestnut shot through with copper and rose-gold, catching light the way coin catches light rather than the way silk does. Her eyes are her most discussed feature and shift according to the condition of trade
 
 ### The symbol
 
-Two interlocking coins circled by a single quill is exchange drawn as mutual:
-the coins are the two parties, the interlocking is the binding, and the
-circling quill is the record that legitimizes it. The quill is one rather
-than two because a record belongs to the exchange and not to either side
-of it.
+The holy symbol of Aurista is two interlocking coins circled by a single quill.
+
+The interlocking coins represent exchange as mutual rather than one-directional — trade that binds two parties rather than simply moving wealth from one to the other. The quill circling them represents the record that legitimizes the exchange; in her theology, a trade unwritten is a trade unfinished, whatever goods have already changed hands.
 
 ### Worship
 
-Aurista formalizes exchange, and her cult follows the form: a term is not
-binding until it is written, and a promise made where it can be read is a
-promise she can be asked about. She is invoked by merchants, factors and
-anyone contracting on behalf of a household, and the invocation is the
-recorded term itself.
-
-No offering is made in secret to her, and Aureate doctrine says a gift given
-where no one can see it has already failed to be a gift. Two interlocking
-coins circled by a single quill are set at a market or a gate rather than at
-an altar, because exchange is the rite.
-
+She governs the systems that make prosperity possible: honest bargains, regulated markets, guild standards, merchant conduct, warehouse accountability, and the civic institutions that uphold fair exchange. Under her gaze, wealth is not a hoard but a structured flow, sustained by trust, record, and responsibility. Prosperity is earned, measured, and maintained through lawful means, never taken by force or deceit.
 ## Seraifi
 tier: Firstborn
 rank: 6th
@@ -966,38 +606,19 @@ casting draws either tool longer or more prominent than the other.
 
 ### Theology
 
-Seraifi's doctrine is that the written and the painted are two faces of one
-inspiration rather than rival crafts, and that a sunburst is true insight:
-sudden and illuminating rather than slowly accumulated. She holds that
-inspiration is not rare but unrecorded, and that a world with no art in it
-has not lost its inspiration but simply stopped noticing it.
+Seraifi governs Art, Inspiration, and Knowledge — Aurista's sister, and the Firstborn who inherited Sophisra's wisdom turned toward creation rather than judgment. Her symbol, a quill crossed with a paintbrush inside a sunburst, unites the written and the painted as two faces of the same inspiration. Where Aurista formalizes exchange, Seraifi formalizes meaning — scholars and artists alike claim her as patron, often without agreeing on which of them she favors more.
 
-Her theology is a deliberate refusal of rank. Her faithful consider it a
-small betrayal of her to rank one art above another, and no sanctioned
-casting draws either tool longer or more prominent than the other. That rule
-holds in the making of every image, and it is the one her cult enforces.
+Seraifi dresses looser and more colorfully than her sister Aurista, ink and paint perpetually somewhere on her hands, her dark hair often escaping whatever style she started the day with. Her demeanor is restless and delighted, easily distracted by anything beautiful or strange, and considered by other gods to be the least dignified Firstborn in the most affectionate sense of the word.
 
 ### The symbol
 
-The quill crossed with the paintbrush inside a sunburst is one inspiration
-drawn as two hands: neither tool is longer, neither is nearer the center,
-and the crossing is the point. The sunburst is sudden rather than spread,
-and the figure is built to be read from either side without a first.
+The holy symbol of Seraifi is a quill crossed with a paintbrush set inside a sunburst.
+
+Art guilds under her patronage often commission the sunburst rays in a color specific to their craft — ink-black for scribes, pigment-bright for painters — while keeping the crossed tools themselves in plain, unpainted metal.
 
 ### Worship
 
-Her worship is making: a shrine to her is a workshop, and the offering is
-the work itself rather than anything made from it. Solaran doctrine permits
-no sermon in her shrines, only the sound of the work being done, and the
-quill-and-brush pin is worn plainly rather than as a mark of office.
-
-The Unfinished Canvas hangs in a gallery within Oikos Solara rather than on
-her person, and it shows a different final brushstroke to each viewer, since
-inspiration displayed too close to the artist stops being anyone else's to
-finish. No image is dedicated to her in one medium alone; her cult pairs
-every gift, and an offering of a single art is returned to the giver until
-it is accompanied.
-
+Seraifi governs Art, Inspiration, and Knowledge — Aurista's sister, and the Firstborn who inherited Sophisra's wisdom turned toward creation rather than judgment. Her symbol, a quill crossed with a paintbrush inside a sunburst, unites the written and the painted as two faces of the same inspiration. Where Aurista formalizes exchange, Seraifi formalizes meaning — scholars and artists alike claim her as patron, often without agreeing on which of them she favors more.
 ## Obscyra
 tier: Firstborn
 rank: 7th
@@ -1018,44 +639,22 @@ declines to say which half you are seeing.
 
 ### Theology
 
-Obscyra's doctrine is that a secret is not a lie and a lie is not always a
-harm, and that the two cannot be told apart from outside — which is why she
-is the most difficult deity in the pantheon to render. She holds that
-silence is a kind of speech, and that what is not said is a choice rather
-than an absence.
+Obscyra found the gap first, and told no one — least of all her father. What passes between mother and daughter since is not teaching by any definition Ravak’s sentence forbids, and Obscyra has never once claimed otherwise: Azyrra does not instruct her, does not answer her, does not so much as acknowledge that the contact is happening at all. She is simply, silently, still there, and Obscyra — whose entire nature is the reading of things no one intended to be read — receives what leaks through the chain regardless: impression rather than instruction, feeling and appetite and aversion rather than any word that could be called a lesson. If teaching happens at all, it happens entirely on Obscyra’s side of the exchange. She recognizes what her mother still plainly is beneath the sentence, and
 
-Her theology declines to name either half of her own symbol. Her mask is
-split evenly into shadow and light, and her doctrine refuses to say which
-half you are seeing: secrets that protect and secrets that harm, lies that
-wound and lies that spare, drawn from one source and impossible to
-separate.
+Obscyra found the trace before he did — the same instinct that led her to the Veritarch's ledgers led her first to a current of devotion running somewhere it had no sanctioned business running — and mentored the god who grew from it the way she keeps everything else that is hers to know and no one else's: disclosed to nobody, useful to her alone. She reads the arrangement as a mirror of her own long silence with Azyrra — contained, quiet, satisfying to hold precisely because no one else knows to ask about it — and has likely mistaken a god who wants a throne badly enough to arrange two king-killings for one who could still be managed. Whether she still controls what she started, or has simply been the second person in this arrangement to mistake being useful for being in charge, is a
 
 ### The symbol
 
-The mask split evenly down its center is a holy image that refuses to
-resolve: the evenness is deliberate, because an uneven split would name
-the true half. Its doctrine is that the ambiguity is not a
-failure of the image but the image's whole content.
+The holy symbol of Obscyra is a mask split evenly down its center into shadow and light.
+
+The two halves represent the doubled nature of everything within her domain — secrets that protect and secrets that harm, lies that wound and lies that spare, drawn from the same source and impossible to fully separate. The even split, neither half larger than the other, represents her doctrine's refusal to declare one side of her nature the true one and the other a mere disguise.
 
 ### Worship
 
-Obscyra is publicly honored, and has been restored to Oikos Aureate since
-the Betrayal of the Veritarch: she was briefly Kyria of the interim
-Kratistos before the House passed to Arkanor's own sons. Her public honor
-and her private practice do not agree on what she is, and her faithful are
-scattered, so no two of them will give the same account of her.
-
-The Silent Mask moves on its own between owners who need it most and is
-never seen worn alongside her personal mask; her faithful hold the two to
-be different objects entirely, though neither Obscyra nor anyone else has
-ever bothered to settle the question. An offering to her is a thing
-withheld rather than a thing given, and it is never described, because
-describing it would end it.
+Whether this violates the letter of Ravak’s judgment, its spirit, or nothing at all, is a question no one at Court has ever been positioned to ask, since no one at Court besides Obscyra knows there is a question to ask in the first place. She has never told her father. This is not caution so much as it is pleasure — Obscyra has never once denied enjoying the specific, private satisfaction of a secret kept successfully from the one god least equipped to forgive her for keeping it, and her own faithful suspect, though none will say it where she might hear, that she would keep the secret even if the danger in doing so evaporated entirely, purely for what it is worth to her to hold it. Should Ravak ever learn the truth, the Court does not doubt he would move to close the gap. Whether a
 
 <!-- Equilibrant -->
-
 <!-- Equilibrant -->
-
 ## Thaldrin
 tier: Equilibrant
 house: Oikos Aureate
@@ -1076,40 +675,19 @@ has dignity regardless of status.
 
 ### Theology
 
-Thaldrin's doctrine is that work is order turned toward making rather than
-toward ruling, and that labor has dignity regardless of the status of the
-one who does it. He inherited Order's frame and Discipline's endurance and
-pointed both at creation, and his claim is that a thing made proves a
-principle better than a thing commanded.
+Thaldrin, god of Craft, Forge, and Work, was mentored by Azrakel and Endara, inheriting Order's structure and Discipline's endurance while directing both toward creation rather than authority. His symbol, a hammer striking an anvil, is among the simplest in the pantheon and among the most widely understood. It represents labor transformed into permanence.
 
-He sanctifies the lives the Elders and Primes never touched — those who
-neither rule nor judge nor conquer but simply work — and he is the only god
-whose theology has no office attached to it. Aureate theologians note that
-he holds no formal rank while holding one of the most widely understood
-symbols in the pantheon, and that the coincidence is his argument.
+Thaldrin sanctifies that labor. In his doctrine, work possesses dignity regardless of status. A king's decree may alter a nation, but so may the mason who raises its walls, the farmer who feeds it, and the smith who equips it. Craft is not merely the making of objects. It is the act of imposing purpose upon the world through effort.
 
 ### The symbol
 
-The hammer striking the anvil is among the simplest images in the pantheon
-and among the most widely understood: labor transformed into permanence.
-The hammer is the act and the anvil is what receives it, and nothing in
-the figure is finished — the image stops at the strike, because a
-completed thing would be an ornament rather than a work.
+The holy symbol of Thaldrin is a hammer caught mid-strike against an anvil, the moment of impact rendered rather than the tools at rest.
+
+The hammer represents force applied with intention. The anvil represents the resistance that force must meet to become anything worth keeping — Thaldrin's doctrine holds that creation without resistance is merely motion, not craft. The mid-strike moment, rather than the finished object, represents work as an ongoing discipline rather than a product to be admired once and set aside.
 
 ### Worship
 
-His worship crosses nearly every divide: Solaran artisans admire his
-honesty, Aureate craftsmen his discipline, and even Kratistan societies
-respect his insistence on achievement. He is said to care very little who
-receives credit for a thing, so long as it is built well, and among his
-faithful the old saying holds: the work remembers what the worker forgets.
-
-The First Anvil is the anvil on which he is said to have forged their first
-working tool under Azrakel and Endara's instruction, and every master
-smith's forge in the Golden House's sphere is consecrated with a fragment
-of iron struck from it. A shrine to him is a forge, a workshop or a field,
-and the offering is the day's labor done as it should be done.
-
+For this reason, Thaldrin's worship transcends nearly every cultural and theological divide. Solaran artisans admire his honesty. Aureate craftsmen admire his discipline. Even Kratistan societies respect his emphasis upon achievement and mastery. Thaldrin himself is said to care very little who receives credit for a thing, so long as it is built well. Among his faithful, an old saying remains common: The work remembers what the worker forgets.
 ## Tessara
 title: the Greenwarden, Wife of the Kyrios
 tier: Equilibrant
@@ -1131,40 +709,21 @@ of limits, but each thing becoming fully what it is.
 
 ### Theology
 
-Tessara's doctrine is that freedom is not autonomy and not the absence of
-limits, but each thing becoming fully what it is; and that the oldest
-instinct in the pantheon, directing a thing toward a purpose that is not its
-own, is the error she was made to correct. She inherited Lysara's devotion
-to life and turned it from healing toward growth.
+Tessara no longer holds a seat in this count. She wed Caedron, Kyrios of Kratistos, and left Oikos Solara for his House, and the Court kept her chair as it keeps Zyri's. The Pleas of field, grove, and harvest pass now through Lysara, her first teacher, who took Hope back into her own keeping when her student went. Lysara and Seraphiae both wept at the leaving. The Court's record notes the fact and adds nothing to it.
 
-She holds that nourishment without excess is the only kind that lasts, and
-that a harvest taken past its season is stolen from the next one. Her
-theology is the Loom's answer to the question of purpose, and the answer is
-that a thing has a purpose already and does not need one assigned.
+Tessara, goddess of Nature, Harvest, and Freedom within Nature, was mentored by Lysara, inheriting her teacher's devotion to life while turning that concern away from healing and toward growth itself. Hope, which she carried as Lysara's student, went back to Lysara when she left Oikos Solara. Her symbol, a leaf encircling a droplet, represents life's need for nourishment without excess and freedom held within its natural limit.
 
 ### The symbol
 
-The leaf encircling a droplet is nourishment without excess and freedom
-inside its natural limit: the leaf is the boundary, the droplet is what it
-holds, and together they say that a limit can be a form of care. The circle
-is closed rather than open, and its closure is the doctrine — a freedom
-that has to leave the leaf was never freedom within nature.
+The holy symbol of Tessara is a single leaf encircling a droplet of water at its center.
+
+Rural shrines to Tessara are rarely built; more often a living leaf is simply chosen, marked lightly, and left to fall and be replaced on its own schedule rather than preserved.
 
 ### Worship
 
-Her worship is agricultural and seasonal: her shrines are living groves
-rather than constructed temples, and no shrine of hers is roofed, because a
-goddess of what grows is not worshiped indoors. Rural shrines to her are
-rarely built at all: more often a living leaf is chosen, marked lightly,
-and left to fall and be replaced on its own schedule rather than
-preserved.
+The Queen's Court holds no power of command. Its instruments are two: the Counsel, advice laid formally before the King's Court, and the Plea, intercession carried on behalf of a petitioner. A Counsel does not bind the King's Court — but before the god of Truth, counsel once given cannot be unheard, and the faithful hold that a wise king heeds what his Queen has counseled. And, Kairon is a very wise King. In this the Queen's Court mirrors the chivalric courts of the mortal world, where ladies issued judgments on honor that carried moral weight without legal force — and where no lord could claim he had not heard them.
 
-Her clergy teach that true freedom is flourishing, and that flourishing is
-each thing becoming what it is. Her offerings are the first and the last
-of a harvest and never the middle of one, since a gift taken from the
-middle of a season is taken from someone who needed it, and her common
-prayer asks for rain enough to grow and freedom enough to become.
-
+Each goddess presents the pleas and counsels of her own domain upward through the Lady Paramount to the Queen, and the Queen lays them before the King's Court. Mortal women pray to any of the goddesses — a priestess petitions Solaya for deliverance, a mother petitions Lysara for healing — and the goddess so petitioned either carries the prayer upward through the Lady Paramount and the Queen, or, where the matter lies squarely within her own direct domain, bears the Plea to the King herself. This is no breach of the law that no mortal woman approaches the King directly: that law binds mortal women, and it stands unbroken. A goddess bearing a Plea in her own domain exercises her office; she does not circumvent intercession but fulfills it.
 ## Aequora
 tier: Equilibrant
 house: Oikos Solara
@@ -1185,40 +744,17 @@ undermines itself.
 
 ### Theology
 
-Aequora's doctrine is that justice must be strong enough to matter and
-merciful enough to deserve obedience, and that the two are not in conflict
-but in proportion. She rejects the mortal assumption that they oppose each
-other: mercy without justice becomes favoritism, justice without mercy
-becomes cruelty, and either pursued in isolation eventually undermines
-itself.
-
-She holds that a law which cannot be obeyed is not a law but a demand, and
-that a mercy which asks nothing is not mercy but indifference. Her theology
-is the pantheon's only joint mentorship in the record, and both teachers
-are visible in it: Aequitus's commitment to principle and Sophisra's
-concern for circumstance.
+Aequora, goddess of Justice and Mercy, was mentored jointly by Aequitus and Sophisra, inheriting Law's commitment to principle and Wisdom's concern for circumstance. Her symbol, a sword balanced upon a feather, reflects her central doctrine: justice must remain strong enough to matter and merciful enough to deserve obedience.
 
 ### The symbol
 
-The sword balanced on a feather is justice drawn as proportion rather than
-as weight: the sword is what must be obeyed, the feather is what must be
-considered, and the balance is the whole claim. A sword too heavy for the
-feather is cruelty, a feather too light for the sword is favoritism, and
-the figure shows one of each.
+The holy symbol of Aequora is a sword balanced upon a single standing feather, neither tipping the other.
+
+Courts that invoke her keep an actual feather on the judge's bench beside the gavel, a quiet reminder before any sentence is passed.
 
 ### Worship
 
-Solaran worship of Aequora is a hearing: both parties are heard before
-either is judged, and the order of the hearing is the liturgy, since a
-judgment delivered before both parties have spoken is not hers. Judges,
-mediators and magistrates keep her symbol beside Aequitus's,
-acknowledging that law alone cannot carry every burden placed upon it.
-
-No offering is made to her by either party in a dispute, because an
-offering from one side is a claim to favor. A sentence commuted is not
-recorded, and the omission is the doctrine: jurisprudence that must be
-seen to be merciful was never merciful.
-
+For this reason, Aequora is invoked most often when law has been followed faithfully and the outcome still feels wrong. She governs the difficult space between legality and righteousness, where simple answers rarely exist. Judges, mediators, magistrates, and rulers commonly keep her symbol beside those of Aequitus and Sophisra, acknowledging that law alone cannot carry every burden placed upon it. Among theologians, one saying is especially associated with her: The law asks what happened. Justice asks what should happen next.
 ## Solaya
 tier: Equilibrant
 house: Oikos Solara
@@ -1239,40 +775,17 @@ wounds too old to heal through judgment alone.
 
 ### Theology
 
-Solaya's doctrine is that reconciliation is the highest work a god can do and
-that judgment is a tool for it rather than an end. She holds that wounds
-too old to heal through judgment are the ones that matter most, and that a
-division left unreconciled is a debt carried by the children of both sides.
-
-Her theology is often mistaken for a simple solar cult and is not one. With
-Seraphiae she forms the complementary lights — moonlight that guides the lost
-and sunlight that restores what has been found — and her twelve rays mark the
-hours of the old Astraian day, each hour an occasion of mercy rather than
-of power.
+Solaya, goddess of Light, Family, Forgiveness, and Deliverance, was mentored by Seraphiae. Together they embody Astraia's complementary lights: moonlight that guides the lost and sunlight that restores what has been found. Her symbol, a radiant sun bearing twelve rays, marks the hours of the old Astraian day and the continual renewal of mercy.
 
 ### The symbol
 
-The radiant sun with twelve rays is mercy drawn as a calendar: each ray an
-hour of the old Astraian day, and each hour an occasion for forgiveness.
-The sun is the one holy image in the pantheon that is also a measure of
-time, and its theology is that mercy must recur rather than arrive once.
+The holy symbol of Solaya is a radiant sun bearing twelve distinct rays, each ray drawn to equal length.
+
+The sun represents Light offered without preference for who stands beneath it. The twelve rays, each marking an hour of the old Astraian day, represent forgiveness as something renewed on a fixed schedule rather than granted once and exhausted. That every ray is drawn the same length represents her doctrine that no hour of the day — and no wrongdoer's hour of need — receives more or less of her light than any other.
 
 ### Worship
 
-Solaran worship of Solaya is the work of the Luminaries, the clergy called
-for the narrower and harder purpose of freeing a soul from a bond it never
-consented to and has no lawful means of shedding. Her convents keep their
-doors open to anyone who arrives having survived something rather than
-accomplished something: the freed, the escaped, the widowed, the ones no
-household will take back and no court will rule on.
-
-Their shrines are frequently built adjoining one another rather than apart,
-and it is not uncommon for a single convent to keep all three symbols of
-the Triad behind the same altar. On a battlefield her clergy stabilize the
-dying and carry them to Lysaran care, and where the wound is not of the
-body but of the law, she removes the claim itself, wherever it was
-fastened and by whomever's hand.
-
+Light reveals what has been damaged. Forgiveness permits its restoration. Family is what remains worth saving. Deliverance is what makes the other three possible when the damage was never merely emotional to begin with. For this reason, Solaya presides over reunions, adoptions, reconciliations, memorial services, marriages, and every other rite that concerns the repair or preservation of human bonds — but her clergy, called the Luminaries, are called upon for a narrower and harder purpose besides: freeing a soul from a bond it never consented to and has no lawful means of shedding on its own.
 ## Mystrielle
 tier: Equilibrant
 house: Unaffiliated — answers to no Oikos
@@ -1294,40 +807,19 @@ Order's.
 
 ### Theology
 
-Mystrielle's doctrine is that a consequence is not cancelled by being
-forgotten, and that what history declines to remember still happened to
-someone. She holds that fate is memory enforced, and that a passage is
-complete only when it is remembered by those it left — which is why she is
-the only Equilibrant the Loom shaped without a mentor.
+Mystrielle, goddess of Fate, Memory, and Passage, is the only Equilibrant shaped directly by the Loom itself rather than mentored by one of its children. She keeps no household, serves no Prime, and stands apart from rivalries that define the rest of the pantheon. Her symbol, a spinning wheel encircled by three interwoven threads, is the closest image among the gods to the Loom's own spindle. Theologians have long observed that she differs subtly from every other deity in Astraia.
 
-She keeps no household and serves no Prime, and her theology is the
-pantheon's only unattached one. Scholars quietly regard her as the nearest
-thing the Loom has produced to a voice of its own: not an incarnation and
-not an avatar, merely the god whose concerns most resemble the Cosmic
-Order's.
+Mystrielle found the Cosmic Order converging on a single future with unusual persistence — a Heaven united beneath one sovereign will, stable, orderly, efficient, and unmistakably an echo of every divine overreach the Weave had ever recorded and regretted. As Keeper of Fate, Memory, and Passage, she recognized the shape of the thing before she could name who was shaping it.
 
 ### The symbol
 
-The spinning wheel encircled by three interwoven threads is the closest image
-among the gods to the Loom's own spindle: the wheel is what turns, the three
-threads are what is begun, remembered and ended, and the interweaving is
-that none of the three can be separated in a life. The figure is a likeness
-rather than a copy, and the likeness is the doctrine.
+The holy symbol of Mystrielle is a spinning wheel encircled by three interwoven threads.
+
+The wheel represents the eternal turning of Fate and the unending motion of the Cosmic Weave. Woven through its spokes are three distinct strands, braided together into a single cord. These threads symbolize the three channels of the Cosmic Weave from which all destinies are formed. No life is woven from a single thread alone; every mortal fate emerges from their union.
 
 ### Worship
 
-Worship of Mystrielle is a remembering, and it is kept by no Oikos, since
-she answers to none: a name is spoken aloud once a year by someone who
-knew it, and the speaking is the rite. Her shrines hold no images, only a
-wheel and a list of names, and the list is read only when someone has
-been forgotten by everyone else in the room.
-
-The Loose Thread is the one thread the Loom left untied when it manifested
-her directly, and she wears it wound loosely once around one wrist rather
-than tied off; it is the only relic in the pantheon the goddess carries
-rather than a temple housing on her behalf, and the one thing in creation
-theologians agree still awaits a final knot.
-
+She is purity given a parish. Lysara alone among the gods grants true healing — restoration, not mere mending: organs regrown, bones reknit, and in the rarest of cases one taken by unnatural death called back — but never by rite alone. Every such petition comes before Lysara herself: she consults Mystrielle, to be certain Fate is satisfied, and searches the Loom for what the return would cost. She understands Life — which is why she also understands that sometimes Life must end. Sometimes she lets them die. Such workings are never casual; they require rite, ritual, and a depth of faith her clergy spend lifetimes learning to carry. And her clergy are sworn to do no harm — period. No Lysaran priest or healer takes up arms, attends a battlefield, or lifts a hand in violence for any cause;
 ## Zephyra
 tier: Equilibrant
 house: Oikos Solara
@@ -1349,40 +841,19 @@ ever concerned themselves with.
 
 ### Theology
 
-Zephyra's doctrine is that direction is a moral question rather than a
-practical one, and that the question every mortal eventually faces — where
-do I go from here — is the one few of the earlier gods concerned
-themselves with. She holds that a journey begun without a destination is
-not a journey but a drift.
+Zephyra, goddess of Sea, Wind, and Navigation, was mentored by Zyri, whose moonlit guidance complements her own mastery of journeys and direction. Her symbol, a silver compass rose bearing a white sail, represents both destination and the means of reaching it.
 
-Her theology is the pantheon's most practical and least doctrinaire, and
-coastal peoples call her the Lady of the Horizon without asking the
-theologians first. With Zyri she is paired as guidance and journey: the
-moonlit light that tells you where you are, and the skill that gets you
-there.
+Zephyra arose to answer it. In her theology, the sea serves as a metaphor for mortal existence. It is vast, unpredictable, and impossible to control completely. Yet it remains navigable. One need not command the waters to cross them. This understanding has made her popular far beyond coastal regions. Sailors invoke her for safe passage, but so do migrants, explorers, pilgrims, merchants, and those embarking upon major changes in life.
 
 ### The symbol
 
-The silver compass rose bearing a white sail is destination and means in one
-image: the rose is where, the sail is how, and together they hold that a
-place is reached rather than merely named. The sail is white and unmarked,
-because a ship that announces its purpose has already told the wrong
-people.
+The holy symbol of Zephyra is a silver compass rose bearing a single white sail at its center.
+
+The compass rose represents direction found rather than direction assumed — the seas and winds, left to themselves, offer no path, and Zephyra's role is to give them one. The sail at its center represents the vessel carried by that direction: not the sea itself, nor the wind itself, but the craft and the sailor trusting both to bring them home. The rose's eight points are always drawn of equal length, a rejection of the idea that any single heading is inherently favored over another.
 
 ### Worship
 
-Her worship is kept at sea: mariners commonly pray to both goddesses
-together, believing that Zyri reveals the proper heading while Zephyra
-provides the means to follow it. Her shrines stand at harbors and at the
-heads of roads, and each holds a compass rose and a chart rather than an
-altar, because a goddess of navigation is asked a question and not given
-a gift.
-
-The offering made to her is a course sailed correctly and reported
-honestly, including the part that went wrong. No prayer to her asks for
-safe passage; coastal doctrine holds that a goddess of direction asked for
-safety has been asked to be someone else.
-
+Her close association with Zyri remains among the most famous mentor bonds in the pantheon. Mariners commonly pray to both goddesses together, believing that Zyri reveals the proper heading while Zephyra provides the means to follow it. Among coastal peoples she is most often called the Lady of the Horizon, for the horizon embodies her central lesson: there is always somewhere farther to go. A traditional sailor's prayer ends: Moon above me. Wind before me. Horizon ahead.
 ## Neythros
 tier: Equilibrant
 house: Oikos Aureate
@@ -1403,42 +874,19 @@ living thing returns what it borrowed from the world.
 
 ### Theology
 
-Neythros's doctrine is that death is a natural consequence of life rather
-than an interruption of it, and that a mortal who dies has returned what
-was borrowed rather than lost what was owned. He emerged because mortals
-kept treating death as an accident, and he exists to embody what they
-preferred to ignore.
+Neythros, god of Death, Decay, and Disease, was mentored by Mystrielle, inheriting her comfort with endings while turning it from passage toward the ending itself. He manifested after her, arising from a flaw the Loom discovered within mortal understanding that even her teaching had not fully closed: while Mystrielle governed the passage of souls and the preservation of memory, mortals continued to regard death as an interruption rather than a natural consequence of life. Neythros emerged to embody the truth they preferred to ignore.
 
-He holds that nothing remains unchanged forever: all structures weaken,
-all empires crumble, and every living thing returns what it took from the
-world. He is not a god of endings but of the ending that is also a debt
-settled, and his is the only theology in the pantheon that offers no
-consolation and asks for none.
+Neythros is gaunt rather than skeletal, his skin a weathered grey-brown like bark left out through many winters, hairless but for a pale, moss-fine growth at his temples that thickens or thins on no season anyone has managed to track. Fine white fungal threads trace beneath the skin of his hands and throat, more vein than blemish, and small pale mushroom-caps occasionally open, unhurried, at his collar or knuckles before folding shut again days later. He dresses in plain, half-composted cloth that seems to belong to the ground more than to him, and moves without hurry, entirely unbothered by how long anything — a season, a sentence, a dying — takes to finish. His voice is low, dry, and without malice in it that any god or mortal has ever managed to find. Even the gods who dislike him
 
 ### The symbol
 
-The blackened leaf within a ring of pale mushrooms is decay drawn as a
-cycle rather than as a stop: the leaf is what has finished, the ring is
-what grows from it, and together they hold that the end of a thing feeds
-the next. The leaf is drawn whole rather than crumbling and the ring closed
-fully around it rather than merely bordering it, so that nothing in the
-figure has yet finished coming apart.
+The holy symbol of Neythros is a blackened leaf resting within a ring of pale mushrooms, the leaf whole rather than crumbling, the ring closed fully around it rather than merely bordering it.
+
+The blackened leaf represents an ending taken plainly — not a wound, not a punishment, simply a thing that has finished being what it was. The ring of mushrooms represents what that ending makes possible rather than what it destroys: growth that could not have taken root while the leaf still lived, drawing on exactly what the leaf can no longer use. The unbroken circle represents Neythros's central claim, that decay does not interrupt the Cosmic Order from outside it. It is the Cosmic Order, completing a turn.
 
 ### Worship
 
-His worship is gravekeeping and tending: gravekeepers regard him as their
-patron, farmers invoke him when returning spent crops to the earth, and
-physicians pray to him to better understand the diseases they seek to
-cure. Among his clergy the central teaching is simple: that which never
-dies can never truly live.
-
-His temples are rarely raised apart from the ground they stand on: most are
-gardens before they are shrines, planted directly over consecrated
-grave-soil, so that priesthood and produce are never permitted to pretend
-they draw from different sources. His offering is the body returned rather
-than kept, and Mystrielle's Passage is said first, since a thing that is
-remembered can be let go.
-
+Their heresy, such as it is, is one of emphasis. They do not dispute the Claimgates. They hold that the Houses misread what makes a mortal life matter: that a mortal is defined less by which god claims the soul than by the cycle of birth, authority, and death that binds each generation to the next. Orthodox clergy of every House condemn the idea. It survives anyway, because it concerns the three things every mortal shares. Scholars of the later Houses observe that each of the three overlaps with a god the Loom made afterward — Elowen with Tessara and Lysara, Valthor with Caedron, Nekyra with Neythros and Mystrielle — and hold the Lost Household to be the older, rougher hands of work that those gods refined.
 ## Kesrin
 tier: Equilibrant
 house: Oikos Aureate
@@ -1459,39 +907,21 @@ Weave's own inheritance.
 
 ### Theology
 
-Kesrin's doctrine is that not every outcome answers to worth or to will,
-and that a life can be altered by something neither earned nor deserved.
-He speaks for what answers to nothing at all — not worth, not virtue, not
-law, not even the Weave's own inheritance — and he manifested in the
-unsettled wake of Azyrra's Eyes.
+Kesrin, god of Luck, Fortune, and Reversal, was mentored by Obscyra — or so the record says, and so it will go on saying for as long as her secret holds. His symbol, a coin split evenly into light and shadow and caught forever mid-spin, is the one holy image in the pantheon deliberately built never to resolve. Casters who have tried to freeze it at either face report that the mold always cracks along the seam between the halves, though none has ever explained why.
 
-His theology is the pantheon's one doctrine of reversal, and it is
-deliberately unresolved. His coin is caught mid-spin with neither face
-shown, and Aureate theologians have never ruled on whether luck is a thing
-that happens or a thing that is noticed; Kesrin, they say, would find the
-question funny and would not answer it.
+Kesrin manifested in the long, unsettled wake left by Azyrra's Eyes, where Chaos and the raw Weave still surface without warning and without regard for who happens to be standing there when they do. No god before him had ever spoken plainly for the mortal experience of an outcome that answers to nothing at all — not worth, not virtue, not law, not even the Weave's own inheritance. By then, every House beneath the Primes had found some way to insist that what befalls a mortal reflects what that mortal is. Kesrin exists because the Loom judged that insistence, however useful to those who governed by it, to be a lie told often enough to be believed.
 
 ### The symbol
 
-The coin split evenly into light and shadow and caught mid-spin is the only
-holy image in the pantheon built never to resolve: both faces are true
-and neither is shown. A coin at rest has landed on something, and a coin
-that has landed can be read; this one cannot, and its refusal to land is
-the doctrine.
+The holy symbol of Kesrin is a coin split evenly into light and shadow, caught at the precise midpoint of a spin so that neither face is ever shown.
+
+The light half represents fortune granted; the shadow half represents fortune withheld — and Kesrin's doctrine insists the coin, once thrown, no longer answers to the hand that threw it, nor to any virtue that hand might claim on its behalf. The perpetual midpoint of the spin represents an outcome that belongs to no one until the instant it lands, at which point the god himself claims no further authority over what has already fallen. No caster has ever successfully rendered the coin at rest; every attempt is said to crack along the seam between the two halves, as though the symbol itself refuses the very idea of a decided outcome.
 
 ### Worship
 
-His worship is the keeping of a gamble honestly: the dice are thrown, the
-coin is spun, and the outcome is accepted aloud rather than argued with.
-The record preserves no liturgy of his, and Aureate priests who keep his
-coin do so without a rite, which his cult takes as correct: a liturgy for
-luck would be bad luck.
+His doctrine keeps no cruelty and no comfort in reserve. Fortune, in Kesrin's theology, is not a reward withheld from the unworthy, nor a trial sent to the deserving. It simply falls, the way weather falls, indifferent to the field it lands on. His domain of Reversal governs the turn itself: the fortune that becomes ruin and the ruin that becomes fortune, both without the courtesy of warning. Kesrin does not require his faithful to be virtuous before he blesses them, and he does not require them to have earned their ruin before he permits it. He asks only that they recognize the coin, once thrown, belongs to no hand any longer — least of all his own.
 
-The offering made to him is a stake given up without complaint, and
-nothing is ever given to him in the hope of a return: Aureate doctrine
-holds that a gift to Kesrin with a price on it is a gift to someone else.
-He is invoked at the start of any venture where skill is not enough.
-
+Court gossip has never quite settled on what to call the two of them, and both plainly enjoy that more than either has ever admitted to settling it themselves. Whatever the arrangement is, it began the same day her tutelage did, and it has never once been formally acknowledged, corrected, or brought to any conclusion — the one mentorship among the Equilibrants that quietly declined to end. Among his faithful, gamblers keep a saying that owes as much to her as to him: The house always wins, except when it doesn't, and no one has ever agreed on which house he means.
 ## Tenyros
 tier: Equilibrant
 house: Oikos Aureate
@@ -1512,41 +942,23 @@ never formally discharged.
 
 ### Theology
 
-Tenyros's doctrine is that devotion is not extinguished by the removal of
-its object, and that a vow can outlast the one it was made to. He
-manifested during the Long Stewardship in answer to a wound the Court
-believed already closed, and he holds that a loyalty with nowhere to go
-does not disappear — it waits.
+Tenyros, god of Orphaned Devotion, Vows Outlived, and the Unclaimed Faithful, was mentored by Obscyra, manifesting during the Long Stewardship in answer to a wound the Court believed already closed. When Azharek fell, the Zheradim lost the sovereigns who had fashioned them, the Dominari lost the war that had given them purpose, and the Avesari carried a curse for the very choice that had helped end it. Three peoples orphaned by a single judgment, with nowhere sanctioned to place what remained of their devotion — and devotion left standing with nowhere to go, Aureate theologians observe, does not simply dissipate. It curdles back toward whatever it was first shaped to serve. Tenyros was recorded as the Loom's answer to that specific imbalance: a legitimate god for a people whose god had
 
-His theology is the pantheon's only one about an obligation that has not
-been discharged on either side. When Azharek fell, three peoples were
-orphaned by a single judgment, and Tenyros holds that the judgment did
-not cancel what those peoples owed; it only removed the one who was owed.
+Tenyros wants a throne. He has watched two mortal-born brothers passed over their own father to head Kratistos, watched Obscyra herself sit a Kyria's seat only to have it taken back within a season as a debt kept warm rather than a crown truly given, and concluded, correctly by every precedent the Court has itself established, that sovereignty in this pantheon is handed to whoever proves most useful rather than to whoever is born owed it. His calculation is patient rather than urgent: Azharek remains bound, not erased, remembered by the whole of the Cosmic Order rather than cut from it — a distinction Tenyros alone among the living gods appears to have understood as a weakness rather than a mercy. Should the Seal ever weaken, the Watch ever falter, or another conspiracy prove as patient
 
 ### The symbol
 
-The unspent coin laid upon closed eyes is a payment kept rather than made:
-the coin is what is owed, the closed eyes are the one no longer there to
-receive it, and the figure holds that an obligation is not ended by the
-death of the one it was made to. The coin is unspent, and that is the
-whole of the claim.
+The holy symbol of Tenyros is a single unspent coin laid flat upon a pair of closed eyes, the coin never shown mid-transaction, the eyes never shown open.
+
+The closed eyes represent a devotion whose object can no longer see it received — a prayer that continues to be offered though the one it was built for cannot answer it, will not answer it, or, as Tenyros's own faithful are careful never to specify which, simply has not answered it yet. The unspent coin represents the vow itself, kept rather than paid: an obligation carried forward against a debt that has never been formally discharged, either by restoration or by release. That the coin is never rendered mid-transaction, always resting rather than exchanged, represents Tenyros's central and carefully worded teaching — that a vow does not require its object's awareness to remain valid, only the discipline of the one who continues to keep it.
 
 ### Worship
 
-Zheradim household shrines under his patronage keep a single coin unspent
-in a small dish beside the hearth, replaced only when it is tarnished
-beyond recognition and never once spent, whatever the household's need;
-his clergy call the practice keeping faith with what is owed and decline,
-when pressed, to say to whom.
+His symbol, an unspent coin laid upon closed eyes, is read plainly by his faithful as a vow outlasting the one who is owed it — payment kept rather than spent, on behalf of an obligation never formally discharged. Kairon himself is on record regarding the Zheradim's condition as an unresolved theological question, and several Aureate theologians cite Tenyros's ministry among the orphaned faithful as proof that the Fifth Act is still, generations later, quietly completing its work.
 
-The Tally Unclosed is kept in a Zheradim shrine no Aureate priest has
-ever catalogued, recording not names but debts — every household,
-bloodline and old oath still reckoned owed to a power the ledger never
-names outright — and it has never once been closed. His ministry is
-pastoral: he tends Zheradim household shrines, tracks which Avesari
-bloodlines are drifting back toward the old symbols, and reports what he
-calls trends in orphaned worship to the goddess who trained him.
+What the record does not carry, because no one at Court besides Obscyra has ever known to look for it: Kairon's own judgment against Azharek left the Tyrant's memory intact rather than severed, unlike Aevysera's, since unweaving what an entire war had already written into Astraia's history would have meant unweaving the Satyrim's founding grief, the Watch, and the Avesari's curse alongside it. Tenyros's domain sits directly upon that surviving trace. He does not pray into the Abyss and receive an answer — no prayer sent into the wound has ever been known to return, and his own theologians would say as much without blinking. He receives, and has spent longer than any theologian suspects learning to read as direction, what the Cosmic Order still remembers of the god his own worshippers were
 
+Officially, his ministry is pastoral: he tends Zheradim household shrines, tracks which Avesari bloodlines are drifting back toward the old symbols, and reports what he calls trends in orphaned worship to the goddess who trained him. Unofficially, this is precisely how a channel built to keep the orphaned faithful from worshipping Azharek becomes, in the same motion, a channel between the orphaned faithful and Azharek. The Court solved for containment. It never solved for capture.
 ## Aurevia
 tier: Equilibrant
 house: Oikos Aureate
@@ -1568,46 +980,24 @@ theologians call her the student who surpassed her teacher.
 
 ### Theology
 
-Aurevia's doctrine is that a war is decided before the armies meet, and
-that the part of war which is not visible is the part that governs it. She
-governs the hidden war of scouts, spies, couriers, strategists, bodyguards
-and healers, and her claim is that Varek commands the field while she
-decides where the field will be.
+Aurevia, goddess of War-craft, Espionage, and Field Medicine, is the manifestation of a gap older doctrines of war left unaddressed: the countless acts that determine victory before armies ever meet. Where Varek governs the visible battlefield, Aurevia governs the hidden war of scouts, spies, couriers, strategists, bodyguards, and healers. Her symbol, the veiled sword, represents a power whose effectiveness requires neither recognition nor witness.
 
-Her theology is the pantheon's correction of an older doctrine of war, and
-she is its manifestation: a gap left unaddressed rather than a domain
-newly invented. Her veiled sword is a power whose effectiveness requires
-neither recognition nor witness, which is to say that the decisive acts in
-a war are the ones no one will ever name.
+Aurevia is rendered lean and unornamented, built for movement rather than display, in grey and dust-brown that reads as plain cloth from any distance greater than arm's reach — Aureate artisans render her this way deliberately, since a goddess whose entire doctrine concerns being overlooked gains nothing from a casting that draws the eye. Her hair is kept short or bound tight against the skull, out of the same practical discipline that shapes everything else about her. She carries the veiled sword of her holy symbol at one hip, wound in dark cloth exactly as her Hands are taught to wind their own, and a small satchel of herb and bandage-cloth slung opposite it — the two halves of her domain worn on the same body, with neither given precedence over the other. Her face, in every sanctioned
 
 ### The symbol
 
-The veiled sword is power drawn as a thing that works unseen: the sword is
-the force, the veil is the withholding of its recognition, and the two
-hold that a blade which must be seen to be feared has not been used well.
-The cloth is wound the length of hilt and guard, so the weapon's shape is
-obscured without its edge ever being put out of reach.
+The holy symbol of Aurevia is a veiled sword: a blade sheathed not in a scabbard but in a length of dark cloth wound the length of hilt and guard, obscuring the weapon's shape without ever placing its edge out of reach.
+
+The veil represents concealment as the discipline itself — Aurevia's doctrine holds no interest in a blade that announces itself before it is needed. That the cloth never fully hides the blade's outline, only its detail, represents a threat felt rather than seen, present in rooms her Hands have stood in without once being counted among the room's dangers. The edge beneath, kept honed regardless of how long it goes undrawn, represents the readiness her Third Martial Virtue demands: a weapon does not dull simply because it waits.
 
 ### Worship
 
-Her clergy teach two related doctrines: to the public, the Doctrine of the
-Willing Hand, which frames obedience, discipline and selfless service as
-the path to excellence; within the deeper mysteries, the Doctrine of
-Absolute Instrumentality, which holds that the servant exists not as an
-independent moral actor but as a tool whose purpose is determined by the
-hand that wields it.
+Aurevia's clergy teach two related doctrines. To the public they present the Doctrine of the Willing Hand, which frames obedience, discipline, and selfless service as the path to excellence. Within the deeper mysteries of the faith lies the Doctrine of Absolute Instrumentality, which teaches that the servant exists not as an independent moral actor but as a tool whose purpose is determined by the hand that wields it. This distinction defines the central theological divide between Aurevia and the more relational forms of submission found elsewhere in the Loom.
 
-The First Veil is kept at the Sealed House rather than displayed in any
-Aureate temple, and postulants are shown it exactly once, on the eve of
-their own Anakalypteria, and told nothing else about it. Aphanai are
-acquired rather than wed, tithed or purchased before the rite that tells
-them what they are, and the acquisition is where her theology is
-performed rather than explained.
+Self-Correction & Fractures: Solara and Aureate utilize external or internal correctives (e.g., Solaya's restoration of illegitimate bonds, Thaldrin's valuation of labor). Kratistos relies on narrative contradictions, such as the Veridai choosing Varek's earned honor over Arkanor's inherited title. Timē kai Phylax has produced no corrective of its own; its critics note this is the point most often raised against it, and its faithful reply that a doctrine only two decades old has simply not yet had time to be tested by one.
 
 <!-- Lost Household -->
-
 <!-- Lost Household -->
-
 ## Elowen
 title: Lady of Blossoming
 tier: Lost Household
@@ -1625,39 +1015,15 @@ orchard bough or a bare branch tied with cord.
 
 ### Theology
 
-Elowen's doctrine is one chain: every blossom is a promise, every child a
-seed, and every seed a future. She governs beginnings — the spring, the
-orchard, the field, the courtship, the pregnancy — and the renewal that
-follows every ending; she is not motherhood in Lysara's sense nor harvest
-in Tessara's, since she governs the becoming, the moment before a thing is
-what it will be.
-
-Her theology is the pantheon's smallest and most easily overlooked, and no
-Great House has ever kept a goddess of beginnings. She holds no House,
-keeps no office, and is invoked by ordinary households rather than by
-courts, which her faithful take as proof of her doctrine rather than as
-an insult to it.
+Elowen, Lady of Blossoming, governs beginnings: the spring, the orchard, the field, the courtship, the pregnancy, and the renewal that follows every ending. Her teaching is a single chain: every blossom is a promise, every child is a seed, and every seed is a future. She is not a goddess of motherhood in Lysara’s sense, nor of the harvest in Tessara’s. She governs the becoming, the moment before a thing is what it will be.
 
 ### The symbol
 
-Her symbol is not carved but tied: an orchard bough or a bare branch bound
-with cord, taken from a tree that is still growing and tied with something
-a household already had. A branch with no blossom on it is the more
-honest figure, since a goddess of beginnings must be worshiped before
-there is anything to show for it.
+The codex gives her no holy symbol, and the Lost Household hold no relic of office; her shrines are an orchard bough or a bare branch tied with cord.
 
 ### Worship
 
-Her shrines are an orchard bough or a bare branch tied with cord, and no
-Great House has ever kept a goddess of beginnings, so her worship is
-rural and domestic: rural populations keep her closest, and a household
-keeps her by noticing beginnings rather than by keeping a calendar.
-
-She hears a mother's prayer without asking whose mother she is, and her
-teaching is a single chain — every blossom a promise, every child a seed,
-every seed a future. The offering made to her is a seed kept back from
-a harvest and planted where it was not planned to grow.
-
+No Great House has ever kept a goddess of beginnings, and rural populations keep her closest. She has no quarrel with the mortal polities and no interest in their law, and she hears a mother’s prayer without asking whose mother she is.
 ## Valthor
 title: Lord of Lineage
 tier: Lost Household
@@ -1674,37 +1040,15 @@ and of the household head who answers to those he keeps.
 
 ### Theology
 
-Valthor's doctrine is that a man owes something to those under his
-authority and something else to the household's future, and that the debt
-is neither sovereignty nor domination. He holds that a king may rule a
-kingdom but a father rules a future, and that the difference between the
-two is the whole of his theology.
-
-He is the patron of founders, of fathers and of the household head who
-answers to those he keeps, and his theology is deliberately lesser than
-Arkanor's and older than Caedron's. He holds that an authority which
-owes nothing to those under it has stopped being authority and become
-ownership, and that ownership is not a relation he recognizes.
+Valthor, Lord of Lineage, governs what a man owes to those under his authority and what a household owes to its own future — not sovereignty, which is Arkanor’s, nor domination, which was Azharek’s. His older and lesser teaching binds the man to the household’s future and asks of him a debt rather than a throne: a king may rule a kingdom, but a father rules a future.
 
 ### The symbol
 
-He is given no holy symbol in the record, and the omission is doctrine as
-much as accident: a god of lineage is remembered in a name carried rather
-than in an object lifted. Where his cult makes an image it makes a hand,
-and the hand is held out rather than raised.
+The codex gives him no holy symbol, and the Lost Household hold no relic of office.
 
 ### Worship
 
-His worship is domestic and unwritten: his old priests taught a single
-line, that a king may rule a kingdom and a father rules a future, and a
-household keeps him by naming a child after someone it has lost.
-
-His offering is a promise made to someone not yet born: a debt undertaken
-on behalf of a household's future, recorded in a name rather than in a
-ledger. He is invoked by founders at the start of a venture that must
-outlast them, and his shrine is a name spoken in a house rather than an
-object kept in one.
-
+He is patron of founders, of fathers, and of the household head who answers to those he keeps.
 ## Nekyra
 title: Lady of the Last Bloom
 tier: Lost Household
@@ -1721,42 +1065,18 @@ correction and judgment, she restores its meaning.
 
 ### Theology
 
-Nekyra's doctrine is that an ending can be beautiful, and that this is not
-consolation but a claim about what an ending is. She governs the final
-season of a thing — not death as punishment, decay or disease, which are
-Neythros's, nor Passage, which is Mystrielle's — and she teaches why
-death must be beautiful rather than merely necessary.
-
-Her theology restores what the established faiths reduce. Where they reduce
-death to administration, passage, correction and judgment, she restores
-its meaning, and her old priests said the whole of it plainly: Neythros
-tends what dies, and Nekyra teaches why death must be beautiful.
+Nekyra, Lady of the Last Bloom, governs the final season of a thing: not death as punishment, decay or disease, which are Neythros’s, nor Passage, which is Mystrielle’s. She teaches why an ending can be beautiful, and her old priests said it plainly: Neythros tends what dies; Nekyra teaches why death must be beautiful.
 
 ### The symbol
 
-The last bloom is a holy image that is a flower at its end rather than
-at its height, and the choice is the doctrine. A bloom
-is not less beautiful for being the last one, and her faithful say the
-figure is not a comfort offered at a grave but an argument made there.
+The codex gives her no holy symbol, and the Lost Household hold no relic of office.
 
 ### Worship
 
-Her worship happens at bedsides rather than in temples, and her old
-priests are the ones who stay after the others have gone. Her faithful
-hold that the established faiths reduce death to administration,
-passage, correction and judgment, and that she restores its meaning; no
-Great House has ever kept her, which her cult treats as proof of her
-claim.
-
-Her offering is a thing finished properly rather than a thing given up — a
-work completed, a letter sent, a room left in order. She is invoked by
-those who are dying and by those sitting with them, and her cult holds
-that both are her faithful and neither is above the other.
+Her faithful hold that the established faiths reduce death to administration, passage, correction and judgment, and that she restores its meaning. Mortals who have written of her as an Elder or as a process of the Loom have confused her with Serayne.
 
 <!-- Secondborn -->
-
 <!-- Secondborn -->
-
 ## Caedron
 title: Lord of Stewardship
 tier: Secondborn
@@ -1778,43 +1098,19 @@ the household's property rather than as persons with rights or consent.
 
 ### Theology
 
-Caedron's doctrine is that authority is a duty held rather than a right
-owned, and that ornament means nothing a man's conduct has not first
-earned. He inherited his father's belief in absolute authority and never
-questioned that power belongs entirely to the head of a household; under
-his law a family's members are held as the household's property rather
-than as persons with rights or consent.
+Caedron is built broad and settled rather than towering — a mature, weathered god who wears the plain regalia of an office-holder rather than the ornament of a king, because Kratistan doctrine, as he has rewritten it, no longer trusts ornament to mean anything a man's conduct does not first earn. Where Arkanor wore the lion's laurel to be recognized on sight, Caedron wears almost nothing that would distinguish him from any senior steward of any well-run household — a plain iron ring, a traveling cloak more often dusty than clean, hands calloused in a manner no god strictly requires. This is not humility performed for an audience. It is the entire argument of his theology made visible: that a ruler's claim on those beneath him is proven by the burden he visibly carries, not asserted by the
 
-His theology is Kratistan doctrine as he rewrote it, and it is the
-pantheon's coldest. He holds that a household head who must be loved has
-already lost the household, and that a law which depends on consent has
-handed the decision to the ones who should obey it; his Despoina holds
-her seat by his grant rather than by right.
+Caedron inherited his father's belief in absolute authority and never questioned the Kratistan principle that power belongs entirely to the head of a household. Under his law, family members are treated as property of the household rather than independent individuals with rights or consent. A wife is transferred through a bride-price transaction and may be commanded, pledged, or sold if doing so serves the household's needs. Sons are subject to the same principle: they can be pledged into service, stripped of status, or sold to settle debts.
 
 ### The symbol
 
-The hand cupped beneath an unlit lamp is stewardship drawn as
-responsibility without display: the hand is what bears the weight, the
-lamp is the household, and the lamp is unlit because a steward does not
-supply the light — he keeps it from going out. The fingers are spread to
-catch it should it fall rather than closed around it to hold it up, and the
-figure is deliberately plain.
+The holy symbol of Caedron is a hand cupped beneath an unlit lamp, the fingers spread to catch it should it fall rather than closed around it to hold it up.
+
+The unlit lamp represents a burden not yet proven — a household, a province, an office not yet tested by the hour that will decide whether it was well kept. The cupped hand beneath it, rather than around it, represents Caedron's central doctrine: that a steward's task is to catch what he did not light and cannot fully control, not to seize it and claim its flame as his own doing. The gap between palm and lamp, never quite closed in any sanctioned casting, represents the trust the office requires — a steward who closed his hand around the lamp would only prove he had stopped trusting it to stand on its own.
 
 ### Worship
 
-Kratistan worship of Caedron is administrative and exact: his priests keep
-the Steward's Ledger in the central hall of the re-founded Oikos
-Kratistos, a plain bound book whose pages record every household,
-province and office that has prayed to him for the strength to keep
-functioning through an absent lord's difficulties. The ledger is never
-closed, and priests who have tried to total its final sum report only
-that the number changes whenever no one is looking directly at the page.
-
-His offering is a duty performed and entered in the household's record.
-Kratistan doctrine holds that no prayer of his asks for rights, since a
-member of a household who claims rights has claimed to be outside it,
-and Caedron does not recognize anyone outside.
-
+Kratistan households under Caedron’s reformed doctrine keep an actual unlit lamp in the seat of household authority — the family hearth, the magistrate’s bench, the steward’s hall — lit only at the hour it is needed and otherwise left dark, on the theory that a lamp burning for show has already forgotten what it was kept for.
 ## Valric
 title: Lord of Fellowship
 tier: Secondborn
@@ -1836,42 +1132,17 @@ companies and guilds.
 
 ### Theology
 
-Valric's doctrine is that a man's worth cannot be measured while he
-stands alone, and that fellowship is not a comfort added to a life but the
-condition of its being worth anything. Where Caedron's loyalty runs
-downward, from a lord to those he keeps, Valric's runs sideways — to the
-men who stand beside him, with nothing above or beneath the bond
-between them.
-
-His theology is the warmest in Kratistan doctrine, and it is
-deliberately without a hierarchy. He holds that a company which must be
-commanded is not a company but a following, and that a brotherhood
-imposed from above has already stopped being a brotherhood.
+Valric is warmer and more approachable in bearing than his twin, quicker to laugh, rarely still, and almost never rendered alone in temple art — companions crowd every portrait of him, a compositional rule Kratistan artisans observe as strictly as any formal doctrine. He shares Caedron's dark hair but wears it looser, and his eyes carry more of Arkanor's old warmth than his brother's do, though tempered by something their father's gaze never had to learn. He dresses practically, close to a soldier's kit even at rest, and keeps two crossed spears — his holy symbol made personal effect — slung across his back more often than any weapon a Kratistan lord would strictly need indoors. His demeanor is easy, quick to include a stranger in a circle already closed, and visibly uncomfortable
 
 ### The symbol
 
-Two crossed spears bound at the haft by a single cord is fellowship
-drawn as an equal binding: neither spear is above the other, the crossing
-is the meeting, and the cord holds them without ranking them. One cord
-rather than two, because two bonds would be two obligations and his is one.
+The holy symbol of Valric is two crossed spears bound at the haft by a single cord, neither spear resting above the other in any sanctioned casting.
+
+Military companies under his patronage bind two spears with plain rope rather than ornamented cord at the founding of any new company, and the rope is never replaced for the life of that unit, however worn it becomes — a fraying cord is read as evidence of use, not neglect.
 
 ### Worship
 
-Kratistan worship of Valric is a gathering rather than a rite:
-Kratistan priests have never found reason to complicate his single
-teaching, that no man stands alone, and his shrine is a table where
-everyone sits at the same height, with no seat raised. Temple art crowds
-companions into every portrait of him, and Kratistan artisans consider a
-solitary rendering a kind of doctrinal error.
-
-The First Binding is the original cord said to have bound the first two
-spears he himself crossed, kept coiled rather than displayed in the
-war-halls of his oldest companies; soldiers who carry a fragment of it
-into battle report, without exception, that they were never once alone in
-the moment they most expected to be. His offering is a share of what a
-man has, given to the men he stands beside, in the open rather than in
-private.
-
+Where Caedron carries himself like a man who has never stopped working, Valric is warmer, quicker to laugh, and rarely depicted alone — temple art shows him seated among companions as often as it shows him standing apart, and Kratistan artisans consider a solitary rendering of Valric to be a kind of doctrinal error, since his entire theology denies that a man's worth can be measured while he stands by himself.
 ## Kaelor
 title: Lord of Resolve
 tier: Secondborn
@@ -1894,43 +1165,21 @@ wound rather than merely endure it unchanged.
 
 ### Theology
 
-Kaelor's doctrine is that resolve is not the refusal to yield but the
-decision to keep standing after the reason to stand has gone. He holds
-that survival is a discipline rather than a fortune, and that defiance is
-what a man does when nothing he does will be enough; his is the
-pantheon's plainest answer to why anyone continues.
+Kaelor was begotten by Ravak and Azyrra before her descent into Astraia and the Sundering that followed it — conceived in the same years that produced Obscyra, but never manifested into full godhood until centuries after his mother's silencing, when Astraia's need for him had grown large enough for the Loom to draw him fully into being. Theologians differ on whether this delay was the Loom's choice or Ravak's own — Wrath is not a domain known for haste, and some hold that Ravak withheld his second child deliberately, unwilling to bring another god into a household his wife's tyranny and binding had already half-ruined. Kaelor himself has never settled the question, and gives every appearance of a god who considers it beneath his own domain to care.
 
-His theology is late in every sense. Begotten in the same years as
-Obscyra, he did not manifest into full godhood until centuries after his
-mother's silencing, when Astraia's need for him had grown large enough
-for the Loom to draw him fully into being; theologians differ on whether
-the delay was the Loom's choice or Ravak's own, since Wrath is not a
-domain known for haste.
+Kaelor she affords the respect owed an heir, and nothing beyond it. She has never disputed his office. She has been recorded questioning his fitness for it exactly once, to a priest who repeated the remark precisely because he had not expected her to make it so plainly: that a prince of Aureate who loves his wife rather than governing her — who left Lysara entirely her own, ungoverned and unclaimed, and calls the arrangement a marriage rather than an unfinished correction — has mistaken Solara's softness for something worth preserving rather than something owed to a firmer hand. Kaelor, informed of the remark, is said to have observed only that his sister has never once been wrong about anything she was told to be right about, which every theologian at Court has since agreed is not, on
 
 ### The symbol
 
-The cracked shield that has never been replaced is resolve drawn as
-damage kept: the shield is what a man stands behind, the crack is what
-got through, and the fact that it was not replaced is the whole claim.
-A new shield would be a different theology; this one keeps the mark of
-the blow that was survived.
+The holy symbol of Kaelor is a cracked shield that has never been replaced, the crack rendered as a single unhealed line rather than a shattering.
+
+The shield represents defense that has already failed once and continued to serve regardless — Kaelor's doctrine holds no interest in shields that have never been struck. The crack running through it, never repaired in any sanctioned casting, represents the wound that endurance does not erase, only carries forward. That the shield is never shown replaced, only ever cracked and still raised, represents his central teaching in its purest form: survival is not the absence of the wound. It is standing again with the wound still in you.
 
 ### Worship
 
-His worship is kept by common folk rather than by courts: he is invoked
-when crops fail, when loved ones die, when kingdoms fall, and when
-winters grow harsher than any harvest can answer, and his teaching is
-two sentences long — stand, then stand again. No Kratistan priest has
-ever felt the need to lengthen it.
+He is scarred rather than beautiful, weathered rather than crowned, and temple art depicts him standing after battle rather than winning it — bloodied, upright, and plainly still counting the cost, rather than triumphant. Ravak gave him the will to keep fighting past the point most gods would call the fight decided. Azyrra, whatever the Court's sentence forbids her to teach directly, gave him — through whatever channel Obscyra alone fully understands — the capacity to adapt to a wound rather than simply endure it unchanged. Together, deliberately or not, they produced the god who refuses to break.
 
-Temple smiths forging his symbol strike the crack into the metal
-themselves, deliberately, at the moment of casting, since no shield of
-his has ever been made whole and then asked to break naturally. The
-Unmended Shield is the actual first shield he is said to have raised,
-carried since through every age without once being reforged, and common
-folk who touch it in his temples during hardship report no vision and no
-comfort beyond the plain fact of the crack still holding.
-
+His domain is not healing. It is not rescue. It is endurance, plainly stated, and he is invoked when crops fail, when loved ones die, when kingdoms fall, and when winters grow harsher than any harvest can answer. His teaching is two sentences long and no Kratistan priest has ever felt the need to lengthen it: Stand. Then stand again. This household — Ravak and Azyrra's, the most unstable of the Elder pairings by any honest account, one Elder wrathful and unrepentant, one Consort chained and silenced since before her son ever drew breath as a god — needed, more than any other in the pantheon, an answer to suffering that did not depend on either parent's continued presence to hold. Kaelor is that answer. He is, by a wide and unembarrassed margin, one of the most popular gods among common
 ## Caldros
 title: Lord of Vigilance
 tier: Secondborn
@@ -1952,42 +1201,19 @@ producing not a conqueror but the labor that keeps both possible.
 
 ### Theology
 
-Caldros's doctrine is that vigilance is the labor which keeps both
-safety and freedom possible, and that it is not a virtue but a duty
-performed without interruption. He was born to Azrakel and Endara in the
-long years after the Abduction, and Golden House theologians are exact
-about the sequence because the sequence is the whole of it.
+Caldros was born to Azrakel and Endara in the long years after the Abduction — not before it, and not incidentally after it. Golden House theologians are exact about the sequence because the sequence is the entire point: Serayne was taken from her father's own halls while Endara pleaded and every Elder capable of stopping it moved too slowly to do so, and no child born afterward to that household has ever been permitted to forget what his birth was meant to answer. Where Serayne became beauty inseparable from submission and was lost to it, Caldros became the vigilance that ensures no second daughter, no second hall, and no second unwatched threshold is ever left the way Azrakel's was left the night Azharek came for it.
 
-He holds that no child born afterward to that household may forget what
-its birth was meant to answer, and that where Serayne became beauty
-inseparable from submission and was lost to it, he became the
-vigilance that ensures no second daughter is taken. He is not a
-conqueror; he is the labor that makes conquest unnecessary.
+Caldros is immaculately ordered in every rendering — armor polished past the point vanity would require, cloak arranged with a precision that borders on the geometric, and never once depicted relaxed, seated informally, or caught mid-motion. He shares his father Azrakel's flat, unreflective grey eyes and close-cropped dark hair, though his frame runs leaner, built for standing a post rather than bearing structural load. He keeps one hand resting habitually near whatever threshold, gate, or doorway happens to be nearest him, an inherited gesture temple scholars trace directly to his father's own habit of confirming, by touch, that the structure beneath him is holding. His demeanor is calm, watchful, and faintly humorless — Aureate doctrine holds this to be entirely correct, and no
 
 ### The symbol
 
-The unblinking eye within a closed gate is vigilance drawn as attention
-that never rests: the gate is what is guarded, the eye is the guarding,
-and the gate is closed because a guardian who must be seen to be watching
-has already failed. The eye does not blink, and the refusal to blink is
-the doctrine.
+The holy symbol of Caldros is an unblinking eye set within a closed gate, the eye rendered open in every casting regardless of hour, season, or the temple's own hours of rest.
+
+The closed gate represents the threshold that must not be crossed without leave — Order's boundary, inherited whole from his father Azrakel, applied now to a single doorway rather than to the architecture of existence itself. The unblinking eye set within it represents the vigilance that gate requires to mean anything: a gate closed and unwatched is not security, in Caldros's doctrine, but merely an invitation delayed. That the eye is never shown closed, in any hour or any casting, represents the specific wound his birth was meant to answer — a threshold once left unwatched, in his own family's history, at exactly the hour it mattered most.
 
 ### Worship
 
-His worship is the keeping of a watch: a watch is handed over formally
-rather than simply ended, and his shrines are gates, thresholds and the
-tops of walls. The Sleepless Lamp burns without oil or fuel at the
-threshold of Oikos Aureate's inner court, said to have been lit the night
-Caldros first took up his post and never once extinguished since, even
-by gods who have tried.
-
-Golden House doctrine holds that the lamp will go dark only on the night
-a threshold under his watch is finally breached, and no priesthood has
-ever wished to test the claim. His offering is a night's sleep given up,
-offered by standing where one would rather not stand, and no prayer to
-him asks that nothing happen — a god of vigilance is asked to remain
-awake, and the request for safety is made to someone else.
-
+The compact among the four was struck privately before it was ever brought to Court: Varek and Caldros formalized the Dyarchy between them; Zyri and Elaris, already collared and already wed, reaffirmed their bonds under the new House's law, kneeling to accept the title Doulē openly, their collars either reforged or left standing as each Hypatos judged fit. Only once the private compact was settled did the four bring it to the Primal Court — not as a petition, but as a declaration: the House exists, it claims no territory from Solara or Aureate, it offers both alliance and mutual non-interference, and the Veridai and the Watch remain sworn to the whole of the Cosmic Order rather than to the House alone.
 ## Elaris
 title: Lady of Beauty, Love, and Sacred Submission
 tier: Secondborn
@@ -2008,42 +1234,23 @@ binding — which her faithful call the whole of her theology in a single image.
 
 ### Theology
 
-Elaris's doctrine is that beauty is completed by the veil which composes
-it rather than concealed by it, and that what the thread binds was never
-resistant to the binding. She was born into her domain rather than
-mentored into it, and Solaran genealogists once debated whether to count
-her among the Firstborn at all — a debate her cult treats as the proof
-of her theology.
+Elaris is Kairon and Seraphiae's daughter, born to them well after Varek, Zyri, and Lysara had already grown into their own domains and their own households — late enough that Solaran genealogists once debated whether to count her among the Firstborn at all before settling, by long custom rather than formal decree, on treating her birth as its own event rather than an overlooked addition to an already-closed generation. She is not an Equilibrant. She was never mentored into her domain by Seraphiae's tutelage, whatever earlier and incomplete records once claimed; she was born into it, directly, the way her siblings were born into theirs.
 
-She is not an Equilibrant and holds nothing to correct; hers is the
-pantheon's purest case of a domain received rather than chosen. She
-holds that sacred submission is not the surrender of beauty to power but
-the form beauty takes when it is freely given, and that a beauty which
-must be defended was never trusted.
+Elaris is soft-featured and deliberately composed rather than dazzling on first sight, a beauty her faithful describe as built to be approached slowly rather than struck by all at once. She wears fine, pale gauze drawn loosely across the lower half of her face in the manner of her holy symbol's own veiled lily — never fully closed, always liftable, and lifted without exception in the presence of whichever god or mortal she has chosen to fully regard. Her hair is worn long and unbound beneath the veil, and her eyes, the one feature never obscured, are a warm and steady gold that Solaran hymnody insists never once wavers, whatever is asked of her. She dresses in fine, unhurried fabric that trails rather than fits close, cut for stillness rather than motion. Her demeanor is gentle, unshaken,
 
 ### The symbol
 
-The veiled lily bound at the stem by a golden thread holds that the veil
-completes what it covers: the lily is the beauty, the veil is the manner
-of holding it, and the thread is what binds without constraining. The
-stem is bound rather than the bloom, because what is bound is the life of
-the thing and not its appearance.
+The holy symbol of Elaris is a veiled lily bound at the stem by a golden thread, the veil drawn close enough to soften the bloom without ever fully hiding it.
+
+The lily represents beauty as a soul's visible fact rather than mere ornament — a beauty finished, in her doctrine, only once it has found the authority it exists to be seen by. The veil across it represents composure rather than concealment, Grace's own inheritance from her mother Seraphiae turned toward a bond nearer than the divine service Seraphiae's own veil was cut for. The golden thread at the stem, rather than a ribbon or a chain, represents Elaris's most contested doctrinal claim: that what binds the lily was never resistant to the binding to begin with, and gold is used rather than silk or iron precisely because her faithful insist no force was ever required to make the claim true.
 
 ### Worship
 
-She is invoked at betrothals and weddings throughout Oikos Solara, and
-increasingly at the collaring rites the Ashblades perform outside any
-sacrament the Church will bless — a fact the Covenant of the Living Flame
-has stopped pretending not to notice. Her priests teach a single maxim:
-what is compelled may only be held; what is surrendered may be loved,
-and love worth the name is always surrendered first.
+Her symbol — a veiled lily bound at the stem by a golden thread, rather than the two unweighted, equally intertwined rings once mistakenly attributed to her — reads plainly in Solaran doctrine: the lily's beauty is completed by the veil that composes it rather than conceals it, and the thread at its stem is gold rather than thorn or chain, because what it binds was never resistant to the binding in the first place. Elaris's faithful hold that this is the whole of her theology in a single image. Beauty, in her doctrine, is not mere appearance — it is the visible fact of a soul that has found the one authority worth kneeling before. Love is the desire, once that authority is found, never to be released from it. Submission — and Elarian priests use the word without softening it, as her
 
-Her offering is a thing freely bound — a vow of service taken without
-compulsion, a beauty given to a purpose rather than kept for itself. No
-prayer to her asks to be admired; Solaran doctrine holds that a goddess
-of sacred submission is asked for the willingness to be given, and
-admiration is the one request her cult refuses.
+She is invoked at betrothals and weddings throughout Oikos Solara, and increasingly — a fact the Covenant of the Living Flame has stopped pretending not to notice — at the collaring rites the Ashblades perform outside any sacrament the Church will bless. Elaris herself has taken no formal position on the Order's doctrine, which every theologian at Court reads as its own kind of position. Her priests teach a single maxim, revised from the one long wrongly attributed to a gentler and more mutual goddess than she has ever actually been: What is compelled may only be held. What is surrendered may be loved — and love, worth the name, is always surrendered first.
 
+Kairon's love for her exceeds even his love for Lysara, and Court gossip holds that his protectiveness of Elaris is the one subject on which even Truth is said to lose his composure. What that love required of Azrakel before it would permit her marriage is recorded in full below — as is the Second Ruling, decades later, by which the Primal Court held that love no longer sufficient grounds to govern her, and named Caldros her owner in fact as well as in doctrine. Since the Founding of Oikos Timēs kai Phylakēs she is styled Doulē of the Hypatos of Vigilance, and holds no seat in any council, Solaran or otherwise; her own theology of chosen submission, preached for an age before anyone thought to ask whether she meant it entirely, is what her faithful point to when asked whether the change
 ## Isyra
 title: Lady of Belonging, the Hearthkeeper
 tier: Secondborn
@@ -2066,43 +1273,19 @@ what she loves.
 
 ### Theology
 
-Isyra's doctrine is that belonging is not ownership, and that the
-difference is the whole of her theology: she was raised among healers and
-caretakers in a household that had never needed to teach her that love and
-ownership were different things, and she never learned it. Lysara said of
-her that she loves so deeply she becomes part of what she loves, and her
-cult repeats the line as doctrine rather than as praise.
+Isyra was born shortly before the Betrayal of the Veritarch, too young to follow her parents into exile and too young even to understand why Heaven had suddenly divided around her family. When Arkanor and Selanna were cast down into Sah'jarim, the infant goddess remained in Heaven under the protection of the Primal Court.
 
-She holds that a household is a relation rather than a property, and that
-a hearth is a place people are from rather than a place they are kept.
-Left in Heaven under the Primal Court's protection and entrusted at
-Lysara's own request to Oikos Solara, she is the only god raised by
-someone who was not her parent.
+Isyra is rendered with the warm, dark beauty of a sovereign's daughter raised to be looked at and welcomed rather than feared — Selanna's black hair and honey-dark skin, worn long and dressed with none of her mother's old severity, and Arkanor's own striking eyes, amber rather than the flat brown Caedron inherited, lit from within in every sanctioned casting as though a hearth burned permanently behind them. She is styled throughout Kratistan temple art as a princess of the household rather than a ruler of it: a fine gold diadem low across her brow, from which a length of sheer, dark veil falls loose down her back rather than across her face, framing rather than hiding her. Her garments are cut close, layered, and deliberately scant beside her brothers' practical dress — a fitted bodice
 
 ### The symbol
 
-A key suspended within a ring of firelight is belonging drawn as access
-rather than possession: the key is what admits, the ring is the
-household, and the key hangs inside the light rather than being held by
-anyone — a household admits rather than owns. The key is rendered plain
-and unornamented, and the ring is never closed into a fixed circle but
-left as flame caught mid-flicker, in motion rather than settled.
+The holy symbol of Isyra is a key suspended within a ring of firelight, the key rendered plain and unornamented in every sanctioned casting, the ring never closed into a fixed circle but always rendered as flame caught mid-flicker, in motion rather than settled.
+
+Kratistan households under Isyra's patronage keep an actual key hung near the hearth rather than in a locked coffer, and it is considered a small domestic sin, though rarely a spoken one, to let that key go unused long enough to grow cold to the touch. A house that has not opened its door to a stranger within a season is, by old custom in Isyra's calendar, owed a visit from its own priesthood to ask why.
 
 ### Worship
 
-Her shrines are built around functioning hearths rather than altars, and a
-home dedicated to Isyra is expected to keep a place at the table for
-unexpected guests. She is beloved by wives, daughters, innkeepers,
-adopted children, refugees, exiles and all those who have spent time
-without a place they could honestly call their own.
-
-The Hearthkey is the plain iron key said to have hung above the hearth
-of the Solaran household that raised her, carried with her when she
-returned to the re-founded Kratistos and hung now above its own central
-hearth; the ledger kept beneath it records no debts and no accounts, only
-names — every guest, exile and orphaned stranger ever given a place at
-that table — and none has ever been struck from it.
-
+Among common worshippers she is beloved by wives, daughters, innkeepers, adopted children, refugees, exiles, and all those who have spent time without a place they could honestly call their own. Her shrines are often built around functioning hearths rather than altars. A home dedicated to Isyra is expected to keep a place at the table for unexpected guests.
 ## Vaskyra
 title: the Faithful Instrument
 tier: Secondborn
@@ -2125,43 +1308,16 @@ cast.
 
 ### Theology
 
-Vaskyra's doctrine is that obedience is not restraint, since a restrained
-will still has something left to restrain, and that a hand which wants
-what it is told to want has nothing left over. She was not manifested
-to fill an absence but to correct a misreading: Ravak already had a
-daughter in Obscyra and mistook her stillness for the obedience he
-wanted from a daughter.
+Vaskyra was not manifested to fill an absence so much as to correct a misreading. Ravak had a daughter already in Obscyra, and for a long span of centuries he mistook her stillness for the thing he actually wanted from a daughter — composure read, by a father inclined to see what he was looking for, as obedience. It was not. Obscyra's composure has never answered to anyone, least of all him. By the time the difference became impossible for even Ravak to overlook, the want had already fixed itself in him precisely enough that the Loom, which draws Secondborn out of a household's specific and uneven need rather than its general one, answered it exactly. Vaskyra is not Aureate's daughter in the abstract. She is Ravak's correction of Obscyra, made flesh.
 
-Her theology is the pantheon's hardest to defend and its cult does not
-try. Aureate priests who study her hold that this is not restraint —
-a restrained will still has something left to restrain — and that her
-will and Ravak's are the same will, so that what looks like the absence
-of self is a single purpose; her critics answer that a purpose which
-cannot be refused is indistinguishable from no purpose at all, and
-neither side can settle it.
+Vaskyra is rendered, deliberately, as a goddess easy to overlook — not plain in the manner of a mortal who has simply gone unnoticed, but composed with a precision that makes overlooking her feel correct rather than careless. She has her mother's dark hair, worn bound close and unloosened in every sanctioned casting, none of the storm-loose wildness Azyrra's own portraits are known for, and her father's eyes, a banked, dull-ember red that no temple artisan has ever painted at full blaze, because she has never once been recorded requiring it. She dresses in plain, high-necked grey, unornamented beside Isyra's gold or Elaris's fine trailing fabric, cut close and unrestrictive rather than for display. She is not rendered beautiful in the manner the rest of her generation is beautiful, and
 
 ### The symbol
 
-The leash drawn into a fused fist is obedience drawn as two things become
-one: the leash is what is held, the fist is what holds, and the fusion
-is the point — a hand and a leash that can still be told apart have not
-yet finished. Its links are fused into a single unbroken length by heat
-rather than joined by clasp or ring, and nothing in the figure is loose.
+The holy symbol of Vaskyra is a leash drawn taut into the shape of a closed fist, its links fused into a single unbroken length by heat rather than joined by clasp or ring.
+
+The leash represents obedience owed and rendered without gap between the two — Vaskyra's doctrine holds no interest in a leash that must be checked for slack. That it is drawn taut in every casting, never shown loose or coiled at rest, represents a will with nothing held back from the hand that directs it. The closed fist it is drawn into represents the same submission turned outward: the same leash that binds her is the instrument by which she binds others, obedience and violence rendered as a single unbroken action rather than two. The fusing of the links by heat, rather than the fastening common to lesser bindings, represents a correction meant to hold permanently — unlike Endara's cord, which is read by its fraying, Vaskyra's chain is not made to be tested for wear, because Golden
 
 ### Worship
 
-Aureate worship of Vaskyra is Ravak's Hand at work: she holds no formal
-office within Aureate and has never sought one, and Aureate priests who
-study her hold that her will and Ravak's are, in the plainest theological
-sense the Golden House teaches, the same will. She is dispatched most
-often, and most willingly, against women: apostates drifting from their
-households, wives judged to have overreached the terms of their keeping,
-daughters who have taken Serayne's freedom as precedent rather than
-warning.
-
-The Answering Link is kept at the foot of her own shrine rather than
-returned to her mother's chain, and no priest of Aureate has ever
-proposed moving it. Her offering is the thing she was told to want,
-given up without being asked whether she wanted it; she fights close and
-unarmed by preference, and her Weavefire moves through contact rather
-than being cast.
+She has no self standing between her father's word and its execution, and Golden House doctrine does not soften this into anything gentler than it is. Where Kaelor's suffering produced adaptation and Obscyra's composure produced appetite, Ravak and Azyrra's third child produced neither, because there was nothing left over in her making for suffering or appetite to attach to. She wants what she is told to want. She has never been recorded wanting anything else, and Aureate priests who study her hold this is not restraint — a restrained will still has something it is restraining. Vaskyra's will and Ravak's are, in the plainest theological sense the Golden House teaches, the same will, and the doctrine that produced her is stated by her priesthood without any of the qualification Solara's
