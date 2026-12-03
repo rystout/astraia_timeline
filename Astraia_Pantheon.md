@@ -54,16 +54,21 @@ but a silence where a memory should be.
 The four-pointed spiral closes on itself: air, earth, fire and water drawn as
 one line returning to its own start. It is not a diagram of dominion but of
 circulation, each element at once the beginning and the end of the others. It
-is also the only holy image in the pantheon that no longer describes a world,
-since the whole it pictured was unmade.
+no longer describes a world, either, since the whole it pictured was unmade.
 
 ### Worship
 
-There is no worship, and that is the doctrine. No prayer is licensed to her
-and no offering may be made, because her sentence was to go unnamed rather
-than merely bound. The four who remember her keep the silence as the
-sentence: they do not invoke her, they do not teach her, and they have never
-said her name where a god born after her banishment could hear it.
+There is no worship, and that is the doctrine. Prayer does not return from
+the wound, no Oikos keeps her name, and no god born after her banishment
+may be taught that she existed. The First Thread sits at the center of no
+temple because none of the four has ever agreed which of them had the right
+to house it.
+
+What contact remains runs through the wound: Serayne's Oracles, who have
+entered the Abyss's uncertainty where only free beings can go, can be reached
+from and can reach her there. That is not a cult and does not call itself
+one, and the four have never said her name where a god born after her could
+hear it.
 
 <!-- Elder -->
 
@@ -94,11 +99,11 @@ intends, and he holds the strictest position in the pantheon on almost nothing
 being simply true — most of what mortals say is neither lie nor truth but
 approximation, and approximation is a debt paid later.
 
-His court is his argument. The Veridai are not an army under a king but a
-claim made visible: that devotion, properly ordered, is architecture, and that
-obedience freely given will carry more than force can hold. He does not command
-belief; he waits for it and then builds on it, and the waiting is why the
-Primal Court has never hurried and never been taken.
+His court is his argument. The Veridai are his order rather than his
+congregation: a chivalric body sworn to the whole of the Cosmic Order and
+never privatized to a single household, and their Polemarch is Varek. He does
+not command belief; he waits for it and then builds on it, and the waiting is
+why the Primal Court has never hurried and never been taken.
 
 ### The symbol
 
@@ -110,17 +115,19 @@ therefore less an emblem than a test, and the faithful read a question into it
 
 ### Worship
 
-Solaran worship of Kairon is exact and unadorned: no images, no incense and
-no petition phrased as a bargain, since a bargain offered to Truth admits that
-the truth was in doubt. A prayer names the matter plainly, asks what is the
-case, and accepts the answer, and the liturgy has one rule above the rest —
-that nothing be said which might be false.
+Worship of Kairon is exact and unadorned: no petition phrased as a bargain,
+since a bargain offered to Truth admits that the truth was in doubt, and no
+incense, which would suggest the answer can be persuaded. A prayer names the
+matter plainly, asks what is the case, and accepts the answer.
 
-The Veridai serve as his priests and as his evidence, and a Solaran court keeps
-a pillar-lit hall rather than an altar, where testimony is heard instead of
-offered. His feast is kept in silence until noon, and the silence is the
-offering: the faithful hold their tongues for half a day to remember that a
-word cannot be unsaid.
+The ordering of prayer is his own decree. No woman approaches the King or his
+Seneschal directly: her prayers are entrusted to Seraphiae and Sophisra, who
+carry them before the throne on her behalf, while a man stands before Kairon
+himself without intermediary and answers personally for what he asks. His
+priests forge the symbol from gold laid directly over untreated iron, the
+plainness of the base metal left visible beneath it, and Court seals of the
+Radiant House stamp a smaller, unadorned version in plain iron alone,
+reserved for verdicts rather than ceremony.
 
 ## Azrakel
 title: god of Order
@@ -164,15 +171,18 @@ being given a place and nothing is kept by being refused one.
 ### Worship
 
 Aureate worship of Azrakel is architectural: a rite is judged by whether it
-holds, and a prayer is repeated in the same words in the same order, since
-alteration is itself a claim that the shape was wrong. His priests are
-architects, assessors and keepers of boundaries before they are preachers, and
-an Aureate shrine is a room built to be entered in a fixed sequence.
+holds, and the Rite of Golden Binding is the first and highest law of the
+House — that rightful authority possesses the power to bind what falls
+beneath it. His priests are architects and keepers of boundaries before
+they are preachers, and a rite is entered in a fixed sequence, because the
+sequence is the claim.
 
-The Abduction is kept as a fast rather than a festival: on that day no Aureate
-household hears music, and the doors of its halls are left open so that the
-emptiness can be seen. No liturgy explains the fast, and the omission is
-deliberate — the Golden House will not teach a grief it has not finished.
+The Abduction is kept as an absence rather than a festival. The Frame
+Unbroken stands in the Golden House's inner court, an iron lattice salvaged
+from the ruin of his own halls, and no smith has determined what it once
+framed; it is the House's reminder that Order's own house was breached
+once, and only once. No liturgy explains the relic, because the Golden
+House will not teach a grief it has not finished.
 
 ## Aequitus
 title: god of Law
@@ -205,23 +215,27 @@ holds that a law which must be enforced by affection has already failed.
 
 ### The symbol
 
-The scale bearing a single flame is truth weighed rather than truth declared:
-Kairon's flame set in the pan instead of above it, so that fact is the weight
-and not the decoration. One flame is deliberate, because a balance weighing
-two truths would be an argument, and his law is a finding.
+The scale bearing a single flame at its fulcrum is truth weighed rather
+than truth declared: the two pans hang in perfect equilibrium beneath it,
+and the flame sits at the center rather than in either pan, because a
+balance that must be filled before it reads would be a bargain, and his
+law is a finding. A flame placed in one pan would make the scale an
+argument; placed at the fulcrum, it makes the scale a premise.
 
 ### Worship
 
-Aequitus is invoked by magistrates, arbitrators and anyone who must decide and
-cannot yet see how. A Solaran court begins with the record read aloud in order,
-and nothing is argued until the record is complete, so the ritual is the order
-of business itself. His priests are called assessors, and their vestments
-carry no gold, because ornament would suggest a case can be won by appearance.
+Aequitus is invoked by magistrates, arbitrators and anyone who must decide
+and cannot yet see how, and by every man who stands before the throne
+without an intermediary, since the Seneschal hears what is said to the King.
+A trial the Radiant House considers unprecedented is heard with both relics
+present, the Uncounted Scale and the Unfinished Scroll consulted together.
 
 No offering is made to him on a day of judgment, and the faithful fast until
-the finding is given — a sign that the outcome is not theirs to purchase.
-Solaran doctrine permits one petition to him only: for patience enough to hear
-the whole of it.
+the finding is given: the outcome is not theirs to purchase. Solaran doctrine
+permits one petition to him only, for patience enough to hear the whole of
+it. His vestments carry no gold, because ornament would suggest a case can
+be won by appearance, and a verdict is sealed in plain iron rather than in
+ceremony.
 
 ## Ravak
 title: god of Wrath
@@ -259,23 +273,26 @@ clearing ground as by kings going to war.
 
 ### The symbol
 
-The burning broken crown is the only holy image in the pantheon that is
-entirely destruction: a crown is authority, the break is judgment, and the
-fire is the manner of it. Nothing in the figure survives except the fact that
-something was struck, and the faithful read that as the whole theology: wrath
-leaves a mark and nothing else.
+The burning broken crown is the starkest holy image in the pantheon: a crown
+is authority, the break is judgment, and the fire is the manner of it.
+Nothing in the figure survives except the fact that something was struck,
+and the faithful read that as the whole theology: wrath leaves a mark and
+nothing else.
 
 ### Worship
 
-Aureate worship of Ravak is loud and short: a single declaration, a single act
-and an end, with no procession and no repetition. His shrines stand open to
-the sky and are rebuilt rather than repaired when they burn, since a shrine
-that cannot be replaced was never his.
+Aureate worship of Ravak is loud and short: a single declaration, a single
+act and an end, with no procession and no repetition. Temple smiths introduce
+small, individual flaws into every casting of his symbol — a crack here, an
+extra jagged point there — so that no two symbols of Ravak in existence are
+identical, and the flaw is read as the doctrine rather than as a defect.
 
-No Consort was made to soften him, and his cult does not pray for gentleness:
-the prayer is not that the wrath pass but that it land where it should. The
-one thing never offered to him is a bribe, and Aureate priests say that an
-offering made to turn his fire aside is the surest way to bring it down.
+War-shrines cast the symbol in whatever metal was on hand when a company or
+a house was founded, so that no two banners bearing his sword are made of the
+same material, and the variation is held to honor him more than uniformity
+would. No Consort was made to soften him: Azyrra was made to transform what
+his fire leaves behind, and the prayer is not that the wrath pass but that
+it land where it should.
 
 ## Azharek
 title: god of Dominion and Fear
@@ -303,7 +320,7 @@ is what truth becomes once it is no longer willing to be tested. He was not
 evil in the way mortals use the word. He was the proof that a principle held
 without limit stops being a principle.
 
-His case is the pantheon's only completed judgment, and it is studied far more
+His case is the one the pantheon keeps closed, and it is studied far more
 than his cult is served. Slain in mortal form, judged by the Elders who had
 refused to judge Aevysera, and banished to the Abyss, he is the precedent
 every later deity is measured against: the Loom has shown what it does with a
@@ -311,22 +328,25 @@ god who will not be corrected, and it has shown it once.
 
 ### The symbol
 
-The thorned chain and scepter is dominion drawn as two instruments in one
-hand: the chain for what is held, the scepter for what is claimed, and the
-thorns for what both cost whoever is under them. Nothing in the figure is
-decorative, and every part of it wounds either the holder or the held.
+A spiked scepter crossed with a thorned chain is dominion drawn as two
+instruments in one hand: the scepter for what is claimed, the chain for what
+is held, and the thorns for what both cost whoever is under them. Nothing
+in the figure is decorative, and every part of it wounds either the holder
+or the held. The broken half of that same scepter survives as the Broken
+Scepter, sealed beneath Oikos Solara rather than destroyed.
 
 ### Worship
 
-His worship survives as a prohibition rather than a rite. No sanctioned cult
-remains, no priest may be ordained, and every later liturgy names him only in
-the formula of refusal. Where offerings to him are still made they are made in
-secret, and they are crimes under both Solaran and Aureate law.
+His worship survives as a prohibition rather than a rite. No sanctioned
+cult remains and no priest may be ordained, but his symbol is still carved
+almost exclusively in secret, in ruin, or in the private shrines of
+unrepentant Zheradim, and the broken half of his scepter is sealed beneath
+Oikos Solara rather than destroyed.
 
 The Elder courts permit one thing of him: that his case be read aloud and
-argued, because his error can be examined only where it is named. No god born
-after his banishment may be compared to him in praise, and the comparison is
-the fastest way to lose a case in any court.
+argued, because his error can be examined only where it is named. No god
+born after his banishment may be compared to him in praise, and the
+comparison is the fastest way to lose a case in any court.
 
 ## Arkanor
 title: god of Leadership and Valor
@@ -376,15 +396,18 @@ theology — he leads with what he is rather than with what he holds.
 
 ### Worship
 
-Arkanor is invoked at the front of a line rather than at an altar, and the
-prayer is spoken by whoever takes the first step. Kratistan worship of him
-is a matter of presence: a leader stands where he can be seen and says
-nothing until his people are ready to move, and the silence is the command.
+Kings of Kratistan lineage are crowned beneath a reproduction of the
+Herald's Laurel, the wreath the Primal Council itself placed on his brow
+when he was seated among the Primes; the true laurel never leaves Oikos
+Kratistos, and is said to grow one new leaf for every mortal ruler who
+dies still faithful to him.
 
-His feast is the day of the refused seat, and it is kept by giving the
-place of honor to a guest rather than to the host. No offering is made to
-him alone; the offering is shared, because a leader who eats before his
-people has already stopped leading.
+The circlet he wears in Sah'jarim is his own reforging, not the relic: the
+true laurel never left Heaven, and his sons keep it in the reconstituted
+Oikos Kratistos as custodians rather than as kings. Sah'jarim's theologians
+insist his own circlet needs no leaves, since the loyalty it marks is
+measured now by how many of his mortal subjects still call him sovereign
+after everything Heaven took from him.
 
 ## Seraphiae
 tier: Consort
@@ -429,14 +452,17 @@ does not replace truth, it stands around it.
 
 Solaran women pray to her rather than to Kairon, and the practice is
 sanctioned rather than tolerated: an Intercessor exists so that a petitioner
-need not bring an inexact request to an exact god. With Sophisra she shares
-the intercession by temperament: the grieving come to Seraphiae.
+need not bring an inexact request to an exact god. Kairon's own decree is
+the warrant for it, and with Sophisra she shares the intercession by
+temperament: the grieving come to Seraphiae, the questioning to the Lady
+Paramount.
 
-Her shrine is a curtained room with a lamp behind the curtain, and a
-woman's prayer is spoken to the veil rather than to the flame. Her feast
-is kept at the year's first wedding, and the offering is a veil given away
-— grace being the only gift that costs the giver nothing and the receiver
-everything.
+The Unburned Veil is kept folded in the Radiant House's sanctum rather than
+worn, and the veil she appears in publicly is a sanctioned likeness of it;
+priestesses study the true relic's folds separately, as scripture rather
+than costume. Every council she attended in the Schism era ended in
+reconciliation, which is why her presence is carried into a room before
+her argument is.
 
 ## Endara
 tier: Consort
@@ -479,14 +505,15 @@ braid is strong because its strands are not the same.
 ### Worship
 
 Aureate worship of Endara is repetitive by design: the same prayer at the
-same hour in the same words, and the repetition is the doctrine rather than
-a failure of imagination. Her priests are called keepers, and a keeper's
-office is to continue something rather than to begin it.
+same hour in the same words, and the repetition is the doctrine rather
+than a failure of imagination. She was bound to Azrakel at the founding,
+collared in gold as the Dyarchy's founding rite demanded, and her cult
+teaches duty through suffering rather than beside it.
 
-The faithful bind a cord around a stone at her shrines and leave it until it
-frays, and the fraying is the offering. No festival is kept to her; the day
-is kept by doing the ordinary thing that was done yesterday, and Golden
-House doctrine says a goddess of endurance has no holidays.
+The faithful braid a cord around a stone at her shrines and leave it until
+it frays, and the fraying is the offering. No festival is kept to her;
+the day is kept by doing the ordinary thing that was done yesterday, and
+Golden House doctrine says a goddess of endurance has no holidays.
 
 ## Sophisra
 tier: Consort
@@ -494,7 +521,7 @@ consort: Aequitus
 house: Oikos Solara
 office: Lady Paramount of Oikos Solara
 domains: Wisdom & Judgment
-symbol: A single flame resting atop an open scroll.
+symbol: An owl perched on an open scroll, its breast lit by a low flame
 portrait: sophisra
 
 Sophisra taught Law how to choose: paired with Aequitus, she weighs wisdom
@@ -520,24 +547,27 @@ understood.
 
 ### The symbol
 
-The single flame resting on an open scroll is law read by its own light: the
-scroll is what was written, the flame is what it means, and the flame rests
-on the scroll rather than beside it because meaning is not an addition to a
-text but a reading of it. The scroll is open, and its openness is the
-doctrine — a closed scroll has no need of wisdom.
+An owl perched atop an open scroll, its breast lit from beneath by a low
+flame that never scorches the parchment it rests on, is law read by its own
+light: the scroll is what was written, the owl is the reading of it, and the
+flame beneath the bird rather than on the scroll is what makes a reading
+possible without consuming the text. Put the flame on the scroll and you
+have a fire; put it beneath the bird and you have a reader.
 
 ### Worship
 
-Solaran worship of Sophisra is a reading: her priests are called readers,
-and a reader's office is to say what a text requires before anyone is told
-what it commands. Her shrines are libraries with a lamp kept burning over
-the law shelf, and the lamp is never allowed to go out.
+Solaran worship of Sophisra is a reading: her office is to say what a text
+requires before anyone is told what it commands, and she is Lady Paramount
+of the Queen, counselor, instructor and patroness of feminine excellence.
+Judges, mediators, magistrates and rulers keep her symbol beside
+Aequitus's, acknowledging that law alone cannot carry every burden placed
+upon it.
 
 The faithful bring her a question rather than an offering, and the answer
 given at her shrine binds no one: Sophisra advises and Aequitus finds, and
-Solaran doctrine is careful to keep the two apart. Her feast is the day the
-law is read aloud from beginning to end, and the reading takes as long as
-it takes.
+Solaran doctrine is careful to keep the two apart. A woman's petition
+reaches the throne through her rather than through the King, and the
+intercession is the rite.
 
 ## Azyrra
 tier: Consort
@@ -580,11 +610,12 @@ chaos's clothes.
 
 ### Worship
 
-Aureate worship of Azyrra is unsanctioned by preference: her rites have no
-fixed order, and the priests who serve her keep no liturgy, because a fixed
-liturgy would be a claim she denies. She is invoked by anyone working with
-something that will not stay still — smiths at the forge, sailors in a
-squall, midwives at a hard birth.
+The veneration of Azyrra is kept by the Maen'varii, who kept the ancestral
+name after the Ash of Age, while the majority took the name Maenari and
+dropped the root that tied them to the Malefica who had betrayed and used
+them. Her reign was built on seduction as much as storm: kings, warlords,
+priests and champions were elevated through her favor and bound to her by
+admiration and dependence as much as by fear.
 
 Her offering is a thing transformed rather than a thing given: metal melted
 and recast, cloth cut and remade, a name changed. No temple is kept to her
@@ -597,7 +628,7 @@ consort: Arkanor
 house: Sah'jarim
 office: Former Synkoitis of Oikos Kratistos
 domains: Submission & Loyalty
-symbol: A bowed knot made of silk
+symbol: A thornless black rose wrapped around a switch
 portrait: selanna
 
 Selanna is the only Consort not paired to an Elder, and the only one to enter the
@@ -624,24 +655,26 @@ choose.
 
 ### The symbol
 
-The bowed knot of silk is submission drawn as something that holds without
-force: silk because the binding is soft, bowed because the shape is
-voluntary, and a knot because a bond that could be undone with a pull was
-never a bond. Her record also gives a thornless black rose around a switch
-— beauty made deliberately without defense, and discipline chosen rather
-than imposed.
+The thornless black rose wrapped around a switch is submission drawn as
+something that holds without force: the rose because the binding is soft,
+the switch because it could be used and is not, and the absence of thorns
+because a beauty that must defend itself was never trusted. The control
+that is never used is the whole of the figure.
 
 ### Worship
 
-Kratistan worship of Selanna is domestic rather than public: a prayer said
-at the household's hearth, a knot tied in silk and kept until it loosens,
-and no clergy beyond the household head. Her shrine is a threshold rather
-than a room, because her domain is the doorway where loyalty is chosen.
+Kratistan worship of Selanna is praise for devotion rather than for
+endurance or conquest: she is not praised as Endara is praised for holding,
+nor as Arkanor for taking, but for having chosen. Her collar is gold, the
+plainest in the House beside Tessara's living vine and Isyra's hearth-flame,
+and she keeps Kratistan household law without effort, as she keeps every
+law of her own nature.
 
 Her offering is a thing given up rather than a thing given: a right
-relinquished, a claim dropped, a place yielded. The Synkoitis is invoked
-by anyone who has chosen a household over a house, and Kratistan doctrine
-holds that the prayer is answered only where the choice was free.
+relinquished, a claim dropped, a place yielded, and no rite can compel it,
+since a collar that could be fastened by force would not be hers. The
+Synkoitis is invoked by anyone who has chosen a household over a house,
+and the prayer is answered only where the choice was free.
 
 <!-- Firstborn -->
 
@@ -842,16 +875,18 @@ whole of the claim.
 
 ### Worship
 
-Her worship is the pantheon's most domestic and least formal: anyone may
-invoke her, and the invocation is a hand laid on a hand. Her shrines are
-rooms in houses rather than buildings of their own, and a Solaran healer's
-prayer is spoken while working rather than before it.
+Her worship is the pantheon's most domestic: anyone may invoke her, and it
+became customary to invoke Lysara before surgeries, childbirths and rites of
+healing. Her shrines grew common within Aureate lands, particularly among
+soldiers, laborers and those enduring prolonged hardship, and a Lysaran
+house is a hospital, a healing ward or a midwife's room rather than a
+temple.
 
-Her offering is what a healer gives up — a night's sleep, a share of food, a
-portion of strength — and it is offered to the patient rather than to the
-goddess. With Seraphiae and Solaya she is invoked as one of the Triad, and
-no festival is kept to her alone, because grief and birth do not wait for a
-calendar.
+Her clergy are sworn to do no harm: no Lysaran priest or healer takes up
+arms, attends a battlefield or lifts a hand in violence for any cause. What
+is hers is everything war leaves behind, and her offering is what a healer
+gives up — a night's sleep, a share of food, a portion of strength —
+offered to the patient rather than to the goddess.
 
 ## Aurista
 tier: Firstborn
@@ -894,15 +929,16 @@ of it.
 
 ### Worship
 
-Aureate worship of Aurista is contractual: her priests are called witnesses,
-and no rite is binding until it is written. Her shrine is kept at a market
-or a gate and holds a ledger rather than an altar, because a promise made
-where it can be read is a promise she can be asked about.
+Aurista formalizes exchange, and her cult follows the form: a term is not
+binding until it is written, and a promise made where it can be read is a
+promise she can be asked about. She is invoked by merchants, factors and
+anyone contracting on behalf of a household, and the invocation is the
+recorded term itself.
 
-The faithful bring her a written account of what they owe and what they are
-owed, and the account is read aloud at her feast. No offering is made in
-secret to her, and Aureate doctrine says a gift given where no one can see
-it has already failed to be a gift.
+No offering is made in secret to her, and Aureate doctrine says a gift given
+where no one can see it has already failed to be a gift. Two interlocking
+coins circled by a single quill are set at a market or a gate rather than at
+an altar, because exchange is the rite.
 
 ## Seraifi
 tier: Firstborn
@@ -939,20 +975,21 @@ holds in the making of every image, and it is the one her cult enforces.
 The quill crossed with the paintbrush inside a sunburst is one inspiration
 drawn as two hands: neither tool is longer, neither is nearer the center,
 and the crossing is the point. The sunburst is sudden rather than spread,
-and the figure is the only one in the pantheon built to be read from
-either side without a first.
+and the figure is built to be read from either side without a first.
 
 ### Worship
 
 Her worship is making: a shrine to her is a workshop, and the offering is
-the work itself rather than anything made from it. Her priests are called
-makers rather than preachers, and Solaran doctrine permits no sermon in her
-shrines, only the sound of the work being done.
+the work itself rather than anything made from it. Solaran doctrine permits
+no sermon in her shrines, only the sound of the work being done, and the
+quill-and-brush pin is worn plainly rather than as a mark of office.
 
-Her feast is kept at the year's shortest night, when the faithful work
-until dawn by lamplight, and the work is the vigil. No image is dedicated
-to her in one medium alone; her cult pairs every gift, and an offering of
-a single art is returned to the giver until it is accompanied.
+The Unfinished Canvas hangs in a gallery within Oikos Solara rather than on
+her person, and it shows a different final brushstroke to each viewer, since
+inspiration displayed too close to the artist stops being anyone else's to
+finish. No image is dedicated to her in one medium alone; her cult pairs
+every gift, and an offering of a single art is returned to the giver until
+it is accompanied.
 
 ## Obscyra
 tier: Firstborn
@@ -988,23 +1025,25 @@ separate.
 
 ### The symbol
 
-The mask split evenly down its center is the only holy image in the pantheon
-that refuses to resolve: the evenness is deliberate, because an uneven
-split would name the true half. Its doctrine is that the ambiguity is not a
+The mask split evenly down its center is a holy image that refuses to
+resolve: the evenness is deliberate, because an uneven split would name
+the true half. Its doctrine is that the ambiguity is not a
 failure of the image but the image's whole content.
 
 ### Worship
 
-Her cult keeps no public rite at all: her priests are unnamed, her shrines
-are unmarked, and her feast is not announced. An offering to her is a thing
+Obscyra is publicly honored, and has been restored to Oikos Aureate since
+the Betrayal of the Veritarch: she was briefly Kyria of the interim
+Kratistos before the House passed to Arkanor's own sons. Her public honor
+and her private practice do not agree on what she is, and her faithful are
+scattered, so no two of them will give the same account of her.
+
+The Silent Mask moves on its own between owners who need it most and is
+never seen worn alongside her personal mask; her faithful hold the two to
+be different objects entirely, though neither Obscyra nor anyone else has
+ever bothered to settle the question. An offering to her is a thing
 withheld rather than a thing given, and it is never described, because
 describing it would end it.
-
-The faithful are known to one another by silence rather than by sign, and no
-two of them can give the same account of what they serve. Aureate and
-Solaran doctrine both treat her as permitted and neither has ever tried to
-reform her cult; Aureate priests say a goddess of secrets who has been
-explained has already been lost.
 
 <!-- Equilibrant -->
 
@@ -1052,16 +1091,17 @@ completed thing would be an ornament rather than a work.
 
 ### Worship
 
-Aureate worship of Thaldrin is the work itself: a shrine to him is a
-forge, a workshop or a field, and the offering is the day's labor done as
-it should be done. His priests are called masters of a craft rather than
-preachers, and a master's office is to teach the work and to judge it
-only by whether it holds.
+His worship crosses nearly every divide: Solaran artisans admire his
+honesty, Aureate craftsmen his discipline, and even Kratistan societies
+respect his insistence on achievement. He is said to care very little who
+receives credit for a thing, so long as it is built well, and among his
+faithful the old saying holds: the work remembers what the worker forgets.
 
-His feast falls at the end of a season's work rather than at its
-beginning, and the day is kept by finishing something rather than by
-starting it. No prayer to him asks for ease; Golden House doctrine holds
-that a god of work asked for rest has been asked for the wrong thing.
+The First Anvil is the anvil on which he is said to have forged their first
+working tool under Azrakel and Endara's instruction, and every master
+smith's forge in the Golden House's sphere is consecrated with a fragment
+of iron struck from it. A shrine to him is a forge, a workshop or a field,
+and the offering is the day's labor done as it should be done.
 
 ## Tessara
 title: the Greenwarden, Wife of the Kyrios
@@ -1105,15 +1145,18 @@ that has to leave the leaf was never freedom within nature.
 
 ### Worship
 
-Her worship is agricultural and seasonal: her shrines are groves, orchards
-and the edges of fields, and no shrine of hers is roofed, because a goddess
-of what grows is not worshiped indoors. Her priests are called wardens, and
-a warden's office is to know a place well enough to leave it alone.
+Her worship is agricultural and seasonal: her shrines are living groves
+rather than constructed temples, and no shrine of hers is roofed, because a
+goddess of what grows is not worshiped indoors. Rural shrines to her are
+rarely built at all: more often a living leaf is chosen, marked lightly,
+and left to fall and be replaced on its own schedule rather than
+preserved.
 
-Her offerings are the first and the last of a harvest and never the middle
-of one, since a gift taken from the middle of a season is taken from
-someone who needed it. Her feast falls at the turn of the year when nothing
-is ripe, and the day is kept by doing nothing to the land.
+Her clergy teach that true freedom is flourishing, and that flourishing is
+each thing becoming what it is. Her offerings are the first and the last
+of a harvest and never the middle of one, since a gift taken from the
+middle of a season is taken from someone who needed it, and her common
+prayer asks for rain enough to grow and freedom enough to become.
 
 ## Aequora
 tier: Equilibrant
@@ -1159,14 +1202,15 @@ the figure shows one of each.
 ### Worship
 
 Solaran worship of Aequora is a hearing: both parties are heard before
-either is judged, and the order of the hearing is the liturgy. Her priests
-are called listeners first and assessors second, and Solaran doctrine holds
-that a judgment delivered before both parties have spoken is not hers.
+either is judged, and the order of the hearing is the liturgy, since a
+judgment delivered before both parties have spoken is not hers. Judges,
+mediators and magistrates keep her symbol beside Aequitus's,
+acknowledging that law alone cannot carry every burden placed upon it.
 
-No offering is made to her by either party in a dispute, because an offering
-from one side is a claim to favor. Her feast is the day a sentence is
-commuted, and the commutation is announced rather than recorded — mercy
-shown quietly is the one rite she permits.
+No offering is made to her by either party in a dispute, because an
+offering from one side is a claim to favor. A sentence commuted is not
+recorded, and the omission is the doctrine: jurisprudence that must be
+seen to be merciful was never merciful.
 
 ## Solaya
 tier: Equilibrant
@@ -1208,16 +1252,19 @@ time, and its theology is that mercy must recur rather than arrive once.
 
 ### Worship
 
-Solaran worship of Solaya is the reconciliation of a quarrel: the two
-parties stand in the same light, and the rite is not complete until both
-have spoken. Her shrines face east and are open at dawn, and no shrine of
-hers is ever locked, because a door that must be opened is not the same
-thing as a door that is open.
+Solaran worship of Solaya is the work of the Luminaries, the clergy called
+for the narrower and harder purpose of freeing a soul from a bond it never
+consented to and has no lawful means of shedding. Her convents keep their
+doors open to anyone who arrives having survived something rather than
+accomplished something: the freed, the escaped, the widowed, the ones no
+household will take back and no court will rule on.
 
-Her feast is kept at the longest day, and the offering is a division ended —
-a name spoken again, a letter sent, a debt forgiven rather than paid. No
-offering is made to her alone, and Solaran doctrine holds that a gift
-brought by one party in a quarrel is only half an offering.
+Their shrines are frequently built adjoining one another rather than apart,
+and it is not uncommon for a single convent to keep all three symbols of
+the Triad behind the same altar. On a battlefield her clergy stabilize the
+dying and carry them to Lysaran care, and where the wound is not of the
+body but of the law, she removes the claim itself, wherever it was
+fastened and by whomever's hand.
 
 ## Mystrielle
 tier: Equilibrant
@@ -1262,16 +1309,17 @@ rather than a copy, and the likeness is the doctrine.
 
 ### Worship
 
-Worship of Mystrielle is a remembering: a name is spoken aloud once a year
-by someone who knew it, and the speaking is the rite. Her shrines hold no
-images, only a wheel and a list of names, and the list is read only when
-someone has been forgotten by everyone else in the room.
+Worship of Mystrielle is a remembering, and it is kept by no Oikos, since
+she answers to none: a name is spoken aloud once a year by someone who
+knew it, and the speaking is the rite. Her shrines hold no images, only a
+wheel and a list of names, and the list is read only when someone has
+been forgotten by everyone else in the room.
 
-Her feast is the day of the year's last passage, and on it the faithful
-speak the name of someone they have lost and no one else present
-remembers. No offering is made to her at all; when something is left at her
-shrine it is left for a person and not for the goddess, and the leaving is
-the whole of it.
+The Loose Thread is the one thread the Loom left untied when it manifested
+her directly, and she wears it wound loosely once around one wrist rather
+than tied off; it is the only relic in the pantheon the goddess carries
+rather than a temple housing on her behalf, and the one thing in creation
+theologians agree still awaits a final knot.
 
 ## Zephyra
 tier: Equilibrant
@@ -1315,10 +1363,12 @@ people.
 
 ### Worship
 
-Her worship is kept by sailors, pilots and couriers, and her prayer is said
-at departure rather than at arrival. Her shrines stand at harbors and at the
-heads of roads, and each holds a compass and a chart rather than an altar,
-because a goddess of navigation is asked a question and not given a gift.
+Her worship is kept at sea: mariners commonly pray to both goddesses
+together, believing that Zyri reveals the proper heading while Zephyra
+provides the means to follow it. Her shrines stand at harbors and at the
+heads of roads, and each holds a compass rose and a chart rather than an
+altar, because a goddess of navigation is asked a question and not given
+a gift.
 
 The offering made to her is a course sailed correctly and reported
 honestly, including the part that went wrong. No prayer to her asks for
@@ -1367,16 +1417,18 @@ doctrine.
 
 ### Worship
 
-His worship is the tending of the dead and nothing besides: his priests
-wash, carry and bury, and they preach nothing at the graveside. His
-shrines stand at the edge of a settlement, near ground that has been used
-before, and the ground is never new.
+His worship is gravekeeping and tending: gravekeepers regard him as their
+patron, farmers invoke him when returning spent crops to the earth, and
+physicians pray to him to better understand the diseases they seek to
+cure. Among his clergy the central teaching is simple: that which never
+dies can never truly live.
 
-His offering is the body returned rather than kept, and Mystrielle's
-Passage is said first, since a thing that is remembered can be let go. No
-prayer asks him to spare anyone; Equilibrant doctrine holds that a god of
-death who can be persuaded has been misunderstood, and the faithful ask
-only that the death be a good one.
+His temples are rarely raised apart from the ground they stand on: most are
+gardens before they are shrines, planted directly over consecrated
+grave-soil, so that priesthood and produce are never permitted to pretend
+they draw from different sources. His offering is the body returned rather
+than kept, and Mystrielle's Passage is said first, since a thing that is
+remembered can be let go.
 
 ## Kesrin
 tier: Equilibrant
@@ -1422,8 +1474,9 @@ the doctrine.
 
 His worship is the keeping of a gamble honestly: the dice are thrown, the
 coin is spun, and the outcome is accepted aloud rather than argued with.
-His cult is not sanctioned by the Aureate house, and Aureate priests who
-serve him do so unofficially, since a liturgy for luck would be bad luck.
+The record preserves no liturgy of his, and Aureate priests who keep his
+coin do so without a rite, which his cult takes as correct: a liturgy for
+luck would be bad luck.
 
 The offering made to him is a stake given up without complaint, and
 nothing is ever given to him in the hope of a return: Aureate doctrine
@@ -1471,16 +1524,19 @@ whole of the claim.
 
 ### Worship
 
-His worship is kept by the orphaned and by those whose faith has lost its
-object: a prayer is said to someone who is no longer present, and it is
-said in the form it would have taken if they were. No priest of his may
-release a vow, and Aureate doctrine holds that a vow released by a priest
-was made to the priest.
+Zheradim household shrines under his patronage keep a single coin unspent
+in a small dish beside the hearth, replaced only when it is tarnished
+beyond recognition and never once spent, whatever the household's need;
+his clergy call the practice keeping faith with what is owed and decline,
+when pressed, to say to whom.
 
-His offering is the thing still owed, delivered to a stranger in the name
-of the one who was owed it: a debt paid past the death of the creditor.
-No feast is kept to him, and the absence is doctrine — the days that
-would have been kept are kept by someone else, for someone who is gone.
+The Tally Unclosed is kept in a Zheradim shrine no Aureate priest has
+ever catalogued, recording not names but debts — every household,
+bloodline and old oath still reckoned owed to a power the ledger never
+names outright — and it has never once been closed. His ministry is
+pastoral: he tends Zheradim household shrines, tracks which Avesari
+bloodlines are drifting back toward the old symbols, and reports what he
+calls trends in orphaned worship to the goddess who trained him.
 
 ## Aurevia
 tier: Equilibrant
@@ -1524,17 +1580,19 @@ No other holy image in the pantheon hides its own instrument.
 
 ### Worship
 
-Her worship is conducted quietly and never in a temple: her priests are
-called the unlisted, and their names are not written anywhere a court
-could read. Shrines to her are kept in ordinary rooms — a tavern's back
-room, a stable loft, a laundry — and each holds a map rather than an
-altar.
+Her clergy teach two related doctrines: to the public, the Doctrine of the
+Willing Hand, which frames obedience, discipline and selfless service as
+the path to excellence; within the deeper mysteries, the Doctrine of
+Absolute Instrumentality, which holds that the servant exists not as an
+independent moral actor but as a tool whose purpose is determined by the
+hand that wields it.
 
-Her offering is a task completed and never reported, and Aureate doctrine
-holds that an offering to her which is spoken of has already been spent.
-She is the only Equilibrant mentored by a Secondborn, and Aureate
-theologians call her the student who surpassed her teacher without ever
-being named as one.
+The First Veil is kept at the Sealed House rather than displayed in any
+Aureate temple, and postulants are shown it exactly once, on the eve of
+their own Anakalypteria, and told nothing else about it. Aphanai are
+acquired rather than wed, tithed or purchased before the rite that tells
+them what they are, and the acquisition is where her theology is
+performed rather than explained.
 
 <!-- Lost Household -->
 
@@ -1580,17 +1638,15 @@ there is anything to show for it.
 
 ### Worship
 
-Her shrines are an orchard bough or a bare branch tied with cord, hung at
-a door or over a bed, and they are replaced rather than repaired when the
-season turns. Her worship has no clergy, no festival and no liturgy; a
-household keeps her by noticing beginnings, and the noticing is the whole
-rite.
+Her shrines are an orchard bough or a bare branch tied with cord, and no
+Great House has ever kept a goddess of beginnings, so her worship is
+rural and domestic: rural populations keep her closest, and a household
+keeps her by noticing beginnings rather than by keeping a calendar.
 
-The offering made to her is a seed kept back from a harvest and planted
-where it was not planned to grow. Lost Household doctrine, such as it is,
-holds that a goddess of beginnings cannot be served by an institution,
-since an institution exists to continue something and she exists to
-start it.
+She hears a mother's prayer without asking whose mother she is, and her
+teaching is a single chain — every blossom a promise, every child a seed,
+every seed a future. The offering made to her is a seed kept back from
+a harvest and planted where it was not planned to grow.
 
 ## Valthor
 title: Lord of Lineage
@@ -1629,16 +1685,15 @@ and the hand is held out rather than raised.
 
 ### Worship
 
-His worship is domestic and unwritten: a household keeps him by naming a
-child after someone it has lost, and the naming is the rite. No shrine is
-kept to him and no priest serves him, and Lost Household practice holds
-that a god of lineage who required a building would have misunderstood
-his own domain.
+His worship is domestic and unwritten: his old priests taught a single
+line, that a king may rule a kingdom and a father rules a future, and a
+household keeps him by naming a child after someone it has lost.
 
 His offering is a promise made to someone not yet born: a debt undertaken
 on behalf of a household's future, recorded in a name rather than in a
 ledger. He is invoked by founders at the start of a venture that must
-outlast them.
+outlast them, and his shrine is a name spoken in a house rather than an
+object kept in one.
 
 ## Nekyra
 title: Lady of the Last Bloom
@@ -1669,18 +1724,19 @@ tends what dies, and Nekyra teaches why death must be beautiful.
 
 ### The symbol
 
-The last bloom is the only holy image in the pantheon that is a flower at
-its end rather than at its height, and the choice is the doctrine. A bloom
+The last bloom is a holy image that is a flower at its end rather than
+at its height, and the choice is the doctrine. A bloom
 is not less beautiful for being the last one, and her faithful say the
 figure is not a comfort offered at a grave but an argument made there.
 
 ### Worship
 
-Her worship happens at bedsides rather than in temples, and her priests
-are the ones who stay after the others have gone. No liturgy is kept to
-her in the sanctioned houses, and no Great House has ever kept her, which
-her cult treats as proof of her claim: an institution cannot teach why an
-ending is beautiful.
+Her worship happens at bedsides rather than in temples, and her old
+priests are the ones who stay after the others have gone. Her faithful
+hold that the established faiths reduce death to administration,
+passage, correction and judgment, and that she restores its meaning; no
+Great House has ever kept her, which her cult treats as proof of her
+claim.
 
 Her offering is a thing finished properly rather than a thing given up — a
 work completed, a letter sent, a room left in order. She is invoked by
@@ -1735,16 +1791,18 @@ deliberately plain, and its plainness is the doctrine.
 
 ### Worship
 
-Kratistan worship of Caedron is administrative and exact: his priests are
-stewards and keep accounts, and a household's prayer is the record of what
-is owed to it. His shrine is the household's own hall and there is no
-other, because a god of stewardship is served where the stewardship
-happens.
+Kratistan worship of Caedron is administrative and exact: his priests keep
+the Steward's Ledger in the central hall of the re-founded Oikos
+Kratistos, a plain bound book whose pages record every household,
+province and office that has prayed to him for the strength to keep
+functioning through an absent lord's difficulties. The ledger is never
+closed, and priests who have tried to total its final sum report only
+that the number changes whenever no one is looking directly at the page.
 
 His offering is a duty performed and entered in the household's record.
 Kratistan doctrine holds that no prayer of his asks for rights, since a
-member of a household who claims rights has claimed to be outside it, and
-Caedron does not recognize anyone outside.
+member of a household who claims rights has claimed to be outside it,
+and Caedron does not recognize anyone outside.
 
 ## Valric
 title: Lord of Fellowship
@@ -1788,15 +1846,20 @@ rather than two, because two bonds would be two obligations and his is one.
 
 ### Worship
 
-Kratistan worship of Valric is a gathering rather than a rite: his
-priests are called companions, and no companion of his holds rank over
-another. His shrine is a table where everyone sits at the same height,
-and no seat at it is raised.
+Kratistan worship of Valric is a gathering rather than a rite:
+Kratistan priests have never found reason to complicate his single
+teaching, that no man stands alone, and his shrine is a table where
+everyone sits at the same height, with no seat raised. Temple art crowds
+companions into every portrait of him, and Kratistan artisans consider a
+solitary rendering a kind of doctrinal error.
 
-His offering is a share of what a man has, given to the men he stands
-beside, and it is given in the open rather than in private. His feast is
-the day a company was founded, and it is kept by the company rather than
-by any household — which Kratistan doctrine permits for him alone.
+The First Binding is the original cord said to have bound the first two
+spears he himself crossed, kept coiled rather than displayed in the
+war-halls of his oldest companies; soldiers who carry a fragment of it
+into battle report, without exception, that they were never once alone in
+the moment they most expected to be. His offering is a share of what a
+man has, given to the men he stands beside, in the open rather than in
+private.
 
 ## Kaelor
 title: Lord of Resolve
@@ -1842,16 +1905,19 @@ the blow that was survived.
 
 ### Worship
 
-Aureate worship of Kaelor is kept by soldiers after a battle rather than
-before one, and the prayer is spoken standing up. His shrine is a wall
-that was held rather than a building that was built, and the damage to
-it is never repaired.
+His worship is kept by common folk rather than by courts: he is invoked
+when crops fail, when loved ones die, when kingdoms fall, and when
+winters grow harsher than any harvest can answer, and his teaching is
+two sentences long — stand, then stand again. No Kratistan priest has
+ever felt the need to lengthen it.
 
-His offering is the cost counted aloud — the names of the fallen, the
-price of the ground, what was spent and what was lost — and the counting
-is the rite. No prayer to him asks for victory; Aureate doctrine holds
-that a god of resolve is asked for the will to keep fighting past the
-point where the fight looks decided.
+Temple smiths forging his symbol strike the crack into the metal
+themselves, deliberately, at the moment of casting, since no shield of
+his has ever been made whole and then asked to break naturally. The
+Unmended Shield is the actual first shield he is said to have raised,
+carried since through every age without once being reforged, and common
+folk who touch it in his temples during hardship report no vision and no
+comfort beyond the plain fact of the crack still holding.
 
 ## Caldros
 title: Lord of Vigilance
@@ -1896,15 +1962,19 @@ the doctrine.
 
 ### Worship
 
-His worship is the keeping of a watch: his priests are called watchers,
-and a watch is handed over formally rather than simply ended. His
-shrines are gates, thresholds and the tops of walls, and each holds a
-lamp that is never allowed to go out while anyone is inside.
+His worship is the keeping of a watch: a watch is handed over formally
+rather than simply ended, and his shrines are gates, thresholds and the
+tops of walls. The Sleepless Lamp burns without oil or fuel at the
+threshold of Oikos Aureate's inner court, said to have been lit the night
+Caldros first took up his post and never once extinguished since, even
+by gods who have tried.
 
-His offering is a night's sleep given up, and it is offered by standing
-where one would rather not stand. No prayer to him asks that nothing
-happen; Golden House doctrine holds that a god of vigilance is asked to
-remain awake, and that the request for safety is made to someone else.
+Golden House doctrine holds that the lamp will go dark only on the night
+a threshold under his watch is finally breached, and no priesthood has
+ever wished to test the claim. His offering is a night's sleep given up,
+offered by standing where one would rather not stand, and no prayer to
+him asks that nothing happen — a god of vigilance is asked to remain
+awake, and the request for safety is made to someone else.
 
 ## Elaris
 title: Lady of Beauty, Love, and Sacred Submission
@@ -1949,10 +2019,12 @@ the thing and not its appearance.
 
 ### Worship
 
-Solaran worship of Elaris is a binding willingly entered: her priests are
-called handmaidens and their office is to bind a veil and wear it, and
-the rite is the wearing. Her shrine is a curtained room with a lily kept
-freshly cut, and the flower is replaced rather than allowed to wilt.
+She is invoked at betrothals and weddings throughout Oikos Solara, and
+increasingly at the collaring rites the Ashblades perform outside any
+sacrament the Church will bless — a fact the Covenant of the Living Flame
+has stopped pretending not to notice. Her priests teach a single maxim:
+what is compelled may only be held; what is surrendered may be loved,
+and love worth the name is always surrendered first.
 
 Her offering is a thing freely bound — a vow of service taken without
 compulsion, a beauty given to a purpose rather than kept for itself. No
@@ -2005,15 +2077,18 @@ rather than held, and that is the doctrine.
 
 ### Worship
 
-Her worship is kept at the hearth and by the door, and the prayer is said
-by whoever is arriving rather than by whoever is already inside. Her
-shrines are thresholds with a lamp above them, and the lamp is lit for
-the one who is coming rather than for the one who has come.
+Her shrines are built around functioning hearths rather than altars, and a
+home dedicated to Isyra is expected to keep a place at the table for
+unexpected guests. She is beloved by wives, daughters, innkeepers,
+adopted children, refugees, exiles and all those who have spent time
+without a place they could honestly call their own.
 
-Her offering is a place made at a table, and the place is kept empty
-until it is filled. No prayer to her is said on behalf of the household
-alone; Solaran and Kratistan practice both hold that she is invoked for
-the guest rather than for the host.
+The Hearthkey is the plain iron key said to have hung above the hearth
+of the Solaran household that raised her, carried with her when she
+returned to the re-founded Kratistos and hung now above its own central
+hearth; the ledger kept beneath it records no debts and no accounts, only
+names — every guest, exile and orphaned stranger ever given a place at
+that table — and none has ever been struck from it.
 
 ## Vaskyra
 title: the Faithful Instrument
@@ -2045,11 +2120,12 @@ daughter in Obscyra and mistook her stillness for the obedience he
 wanted from a daughter.
 
 Her theology is the pantheon's hardest to defend and its cult does not
-try. Aureate priests hold that she is not a will surrendered but a will
-completed, and that what looks like the absence of self is the presence
-of a single purpose; her critics answer that a purpose which cannot be
-refused is indistinguishable from no purpose at all, and neither side
-can settle it.
+try. Aureate priests who study her hold that this is not restraint —
+a restrained will still has something left to restrain — and that her
+will and Ravak's are the same will, so that what looks like the absence
+of self is a single purpose; her critics answer that a purpose which
+cannot be refused is indistinguishable from no purpose at all, and
+neither side can settle it.
 
 ### The symbol
 
@@ -2061,14 +2137,18 @@ doctrine.
 
 ### Worship
 
-Aureate worship of Vaskyra is Ravak's Hand at work: her priests are
-called hands, they hold no office and have never sought one, and their
-service is whatever her father's service is at the time. Her shrine is
-wherever she has been sent, and no shrine is dedicated to her in
-advance.
+Aureate worship of Vaskyra is Ravak's Hand at work: she holds no formal
+office within Aureate and has never sought one, and Aureate priests who
+study her hold that her will and Ravak's are, in the plainest theological
+sense the Golden House teaches, the same will. She is dispatched most
+often, and most willingly, against women: apostates drifting from their
+households, wives judged to have overreached the terms of their keeping,
+daughters who have taken Serayne's freedom as precedent rather than
+warning.
 
-Her offering is the thing she was told to want, given up without being
-asked whether she wanted it. She fights close and unarmed by preference,
-and her Weavefire moves through contact rather than being cast, so her
-cult holds that a weapon used at a distance is a way of not being
-present.
+The Answering Link is kept at the foot of her own shrine rather than
+returned to her mother's chain, and no priest of Aureate has ever
+proposed moving it. Her offering is the thing she was told to want,
+given up without being asked whether she wanted it; she fights close and
+unarmed by preference, and her Weavefire moves through contact rather
+than being cast.
