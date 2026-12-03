@@ -13,18 +13,11 @@ turned into `-` (`Oikos Timēs kai Phylakēs` → `oikos-times-kai-phylakes`). T
 generator looks for `.webp`, then `.jpg`, then `.png`; a deity with no file gets
 a monogram on the page, so the page builds fine before the portraits are added.
 
-## Waiting for art
+## Adding art
 
-Three deities have no art yet, so they show a monogram: **Elowen**, **Valthor**
-and **Nekyra**, the Lost Household. Nothing needs to change in code when their
-portraits arrive — drop each full-size file in the source folder under the
-deity's name and run the two commands below:
-
-```
-../Pantheon Portraits/Elowen.png    → portraits/elowen.webp
-../Pantheon Portraits/Valthor.png   → portraits/valthor.webp
-../Pantheon Portraits/Nekyra.png    → portraits/nekyra.webp
-```
+Every deity has a portrait. For a new one, drop its full-size file in the source
+folder under the deity's name — `../Pantheon Portraits/Elowen.png` becomes
+`portraits/elowen.webp` — and run:
 
 ```sh
 python3 work/thumbnails.py "../Pantheon Portraits" portraits --todo   # what is still missing
@@ -32,9 +25,11 @@ python3 work/thumbnails.py "../Pantheon Portraits" portraits          # write th
 python3 build_pantheon.py                                             # rebuild the page
 ```
 
-`--todo` lists the deities the source folder cannot yet cover; a normal run
-prints the same list at the end. The name is matched loosely, so `Elowen.png`,
-`Elowen-2.png`, `elowen.jpg` and `Elowen-alt.png` all reach Elowen.
+A deity with no stub still gets a monogram, so the page builds before its art
+exists. `--todo` lists the deities the source folder cannot yet cover; a normal
+run prints the same list at the end. The name is matched loosely, so
+`Elowen.png`, `Elowen-2.png`, `elowen.jpg` and `Elowen-alt.png` all reach
+Elowen.
 
 ## Size
 
