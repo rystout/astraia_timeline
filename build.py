@@ -58,8 +58,13 @@ button, input, select { font:inherit; color:inherit; }
   background-size:520px 380px; }
 .wrap { max-width:1120px; margin:0 auto; padding:0 26px; }
 .hero .wrap { position:relative; padding-top:46px; padding-bottom:34px; }
-.kicker { margin:0 0 10px; font-size:11.5px; letter-spacing:.24em; text-transform:uppercase;
+.kicker { margin:0; font-size:11.5px; letter-spacing:.24em; text-transform:uppercase;
   color:var(--gold-soft); }
+.kicker-sub { margin:8px 0 0; font:400 clamp(16px,2.2vw,19px)/1.45 var(--serif);
+  font-style:italic; color:#e6d9b8; max-width:72ch; }
+.kicker-byline { margin:12px 0 0; font-size:11px; line-height:1.7;
+  letter-spacing:.1em; text-transform:uppercase; color:#9aa3b8; }
+.kicker-byline span { color:#c9d1e2; }
 .hero h1 { margin:0; font:400 clamp(38px,6vw,58px)/1.02 var(--serif); letter-spacing:.01em; }
 .hero h1 em { font-style:italic; color:#f0dfb6; }
 .lede { margin:14px 0 0; max-width:64ch; color:#c5c8d4; font-size:15.5px; }
@@ -302,7 +307,7 @@ footer { border-top:1px solid var(--line); padding:22px 0 54px; color:var(--fain
   body { background:#fff; }
   .hero { color:#000; background:#fff; border-bottom:2px solid #000; }
   .hero h1, .hero-stats .v, .hero-stats .now b { color:#000; }
-  .lede, .kicker, .hero-stats .k, .hero-stats .now { color:#333; }
+  .lede, .kicker, .kicker-sub, .kicker-byline, .kicker-byline span, .hero-stats .k, .hero-stats .now { color:#333; }
   .panel, .ev { box-shadow:none; }
   .ev { break-inside:avoid; }
 }
@@ -312,8 +317,10 @@ footer { border-top:1px solid var(--line); padding:22px 0 54px; color:var(--fain
 
 <header class="hero">
   <div class="wrap">
-    <p class="kicker">Royal Commonwealth of Zeythari</p>
-    <h1>Astraia <em>— Master Timeline</em></h1>
+    <p class="kicker">Official Timeline of Recorded History</p>
+    <p class="kicker-sub">A Standard Chronicle of Recorded Events, Treaties, Successions, and Civilizational Developments of Astraia</p>
+    <p class="kicker-byline">Prepared by the College of History and Governance<br><span>Universalis Collegium &middot; Harborlight University &middot; Marinthal City, Reefhaven Commonwealth</span></p>
+    <h1 style="margin-top:18px">Astraia <em>— Master Timeline</em></h1>
     <p class="lede">Every dated event from the Pre-Azyrra to the present day, in one
       browsable page: filter by thread, certainty or era, switch the reckoning on the fly,
       and convert any year between A.S., A.K., years ago and lifetimes.</p>
