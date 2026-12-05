@@ -236,8 +236,8 @@ SHELL = """<!DOCTYPE html>
 
 <header class="hero">
   <div class="wrap">
-    <p class="kicker">Official Timeline of Recorded History</p>
-    <p class="kicker-sub">A Standard Chronicle of Recorded Events, Treaties, Successions, and Civilizational Developments of Astraia</p>
+    <p class="kicker">Official Pantheon of Recorded Divinity</p>
+    <p class="kicker-sub">A Standard Chronicle of the Gods, Households, Domains, and Worship of Astraia</p>
     <p class="kicker-byline">Prepared by the College of History and Governance<br><span>Universalis Collegium &middot; Harborlight University &middot; Marinthal City, Reefhaven Commonwealth</span></p>
     <h1 style="margin-top:18px">Astraia <em>— The Pantheon</em></h1>
     <p class="lede">Every god of the Loom in one searchable index: their domains, their
